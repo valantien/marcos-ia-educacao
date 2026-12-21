@@ -46,7 +46,7 @@ EMISSORES = {
     "prefeitura-rio": "Prefeitura do Rio",
     "cgu": "CGU", "ibict": "Ibict", "fiocruz": "Fiocruz", "uff": "UFF",
     "ufrrj": "UFRRJ", "ufrj": "UFRJ", "ufc": "UFC", "ufba": "UFBA", "ufg": "UFG",
-    "nic-br": "NIC.br", "anpad": "ANPAD", "spell": "SPELL", "intercom": "Intercom", "fbd": "Faculdade Baiana de Direito",
+    "nic-br": "NIC.br", "anpad": "ANPAD", "intercom": "Intercom", "fbd": "Faculdade Baiana de Direito",
     "andifes": "Andifes", "pucpr": "PUCPR", "pucrs": "PUCRS",
 }
 # Palavras-chave com acento. As demais aparecem trocando o hífen por espaço.

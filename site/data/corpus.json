@@ -1,7 +1,7 @@
 {
  "$schema": "../../docs/corpus.schema.json",
  "gerado_em": "2026-12-21",
- "total": 105,
+ "total": 104,
  "marcos": [
   {
    "id": "2026-portaria-capes-494-ia-pos-graduacao",
@@ -1640,44 +1640,6 @@
    "na_pratica": "",
    "nota_gt": "",
    "observacoes": "> [!CAUTION]\n> A cópia de trabalho guardada para triagem é uma tradução automática para o português; para citação e conferência, usar sempre o texto oficial em inglês no portal GOV.UK."
-  },
-  {
-   "id": "2025-spell-manual-governanca",
-   "modelo": "2",
-   "titulo": "Manual de procedimentos operacionais e instruções de trabalho para a SPELL",
-   "idioma": "pt-br",
-   "tipo": "Manual",
-   "esfera": "entidade",
-   "jurisdicao": "BR",
-   "emissor": "spell",
-   "orgao": "SPELL - Scientific Periodicals Electronic Library (ANPAD)",
-   "numero": "",
-   "data": "2025-01-22",
-   "ano": "2025",
-   "ementa": "Objetivos e políticas de gestão e governança do indexador e biblioteca eletrônica SPELL.",
-   "situacao": "Publicado em 22 de janeiro de 2025; regra interna de repositório.",
-   "status": "",
-   "natureza": "orientador",
-   "natureza_grupo": "orientador",
-   "correlato": false,
-   "referencia": true,
-   "temas": [
-    "governanca",
-    "editoracao-cientifica",
-    "pesquisa"
-   ],
-   "relacionados": [],
-   "fonte": "http://www.spell.org.br/",
-   "id_externo": "",
-   "verificacao": "rascunho",
-   "verificacao_nota": "Data e objetivo conferidos na cópia local; o link leva ao site da SPELL, falta achar o link direto e a conferência por dois curadores.",
-   "status_verificacao": "nao-conferido",
-   "registrado_em": "2026-12-21",
-   "arquivo": "corpus/br/entidades/spell/manuais/2025/2025-spell-manual-governanca.md",
-   "resumo": "",
-   "na_pratica": "",
-   "nota_gt": "",
-   "observacoes": ""
   },
   {
    "id": "2025-unesco-ai-and-future-of-education",

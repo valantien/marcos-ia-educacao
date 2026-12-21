@@ -4457,30 +4457,6 @@ flowchart LR
 
 ---
 
-## Manual de procedimentos operacionais e instruções de trabalho para a SPELL
-
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** SPELL - Scientific Periodicals Electronic Library (ANPAD) · **Esfera:** entidade · **Data:** 2025-01-22
-- **Natureza:** orientador · **Situação:** Publicado em 22 de janeiro de 2025; regra interna de repositório.
-- **Link oficial:** http://www.spell.org.br/
-
-> [!WARNING]
-> **Verificação: Rascunho.** Data e objetivo conferidos na cópia local; o link leva ao site da SPELL, falta achar o link direto e a conferência por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Manual |
-| **Órgão** | SPELL - Scientific Periodicals Electronic Library (ANPAD) |
-| **Data** | Publicado em 22 de janeiro de 2025. |
-| **Natureza** | Regra interna de repositório |
-| **Referência** | Documento de referência: não é marco (regra interna de repositório privado), mas ajuda a entender os marcos. |
-| **Link** | [fonte](http://www.spell.org.br/) |
-
-> [!IMPORTANT]
-> **Em resumo.** Regras de gestão do indexador SPELL (periódicos de Administração, Contabilidade e Turismo): objetivos, indicadores de impacto e governança.
-
----
-
 ## Regulamento para o uso de IA generativa na Faculdade Baiana de Direito em provas, avaliações e trabalhos de conclusão de curso
 
 - **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)

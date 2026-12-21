@@ -104,7 +104,6 @@ Documentos aceitos na base, mas que não são marco: estudos, relatórios, livro
 | Decreto nº 12.651/2025 (pesquisa com seres humanos) | Presidência, 2025 | Aceito na revisão dos recusados (maintainer, 20/12/2026). Antes recusado: não trata de IA (correção 21/12/2026: cita IA só de passagem, no art. 20, § 1º, IV). Referência (maintainer, 21/12/2026): cita IA só de passagem (art. 20, § 1º, IV); só é marco se o maintainer aprovar o tema "ética na pesquisa" |
 | Código de Ética | ANPAD, 2020 | Aceito na revisão dos recusados (maintainer, 20/12/2026). Antes recusado: regra interna. Referência (maintainer, 21/12/2026): associação privada, sem IA |
 | Manual de procedimentos das divisões acadêmicas | ANPAD, 2022 | Aceito na revisão dos recusados (maintainer, 20/12/2026). Antes recusado: regra interna. Referência (maintainer, 21/12/2026): associação privada, regra interna |
-| Manual de procedimentos (governança) | SPELL, 2025 | Aceito na revisão dos recusados (maintainer, 20/12/2026). Antes recusado: regra interna. Referência (maintainer, 21/12/2026): regra interna de repositório privado |
 | Generative AI and the future of education (Stefania Giannini) | UNESCO, 2023 | Referência (maintainer, 21/12/2026): texto de reflexão assinado (pergunta 4). **Já virou ficha (21/12/2026)** |
 | Reportagens sobre inteligência artificial: um manual para educadores de jornalismo (PT 2024 / EN 2023) | UNESCO, 2023–2024 | Referência (maintainer, 21/12/2026): aceito por tratar de educação na área de jornalismo (manual didático, 1 ficha para as duas línguas). **Já virou ficha (21/12/2026)** |
 | Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative | Governo da França (CIANum), 10/11/2026 | Referência (maintainer, 21/12/2026): relatório consultivo de governo estrangeiro (perguntas 3 e 4). **Já virou ficha (21/12/2026)** |
@@ -119,6 +118,7 @@ Revisão de 20/12/2026: o maintainer revisou todos os recusados (lista em `TEIA_
 | AI Paper nº 52: adoção de IA no sistema educacional (Itália) | OCDE, 2025 | Recusado de novo na revisão de 20/12/2026 (maintainer) |
 | Empowering Minds: mesa-redonda sobre IA generativa (Ásia-Pacífico) | UNESCO | Recusado de novo na revisão de 20/12/2026 (maintainer) |
 | "10 pontos-chave": resumo de terceiros dos quadros da UNESCO (estudantes e professores) | Escrita Mestra, 2024 | Recusado novamente na revisão do Lote 4 (maintainer, 21/12/2026): material comercial/resumo visual de terceiros (não é entidade científica, associação nem instituição de ensino); os dois referenciais originais da UNESCO já estão no acervo |
+| Manual de procedimentos (governança) | SPELL, 2025 | Devolvido a Recusados (maintainer, 21/12/2026): regra interna de governança de repositório privado (sem relação direta com marcos de IA na educação) |
 
 **Recusados em bloco** (regra geral para o que ainda não tem arquivo na TEIA_BASE; cada caso novo é decidido à mão pelo maintainer):
 

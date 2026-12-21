@@ -43,7 +43,7 @@ As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; s
   7. a lista de páginas no parágrafo "Site" de `site/pages/estrutura.md`.
 - **Método ICM:** o acervo segue o método ICM (Interpretable Context Methodology; decisão 167). Este arquivo só aponta caminhos; cada pasta de trabalho tem um `CONTEXT.md` que diz o que ela guarda e como é conferida (`corpus/CONTEXT.md`, `site/CONTEXT.md`, `docs/archive/CONTEXT.md`); cada regra fica num lugar só. Pasta de trabalho nova ganha o seu `CONTEXT.md`.
 - **Quem decide (regra anti-assembleísmo, decisão 169):** o maintainer decide as regras de curadoria, os temas correlatos e os casos de dúvida; vale na hora, e o GT é informado depois. Nunca deixe um passo "aguardando o GT": pergunte ao maintainer.
-- **Marco ou referência (decisões 169 a 172):** a definição de marco está em `site/pages/curadoria.md`. O que não é marco vira ficha curta com `referencia: sim` e aparece no site com a etiqueta "documento de referência". Associações e instituições privadas ficam em `corpus/br/entidades/<sigla>/` (`esfera: entidade`).
+- **Marco ou referência (decisões 169 a 172, 190 e 191):** a definição de marco está em `site/pages/curadoria.md`. O que não é marco vira ficha curta com `referencia: sim` e aparece no site com a etiqueta "documento de referência". Associações e instituições privadas ficam em `corpus/br/entidades/<sigla>/` (`esfera: entidade`). Apenas os **Marcos** passam pela conferência em dupla da curadoria e exibem selo de verificação no site; **Referências** recebem catalogação leve na entrada pelo maintainer e ficam fora de `docs/log-pendencias.md`.
 - **Mudanças grandes** entram por pull request, para revisão do maintainer.
 
 ## Se a estrutura mudar

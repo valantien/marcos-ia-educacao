@@ -29,7 +29,7 @@ marcos-ia-educacao/
 
 ## Pastas que não são publicadas
 
-**Toda pasta cujo nome começa com `_` fica fora do repositório público** (ex.: `_refs/`, `_output/`, `_interno/`). O arquivo `handoff.md` (estado do trabalho) também fica fora. Elas guardam rascunhos, prévias e referências de trabalho da equipe. A regra está no `.gitignore` (`_*/`): uma pasta nova com `_` na frente já nasce protegida.
+**Toda pasta cujo nome começa com `_` fica fora do repositório público** (ex.: `_refs/`, `_output/`, `_maintainer/`, `_projeto/`). O arquivo `handoff.md` (estado do trabalho) também fica fora. Elas guardam rascunhos, prévias e referências de trabalho da equipe. A regra está no `.gitignore` (`_*/`): uma pasta nova com `_` na frente já nasce protegida.
 
 ## Caminho de cada ficha
 

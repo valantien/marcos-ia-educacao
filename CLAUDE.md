@@ -1,2 +1,2 @@
 @AGENTS.md
-@_interno/AGENTS-maintainer.md
+@_maintainer/AGENTS-maintainer.md
