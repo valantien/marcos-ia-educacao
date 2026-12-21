@@ -9,7 +9,7 @@ try{t=JSON.parse(localStorage.getItem(K))}catch(e){}
 var n=/mie-theme:(light|dark)/.exec(window.name||'');if(n)t=n[1];
 var m=/[?&]tema=(light|dark)/.exec(location.search);if(m)t=m[1];
 window.mieSaveTheme=function(v){window.mieTheme=v;try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}try{window.name='mie-theme:'+v}catch(e){}};
-if(t==='dark'||t==='light'){R.dataset.theme=t;window.mieSaveTheme(t)}else window.mieTheme=null;
+if(t==='dark'||t==='light'){R.dataset.theme=t;window.mieSaveTheme(t)}else{R.dataset.theme='dark';window.mieTheme='dark'}
 new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)R.dataset.theme=w}).observe(R,{attributes:true,attributeFilter:['data-theme']});
 }catch(e){}})();
 </script>
@@ -51,7 +51,7 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
 <script>
 /* ao trocar de página, leva o tema que está na tela (claro/escuro) junto */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(index|acervo|estrutura)\.html/.test(h))return;
-var d=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+var d=document.documentElement.dataset.theme||'dark';
 if(window.mieSaveTheme)window.mieSaveTheme(d);else{try{localStorage.setItem('mie:theme',JSON.stringify(d))}catch(_){}}
 var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b.replace(/\?.*$/,'')+'?tema='+d+x)},true);
 </script>

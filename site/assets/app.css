@@ -81,10 +81,9 @@ kbd{font:12px/1 var(--mono);color:var(--faint);border:var(--edge);border-bottom-
   text-shadow:0 0 3px var(--paper),0 0 6px var(--paper),0 0 10px var(--paper)}
 .lb:hover{color:var(--ink);background:rgba(var(--card-rgb),.9);text-shadow:none}
 .lb.t-root{font:700 18px/1 var(--serif);color:var(--ink);letter-spacing:-.02em}
-.lb.t-esfera{font:700 16px/1.1 var(--serif);color:var(--ink);letter-spacing:-.01em}
-.lb.t-esfera::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;
-  background:var(--dot);margin-right:7px;vertical-align:1px}
-.lb.t-emissor{font:700 14px/1.2 var(--serif);color:var(--ink)}
+.lb.t-esfera{font:700 18px/1.1 var(--serif);color:var(--ink);letter-spacing:.04em;text-transform:uppercase}
+.lb.t-emissor{font:500 12px/1.2 var(--serif);color:var(--soft)}
+.lb.t-emissor:hover,.lb.t-emissor.sel{color:var(--ink)}
 .lb.t-emissor b{font:600 12px/1 var(--mono);color:var(--dot);margin-right:5px;letter-spacing:.02em}
 .lb.t-tag{font:600 12px/1.2 var(--serif);color:var(--c-tag)}
 .lb.t-colecao{font:700 16px/1.1 var(--serif);color:var(--ink);letter-spacing:-.01em}
@@ -105,7 +104,7 @@ kbd{font:12px/1 var(--mono);color:var(--faint);border:var(--edge);border-bottom-
 /* hover card from the graph library, restyled */
 .float-tooltip-kap{background:var(--card)!important;color:var(--ink)!important;border:var(--edge);
   border-radius:6px!important;box-shadow:var(--lift);padding:9px 12px!important;max-width:300px;
-  font:14px/1.4 var(--serif)!important;white-space:normal!important}
+  font:14px/1.4 var(--serif)!important;white-space:normal!important;z-index:35!important}
 .tt-k{display:block;font:12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;
   color:var(--dot);margin-bottom:5px}
 .tt-t{font-weight:600}

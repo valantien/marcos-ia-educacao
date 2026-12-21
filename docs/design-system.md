@@ -16,7 +16,7 @@ Como o site é hoje: cores, letras, ícones, componentes e o mapa 3D. Antes de m
 
 ## Cores
 
-O site tem modo claro (padrão) e modo escuro, trocados pelo botão sol/lua. O claro usa camadas de creme; o escuro, camadas de vinho.
+O site tem modo escuro (padrão; decisão 195) e modo claro, trocados pelo botão sol/lua. O escuro usa camadas de vinho; o claro, camadas de creme.
 
 **Texto: quatro cores em cada modo.**
 
@@ -86,8 +86,10 @@ Regra: nunca duas cores no mesmo link.
 
 - **Centro (o acervo):** icosaedro facetado girando devagar, com aura e brilho que respira.
 - **Palavras-chave:** tetraedros pequenos girando.
-- **Esferas:** em constelação em volta do centro.
-- **Aura:** só nos nós que agrupam (centro, esferas, emissores), nunca nos marcos.
+- **Esferas:** em constelação em volta do centro, com rótulo em caixa alta (18 px, negrito, sem bullet redundante) e tamanho maior que todos os demais níveis abaixo.
+- **Hierarquia visual (decisão 194):** escada de tamanhos sem inversão — Centro > Esferas > Coleções > Emissores (rótulo menor em 12 px, sem negrito, com teto abaixo das Esferas) > Marcos (100% opacos) > Referências (~60% do tamanho de um marco, 68% de opacidade) e Palavras-chave (com teto de tamanho, 72% de opacidade).
+- **Aura:** só nos grandes agrupadores (centro, esferas e coleções), nunca nos emissores nem nos marcos.
+- **Tooltip (dica flutuante):** sempre na frente dos rótulos do grafo (`z-index: 35`), distinguindo `MARCO` e `REFERÊNCIA`.
 - **Linhas:** retas, com degradê.
 - **Movimento:** o mapa abre florescendo do centro; os nós flutuam de leve, dão um pulinho com o mouse e soltam uma onda no clique.
 

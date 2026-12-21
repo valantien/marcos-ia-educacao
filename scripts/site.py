@@ -61,6 +61,7 @@ TAGS = {
     "editoracao-cientifica": "editoração científica", "integridade-cientifica": "integridade científica",
     "integridade-academica": "integridade acadêmica", "saude": "saúde",
     "desinformacao": "desinformação", "inclusao": "inclusão", "educacao-profissional": "educação profissional",
+    "ciencia-aberta": "ciência aberta",
 }
 SELO = SELO_DO_SITE
 

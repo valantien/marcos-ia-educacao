@@ -126,11 +126,29 @@ const GEO = {
   shell: new THREE.SphereGeometry(1, 40, 28),
 };
 const TOOLISH = new Set(['doc']);
-const SHELLED = new Set(['root', 'esfera', 'colecao', 'emissor']);
+const SHELLED = new Set(['root', 'esfera', 'colecao']);
 const SHELL_K = { root: 1.9, marco: 1.38 };
 const shellK = n => SHELL_K[n.type] || 1.7;
-const coreK = n => n.type === 'root' ? 1.2 : n.type === 'tag' ? .9 : n.type === 'doc' ? 1.15 : 1;
-const maxO = n => n.type === 'tag' ? .8 : n.type === 'doc' ? .8 : 1;
+const coreK = n => n.type === 'root' ? 1.15 : n.type === 'tag' ? .9 : n.type === 'doc' ? 1.1 : 1;
+const maxO = n => n.type === 'tag' ? .72 : n.type === 'doc' ? .8 : (n.type === 'marco' && n.referencia) ? .68 : 1;
+// Escada de tamanhos (teste 21/12/2026): Centro > Esferas > Coleções > Emissores > Marcos > Referências e Palavras-chave
+function nodeRadius(n) {
+  if (n.type === 'root') return 14.5;
+  if (n.type === 'esfera') return 11.5;
+  if (n.type === 'colecao') return 9.0;
+  if (n.type === 'emissor') {
+    const docs = Math.max(1, Math.round((n.val - 5) / 1.5));
+    return 5.0 + Math.min(2.2, Math.log2(1 + docs) * 0.55);
+  }
+  if (n.type === 'doc') return 4.0;
+  if (n.type === 'tag') return 2.6 + Math.min(2.0, Math.log2(1 + (n.count || 1)) * 0.38);
+  if (n.type === 'marco') {
+    const grau = Math.max(0, (n.val - 3) / 0.9);
+    if (n.referencia) return 2.4 + Math.min(0.6, Math.log2(1 + grau) * 0.24);
+    return 4.0 + Math.min(0.9, Math.log2(1 + grau) * 0.34);
+  }
+  return Math.cbrt(n.val) * 3.1;
+}
 
 const haloTex = (() => {
   const c = document.createElement('canvas'); c.width = c.height = 128;
@@ -157,7 +175,7 @@ const rimMaterial = color => new THREE.ShaderMaterial({
 
 function makeNode(n) {
   const g = new THREE.Group();
-  const r = Math.cbrt(n.val) * 3.1;
+  const r = nodeRadius(n);
   const geo = n.type === 'root' ? GEO.gem : n.type === 'tag' ? GEO.tet : TOOLISH.has(n.type) ? GEO.oct : GEO.sphere;
   const c = new THREE.Color(dotOf(n));
   const mat = new THREE.MeshStandardMaterial({
@@ -190,7 +208,8 @@ function makeNode(n) {
 const tooltip = n => {
   const em = n.em ? byId.get(n.em) : null;
   const ctx = em ? ` · ${em.label} · ${n.ano}` : n.sub ? ` · ${n.sub}` : '';
-  return `<span class="tt-k" style="--dot:${cssDot(n)}">${TYPE[n.type]}${esc(ctx)}</span>` +
+  const tipo = (n.type === 'marco' && n.referencia) ? 'Referência' : TYPE[n.type];
+  return `<span class="tt-k" style="--dot:${cssDot(n)}">${tipo}${esc(ctx)}</span>` +
     `<span class="tt-t">${esc(n.label)}</span>` +
     (n.desc && n.type !== 'root' ? `<span class="tt-d">${esc(clip(n.desc, 120))}</span>` : '');
 };
@@ -213,6 +232,10 @@ graph
   .onBackgroundClick(() => { if (S.mode === 'focus') go('root'); })
   .onEngineTick(() => updateLinkPositions())
   .graphData({ nodes, links });
+
+// tira a tooltip de dentro do #stage (z-index 0) para ficar sempre acima dos rótulos do grafo
+const ttEl = stage.querySelector('.float-tooltip-kap');
+if (ttEl) document.body.appendChild(ttEl);
 
 // forces: structure pulls tight, cross-references loose, every layer to its continent
 const CONTAINS = { root: 150, esfera: 58, colecao: 50, emissor: 26 };
@@ -781,7 +804,7 @@ const listOf = (ids, meta, max = 14) => {
 const edgeIds = (n, kind, dir) => linksOf.get(n.id).filter(l => l.kind === kind && (dir === 'out' ? l.s === n.id : dir === 'in' ? l.t === n.id : true)).map(l => l.s === n.id ? l.t : l.s);
 // linha de cima da janela de informação: o texto fica num bloco só ao lado da bolinha, para a segunda linha (quando houver)
 // começar alinhada com a primeira palavra
-const kicker = (n, ctx) => `<div class="ik" style="--dot:${cssDot(n)}"><span class="sw"></span><span class="ikt">${TYPE[n.type]}${ctx ? ` <i>· ${ctx}</i>` : ''}</span></div>`;
+const kicker = (n, ctx) => `<div class="ik" style="--dot:${cssDot(n)}"><span class="sw"></span><span class="ikt">${(n.type === 'marco' && n.referencia) ? 'Referência' : TYPE[n.type]}${ctx ? ` <i>· ${ctx}</i>` : ''}</span></div>`;
 const ghBtn = (url, label = 'GitHub') => url ? `<a class="btn t-learn" href="${esc(url)}" target="_blank" rel="noopener">${label} <span class="t-learn-chevron diag">${ICON['arrow-up-right']}</span></a>` : '';
 
 function marcoMeta(n) {
@@ -1093,7 +1116,7 @@ document.addEventListener('keydown', e => {
 // shared with the resources and tree pages through the same storage key.
 const themeBtn = $('#btn-theme');
 const sysDark = matchMedia('(prefers-color-scheme: dark)');
-const isDark = () => (document.documentElement.dataset.theme || (sysDark.matches ? 'dark' : 'light')) === 'dark';
+const isDark = () => (document.documentElement.dataset.theme || 'dark') === 'dark';
 function paintThemeBtn() {
   // a page cached from before the button existed has no button: carry on without it
   if (!themeBtn) return;
