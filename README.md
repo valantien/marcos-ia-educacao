@@ -23,7 +23,10 @@ Cada documento é uma ficha em Markdown, com cabeçalho de dados, resumo, trecho
 | [estrutura.md](site/pages/estrutura.md) | pastas, caminhos e regras de nome (no site, abaixo da árvore em Estrutura de pastas) |
 | [curadoria.md](site/pages/curadoria.md) | o que entra, o que fica fora, as cinco fases (captura, ingestão, conferência, publicação, vigilância), verificação e selos |
 | [como-contribuir.md](site/pages/como-contribuir.md) | como sugerir, conferir ou fichar um documento |
-| [modelo-ficha.md](docs/modelo-ficha.md) | o modelo de cada ficha |
+| [modelo-ficha-marco.md](docs/modelo-ficha-marco.md) | o modelo oficial de ficha para marcos (v2) |
+| [modelo-ficha-referencia.md](docs/modelo-ficha-referencia.md) | o modelo oficial de ficha curta para documentos de referência (v2) |
+| [corpus.schema.json](docs/corpus.schema.json) | o esquema formal (JSON Schema) que valida `site/data/corpus.json` |
+| [roadmap.md](docs/roadmap.md) | decisões conceituais, princípios de ciência aberta e próximas etapas do projeto |
 | [mapa-tipos.md](docs/mapa-tipos.md) | os tipos de documento aceitos |
 | [log-tecnico.md](docs/log-tecnico.md) | o registro técnico: decisões numeradas sobre site, scripts, pastas e regras |
 | [log-curadoria.md](docs/log-curadoria.md) | o registro dos fatos sobre os marcos (revogações, links, selos) |

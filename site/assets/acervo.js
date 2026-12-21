@@ -5,7 +5,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   const fmtData = d => { const m = String(d || '').match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/); return !m ? d : m[3] ? `${m[3]}/${m[2]}/${m[1]}` : m[2] ? `${m[2]}/${m[1]}` : m[1]; };
-  const ESF = [['internacional', 'Internacional', 'int'], ['federal', 'Federal', 'fed'], ['estadual', 'Estadual', 'est'], ['municipal', 'Municipal', 'mun']];
+  const ESF = [['internacional', 'Internacional', 'int'], ['federal', 'Federal', 'fed'], ['estadual', 'Estadual', 'est'], ['municipal', 'Municipal', 'mun'], ['entidade', 'Entidades', 'ent']];
   const NAT = [['vinculante', 'Vinculante'], ['orientador', 'Orientador'], ['não vigente', 'Não vigente']];
   const SEL = [['rascunho', 'Rascunho'], ['parcial', 'Parcial'], ['conferido', 'Conferido'], ['em-revisao', 'Em revisão']];
   const F = { esfera: new Set(), nat: new Set(), selo: new Set(), tag: '', q: '', ord: 'desc' };
@@ -13,7 +13,7 @@
 
   function chips(box, list, key, style) {
     $(box).insertAdjacentHTML('beforeend', list.map(([v, l, c]) => {
-      const n = marcos.filter(m => (key === 'esfera' ? m.esfera : key === 'nat' ? m.nat : m.selo) === v).length;
+      const n = marcos.filter(m => (key === 'esfera' ? m.esfera === v : key === 'nat' ? m.nat === v : !m.referencia && m.selo === v)).length;
       return `<button class="chip ${key === 'selo' ? v : ''}" data-k="${key}" data-v="${esc(v)}" style="${style ? style(c || v) : ''}"><span class="d"></span>${l} <span style="opacity:.6">${n}</span></button>`;
     }).join(''));
   }
@@ -43,7 +43,7 @@
   let num = null, valor = null;
   function contar(next) {
     if (!num) {
-      $('count').innerHTML = `<span class="t-subtle-number"></span> de ${marcos.length} marcos`;
+      $('count').innerHTML = `<span class="t-subtle-number"></span> de ${marcos.length} documentos`;
       num = $('count').firstElementChild;
     }
     if (next === valor) return;
@@ -76,7 +76,7 @@
     const tagLabel = s => (byId.get('tag:' + s) || {}).label || s;
     let list = marcos.filter(m =>
       (!F.esfera.size || F.esfera.has(m.esfera)) && (!F.nat.size || F.nat.has(m.nat)) &&
-      (!F.selo.size || F.selo.has(m.selo)) && (!F.tag || m.temas.includes(F.tag)) &&
+      (!F.selo.size || (!m.referencia && F.selo.has(m.selo))) && (!F.tag || m.temas.includes(F.tag)) &&
       (!q || norm([m.label, m.desc, m.resumo, m.orgao, m.tipo, m.temas.map(tagLabel).join(' '), (byId.get(m.em) || {}).label].join(' ')).includes(q)));
     list.sort((a, b) => F.ord === 'asc' ? String(a.data).localeCompare(String(b.data)) : String(b.data).localeCompare(String(a.data)));
     contar(list.length);
@@ -89,7 +89,7 @@
         <div class="ano">${esc(m.ano)}<small>${esc(fmtData(m.data))}</small></div>
         <div><h3>${esc(m.label)}</h3><p>${esc(m.desc)}</p>
           <div class="tg">${m.temas.map(t => '#' + esc(tagLabel(t))).join(' ')}</div></div>
-        <div class="side"><span class="selo ${selo[0]}">${selo[1]}</span>
+        <div class="side">${m.referencia ? '<span class="nat">Referência</span>' : `<span class="selo ${selo[0]}">${selo[1]}</span>`}
           <span class="esf" style="--dot:var(--c-${esf[2]})">${esc(esf[1] || m.esfera)}</span>
           <span class="nat">${esc((NAT.find(n => n[0] === m.nat) || [, m.natureza])[1])}</span>
           ${m.correlato ? '<span class="nat">documento correlato</span>' : ''}</div></a>`;

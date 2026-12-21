@@ -28,7 +28,7 @@ const isMobile = () => innerWidth <= 760;
 const root = getComputedStyle(document.documentElement);
 const tok = n => root.getPropertyValue(n).trim();
 const COLOR = {
-  root: tok('--c-root'), int: tok('--c-int'), fed: tok('--c-fed'), est: tok('--c-est'), mun: tok('--c-mun'),
+  root: tok('--c-root'), int: tok('--c-int'), fed: tok('--c-fed'), est: tok('--c-est'), mun: tok('--c-mun'), ent: tok('--c-ent'),
   tag: tok('--c-tag'), proj: tok('--c-proj'),
 };
 const PAPER = new THREE.Color(tok('--paper'));
@@ -42,6 +42,7 @@ const LAYERS = [
   { key: 'fed', label: 'Federal' },
   { key: 'est', label: 'Estadual' },
   { key: 'mun', label: 'Municipal' },
+  { key: 'ent', label: 'Entidades' },
   { key: 'tag', label: 'Palavras-chave' },
   { key: 'proj', label: 'Sobre o projeto' },
 ];
@@ -73,7 +74,7 @@ const visible = n => n.group === 'root' || !!layerOn[n.group];
 const BAN = '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>';
 // selo de vigência (decisão 149), separado do selo de verificação e sem cor de selo
 const vigHTML = n => n.status === 'revogado' ? `<span class="tagr" title="Documento revogado: ${esc(n.situacao || '')}">${BAN}revogado</span>` : '';
-const seloHTML = n => `<span class="selo ${n.selo}">${SELO[n.selo] || n.selo}</span>` + vigHTML(n);
+const seloHTML = n => (n.referencia ? '' : `<span class="selo ${n.selo}">${SELO[n.selo] || n.selo}</span>`) + vigHTML(n);
 
 // ------------------------------------------------------------------ state
 const S = {
@@ -103,7 +104,7 @@ renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 // where each layer settles: a loose continent per collection around the centre
 const R = 230;
 const ANCHOR = {
-  int: [-.92, .32, .2], fed: [.9, .3, -.1], est: [.5, -.8, .42], mun: [-.5, -.8, -.3],
+  int: [-.92, .32, .2], fed: [.9, .3, -.1], est: [.5, -.8, .42], mun: [-.5, -.8, -.3], ent: [-.1, .1, .95],
   tag: [0, .95, .2], proj: [.5, .15, -.6],
 };
 for (const n of nodes) {
@@ -794,7 +795,7 @@ function renderInfo(n) {
     const em = byId.get(n.em), esf = byId.get(edgeIds(em, 'contains', 'in')[0]);
     const rel = edgeIds(n, 'related'), tags = edgeIds(n, 'tag', 'out');
     h += kicker(n, `${esc(esf ? esf.label : '')} · ${esc(em ? em.label : '')}`) +
-      `<div class="selos">${seloHTML(n)}${n.correlato ? '<span class="tagc">documento correlato</span>' : ''}</div>` +
+      `<div class="selos">${seloHTML(n)}${n.correlato ? '<span class="tagc">documento correlato</span>' : ''}${n.referencia ? '<span class="tagc">documento de referência</span>' : ''}</div>` +
       `<h2>${esc(n.label)}</h2><p class="desc">${esc(n.desc)}</p>` + marcoMeta(n) +
       `<div class="acts"><button class="btn primary t-learn" data-read="${esc(n.id)}">Ler a ficha <span class="t-learn-chevron">${ICON['arrow-right']}</span></button><a class="btn t-learn" href="${esc(n.fonte)}" target="_blank" rel="noopener">Link oficial <span class="t-learn-chevron diag">${ICON['arrow-up-right']}</span></a></div>` +
       (n.resumo ? group('Em poucas palavras', `<p class="desc" style="margin:8px 0 0">${esc(clip(n.resumo, 320))}</p>`) : '') +
@@ -811,13 +812,13 @@ function renderInfo(n) {
   } else if (T === 'emissor') {
     const ms = edgeIds(n, 'contains', 'out');
     h += kicker(n, esc(n.sub || '')) + `<h2>${esc(n.label)}</h2>` +
-      `<div class="meta"><span><b>${ms.length}</b> marco${ms.length !== 1 ? 's' : ''} no acervo</span></div>` +
-      group('Marcos', ms.map(id => { const m = byId.get(id); return `<button class="li" data-go="${esc(id)}" style="--dot:${cssDot(m)}"><span class="sd ${m.selo}" title="${SELO[m.selo]}"></span><span${m.status === 'revogado' ? ' class="rev"' : ''}>${esc(m.label)}</span><span class="m">${esc(m.ano)}${m.status === 'revogado' ? ' · revogado' : ''}</span></button>`; }).join(''), ms.length);
+      `<div class="meta"><span><b>${ms.length}</b> documento${ms.length !== 1 ? 's' : ''} no acervo</span></div>` +
+      group('Marcos', ms.map(id => { const m = byId.get(id); const dot = m.referencia ? '<span class="sd" style="background:var(--soft)" title="Documento de referência"></span>' : `<span class="sd ${m.selo}" title="${SELO[m.selo]}"></span>`; return `<button class="li" data-go="${esc(id)}" style="--dot:${cssDot(m)}">${dot}<span${m.status === 'revogado' ? ' class="rev"' : ''}>${esc(m.label)}</span><span class="m">${esc(m.ano)}${m.status === 'revogado' ? ' · revogado' : ''}</span></button>`; }).join(''), ms.length);
   } else if (T === 'esfera') {
     const ems = edgeIds(n, 'contains', 'out');
     const total = ems.reduce((a, id) => a + edgeIds(byId.get(id), 'contains', 'out').length, 0);
     h += kicker(n) + `<h2>${esc(n.label)}</h2><p class="desc">${esc(n.desc)}</p>` +
-      `<div class="meta"><span><b>${total}</b> marcos</span><span><b>${ems.length}</b> emissores</span></div>` +
+      `<div class="meta"><span><b>${total}</b> documentos</span><span><b>${ems.length}</b> emissores</span></div>` +
       `<div class="acts"><a class="btn t-learn" href="acervo.html#esfera=${esc(n.label.toLowerCase())}">Ver na lista do Acervo <span class="t-learn-chevron">${ICON['arrow-right']}</span></a></div>` +
       group('Emissores', (() => { const c = ems.map(id => edgeIds(byId.get(id), 'contains', 'out').length), mx = Math.max(1, ...c);
         return ems.map((id, k) => li(id, `<span class="bar" style="width:${Math.round(18 + 70 * c[k] / mx)}px"></span>${c[k]}`)).join(''); })(), ems.length);
@@ -862,9 +863,11 @@ function fichaHead(n) {
   const row = (k, v) => v ? `<tr><th>${k}</th><td>${v}</td></tr>` : '';
   const tags = (n.temas || []).map(t => `<button class="chip tag" data-go="tag:${esc(t)}" style="--dot:var(--c-tag)">#${esc(byId.get('tag:' + t)?.label || t)}</button>`).join(' ');
   return (n.capa ? `<img class="ficha-capa" src="${esc(n.capa)}" alt="Capa do documento: ${esc(n.label)}">` : '') +
-    `<div class="selos">${seloHTML(n)}${n.correlato ? '<span class="tagc">documento correlato</span>' : ''}</div>` +
+    `<div class="selos">${seloHTML(n)}${n.correlato ? '<span class="tagc">documento correlato</span>' : ''}${n.referencia ? '<span class="tagc">documento de referência</span>' : ''}</div>` +
     `<h1>${esc(n.label)}</h1>` +
-    `<p class="verif" style="--sc:var(--s-${n.selo})"><b>Verificação:</b> ${esc(n.verificacao)}</p>` +
+    (n.referencia
+      ? '<p class="verif" style="--sc:var(--soft)"><b>Documento de referência:</b> catalogado pelo mantenedor (a conferência em dupla pela curadoria aplica-se apenas aos Marcos).</p>'
+      : `<p class="verif" style="--sc:var(--s-${n.selo})"><b>Verificação:</b> ${esc(n.verificacao)}</p>`) +
     `<table class="quadro"><tbody>` +
     row('Ementa', esc(n.desc)) + row('Tipo', esc(n.tipo)) + row('Órgão', esc(n.orgao)) +
     row('ID', esc([n.numero && n.numero !== '—' ? n.numero : '', fmtData(n.data)].filter(Boolean).join(' · '))) +

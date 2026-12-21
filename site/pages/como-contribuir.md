@@ -43,7 +43,7 @@ Este acervo segue o jeito de trabalhar dos projetos de código aberto (*open sou
 ## Fichar um documento (para quem edita o repositório)
 
 1. Crie a pasta certa em `corpus/`, na ordem jurisdição → emissor → tipo → ano (ver [Estrutura de pastas](estrutura.md)).
-2. Copie [`modelo-ficha.md`](../../docs/modelo-ficha.md) para essa pasta e renomeie: `AAAA-tipo-numero-assunto-curto.md`, em minúsculas, sem acento, com hífen.
+2. Copie [`modelo-ficha-marco.md`](../../docs/modelo-ficha-marco.md) (ou [`modelo-ficha-referencia.md`](../../docs/modelo-ficha-referencia.md), se for documento de referência) para essa pasta e renomeie: `AAAA-tipo-numero-assunto-curto.md`, em minúsculas, sem acento, com hífen.
 3. Preencha o cabeçalho e as seções. Use a fonte oficial; marque `[NÃO VERIFICADO]` o que não foi conferido.
 4. Salve a capa (primeira página do documento) em `site/assets/covers/<id>.png`.
 5. Na raiz do repositório, rode:

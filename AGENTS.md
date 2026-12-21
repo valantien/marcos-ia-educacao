@@ -14,11 +14,12 @@ As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; s
 
 - `site/pages/curadoria.md`: o que entra no acervo, correlatos, as cinco fases (captura, ingestão, conferência, publicação, vigilância), verificação, selos e como escrever a ficha.
 - `site/pages/estrutura.md`: pastas, caminhos e regras de nome. No site, aparece abaixo da árvore da página Estrutura de pastas (`site/estrutura.html`), não no leitor.
-- `docs/modelo-ficha.md`: modelo obrigatório de toda ficha nova.
+- `docs/modelo-ficha-marco.md` e `docs/modelo-ficha-referencia.md`: modelos oficiais (v2, decisões 173 e 175) de toda ficha nova (marcos e documentos de referência); `docs/corpus.schema.json` valida automaticamente os dados gerados (decisão 177).
+- `docs/roadmap.md`: visão, decisões conceituais (Ciência Aberta/FAIR, método ICM, Marco vs. Referência) e próximas etapas planejadas do projeto (decisão 178).
 - `docs/design-system.md`: cores, letras, ícones e componentes do site. Ler antes de mexer no visual.
 - `docs/log-tecnico.md` e `docs/log-triagem.md`: **consultar antes de avaliar um documento.** Se ele já foi decidido, informe a decisão e o motivo em vez de avaliar de novo.
 - `docs/log-curadoria.md`: o que aconteceu com cada marco, em linguagem simples, para professores e pesquisadores.
-- **Onde registrar:** fato sobre um marco (revogação, link oficial, mudança de selo, correção de nome) vai para `docs/log-curadoria.md`, uma linha por fato, a mais recente no topo; decisão técnica ou de organização (site, scripts, pastas, regras) vai para `docs/log-tecnico.md`; avaliação de um documento candidato vai para `docs/log-triagem.md`.
+- **Onde registrar:** fato sobre um marco (revogação, link oficial, mudança de selo, correção de nome) vai para `docs/log-curadoria.md`, uma linha por fato, a mais recente no topo; decisão técnica ou de organização (site, scripts, pastas, regras) vai para `docs/log-tecnico.md`; decisão conceitual ou de evolução pública do projeto vai para `docs/roadmap.md`; avaliação de um documento candidato vai para `docs/log-triagem.md`.
 
 ## Para responder sobre o acervo
 
@@ -40,6 +41,9 @@ As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; s
   5. a lista `PAGINAS` em `scripts/site.py`;
   6. a descrição da pasta `pages` na árvore, também em `scripts/site.py` (lista `EXPLICA`);
   7. a lista de páginas no parágrafo "Site" de `site/pages/estrutura.md`.
+- **Método ICM:** o acervo segue o método ICM (Interpretable Context Methodology; decisão 167). Este arquivo só aponta caminhos; cada pasta de trabalho tem um `CONTEXT.md` que diz o que ela guarda e como é conferida (`corpus/CONTEXT.md`, `site/CONTEXT.md`, `docs/archive/CONTEXT.md`); cada regra fica num lugar só. Pasta de trabalho nova ganha o seu `CONTEXT.md`.
+- **Quem decide (regra anti-assembleísmo, decisão 169):** o maintainer decide as regras de curadoria, os temas correlatos e os casos de dúvida; vale na hora, e o GT é informado depois. Nunca deixe um passo "aguardando o GT": pergunte ao maintainer.
+- **Marco ou referência (decisões 169 a 172):** a definição de marco está em `site/pages/curadoria.md`. O que não é marco vira ficha curta com `referencia: sim` e aparece no site com a etiqueta "documento de referência". Associações e instituições privadas ficam em `corpus/br/entidades/<sigla>/` (`esfera: entidade`).
 - **Mudanças grandes** entram por pull request, para revisão do maintainer.
 
 ## Se a estrutura mudar

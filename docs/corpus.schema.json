@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/valantien/marcos-ia-educacao/main/docs/corpus.schema.json",
+  "title": "Marcos da IA na Educação — Esquema do Acervo (corpus.json)",
+  "description": "Esquema formal de validação dos dados abertos gerados em site/data/corpus.json a partir das fichas v2 em corpus/ (decisão 177).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["gerado_em", "total", "marcos"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Caminho ou URL deste esquema de validação."
+    },
+    "gerado_em": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Data de geração do arquivo (AAAA-MM-DD)."
+    },
+    "total": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total de documentos (marcos + referências) listados em marcos."
+    },
+    "marcos": {
+      "type": "array",
+      "description": "Lista de documentos ativos do acervo (marcos e documentos de referência).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "modelo",
+          "titulo",
+          "idioma",
+          "tipo",
+          "esfera",
+          "jurisdicao",
+          "emissor",
+          "orgao",
+          "numero",
+          "data",
+          "ano",
+          "ementa",
+          "situacao",
+          "status",
+          "natureza",
+          "natureza_grupo",
+          "correlato",
+          "referencia",
+          "temas",
+          "relacionados",
+          "fonte",
+          "id_externo",
+          "verificacao",
+          "verificacao_nota",
+          "status_verificacao",
+          "registrado_em",
+          "arquivo",
+          "resumo",
+          "na_pratica",
+          "nota_gt",
+          "observacoes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Identificador único do documento (igual ao nome do arquivo sem .md)."
+          },
+          "modelo": {
+            "type": "string",
+            "enum": ["2", ""],
+            "description": "Versão do modelo de ficha usada."
+          },
+          "titulo": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Título completo do documento."
+          },
+          "idioma": {
+            "type": "string",
+            "enum": ["pt-br", "pt-pt", "en", "es", "fr", ""],
+            "description": "Idioma do documento oficial (padrão BCP 47 em minúsculas)."
+          },
+          "tipo": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Tipo documental (ex.: Lei ordinária, Resolução, Referencial, Guia)."
+          },
+          "esfera": {
+            "type": "string",
+            "enum": ["internacional", "federal", "estadual", "municipal", "entidade"],
+            "description": "Esfera de origem do documento."
+          },
+          "jurisdicao": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Jurisdição ou alcance geográfico (ex.: BR, RJ, INT, UE)."
+          },
+          "emissor": {
+            "type": "string",
+            "pattern": "^[a-z0-9+-]+$",
+            "description": "Código curto do órgão ou entidade emissora."
+          },
+          "orgao": {
+            "type": "string",
+            "description": "Nome por extenso do órgão ou entidade emissora."
+          },
+          "numero": {
+            "type": "string",
+            "description": "Número oficial do ato ou publicação, quando houver."
+          },
+          "data": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+            "description": "Data do documento (AAAA-MM-DD, AAAA-MM ou AAAA)."
+          },
+          "ano": {
+            "type": "string",
+            "pattern": "^\\d{4}$",
+            "description": "Ano de publicação (quatro dígitos)."
+          },
+          "ementa": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Ementa oficial ou síntese do objeto do documento."
+          },
+          "situacao": {
+            "type": "string",
+            "description": "Detalhe textual sobre vigência, tramitação ou alcance."
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "em-vigor",
+              "alterado",
+              "revogado",
+              "aguardando-homologacao",
+              "em-tramitacao",
+              "referencia-internacional",
+              ""
+            ],
+            "description": "Situação normalizada de vigência."
+          },
+          "natureza": {
+            "type": "string",
+            "enum": ["vinculante", "orientador", "nao-vigente"],
+            "description": "Natureza normalizada do documento."
+          },
+          "natureza_grupo": {
+            "type": "string",
+            "enum": ["vinculante", "orientador", "não vigente"],
+            "description": "Grupo de natureza exibido no site."
+          },
+          "correlato": {
+            "type": "boolean",
+            "description": "Indica se é documento correlato (tema aprovado sem tratar diretamente de IA)."
+          },
+          "referencia": {
+            "type": "boolean",
+            "description": "Indica se é documento de referência (true) ou marco (false)."
+          },
+          "temas": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "description": "Palavras-chave do documento (sem acento, com hífen)."
+          },
+          "relacionados": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "description": "IDs de outros documentos do acervo relacionados a este."
+          },
+          "fonte": {
+            "type": "string",
+            "pattern": "^https?://.+",
+            "description": "Link público da fonte oficial."
+          },
+          "id_externo": {
+            "type": "string",
+            "description": "Identificador permanente oficial, quando houver (DOI, ISBN, UNESDOC, URN LexML)."
+          },
+          "verificacao": {
+            "type": "string",
+            "enum": ["rascunho", "parcial", "conferido", "em-revisao"],
+            "description": "Selo de verificação da ficha."
+          },
+          "verificacao_nota": {
+            "type": "string",
+            "description": "Nota explicando o que foi conferido e o que falta conferir."
+          },
+          "status_verificacao": {
+            "type": "string",
+            "enum": ["nao-conferido", "parcial", "conferido", "em-revisao"],
+            "description": "Situação calculada usada nos relatórios de pendências."
+          },
+          "registrado_em": {
+            "type": "string",
+            "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+            "description": "Data de inclusão no acervo (AAAA-MM-DD)."
+          },
+          "arquivo": {
+            "type": "string",
+            "pattern": "^corpus/(br|int)/.+\\.md$",
+            "description": "Caminho relativo da ficha Markdown no repositório."
+          },
+          "resumo": {
+            "type": "string",
+            "description": "Conteúdo da seção Resumo (quando houver)."
+          },
+          "na_pratica": {
+            "type": "string",
+            "description": "Conteúdo da seção O que significa na prática (quando houver)."
+          },
+          "nota_gt": {
+            "type": "string",
+            "description": "Campo mantido por retrocompatibilidade (vazio nas fichas v2)."
+          },
+          "observacoes": {
+            "type": "string",
+            "description": "Conteúdo da seção Observações (quando houver)."
+          }
+        }
+      }
+    }
+  }
+}

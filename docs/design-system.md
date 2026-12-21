@@ -38,6 +38,7 @@ O site tem modo claro (padrão) e modo escuro, trocados pelo botão sol/lua. O c
 | Federal | `#D64545` | `#F0647A` |
 | Estadual | `#056F88` | `#3CC8D8` |
 | Municipal | `#6D3FD0` | `#B48CFF` |
+| Entidades (associações e instituições privadas; decisão 172) | `#4F7A21` | `#9BD46A` |
 | Palavra-chave | `#978A78` | `#9A8492` |
 
 **Selos de verificação:** Rascunho (magenta), Parcial (amarelo; no escuro, palha), Conferido (verde), Em revisão (laranja). Os valores ficam em `--s-*` no `app.css`.

@@ -2,7 +2,7 @@
 
 Lido por scripts/indice.py, scripts/site.py e pelo alarme do maintainer (_interno/checar-site.py).
 Só biblioteca padrão: o alarme roda sem PyYAML. O que cada selo quer dizer está em
-docs/modelo-ficha.md e site/pages/curadoria.md; aqui ficam só os nomes que os programas usam.
+docs/modelo-ficha-marco.md e site/pages/curadoria.md; aqui ficam só os nomes que os programas usam.
 Selo novo: acrescentar aqui (nas três listas) e no modelo de ficha.
 """
 

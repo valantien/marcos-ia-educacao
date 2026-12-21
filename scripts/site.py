@@ -30,15 +30,24 @@ ESFERAS = [  # (valor na ficha, grupo no mapa, rótulo)
     ("federal", "fed", "Federal"),
     ("estadual", "est", "Estadual"),
     ("municipal", "mun", "Municipal"),
+    ("entidade", "ent", "Entidades"),  # associações e instituições privadas (decisão 172)
 ]
 GRUPO = {e: g for e, g, _ in ESFERAS}
 
 # Nomes curtos dos emissores no mapa. Emissor novo sem nome aqui aparece pelo código.
 EMISSORES = {
     "unesco": "UNESCO", "ocde+comissao-europeia": "OCDE e Comissão Europeia", "ocde": "OCDE",
-    "uniao-europeia": "União Europeia", "cne": "CNE", "mec": "MEC", "mcti": "MCTI",
-    "presidencia": "Presidência da República", "congresso": "Congresso Nacional",
-    "governo-rj": "Governo do Estado do RJ", "prefeitura-rio": "Prefeitura do Rio",
+    "uniao-europeia": "União Europeia", "conselho-da-europa": "Conselho da Europa",
+    "eu-osha": "EU-OSHA", "reino-unido": "Reino Unido", "franca": "França",
+    "eua": "EUA (Depto. de Educação)", "cambridge": "Cambridge University Press",
+    "cne": "CNE", "mec": "MEC", "mcti": "MCTI", "capes": "CAPES", "cnpq": "CNPq",
+    "presidencia": "Governo Federal", "congresso": "Congresso Nacional",
+    "governo-rj": "Governo do Estado do RJ", "sec-ba": "SEC-BA", "unesp": "Unesp", "unicamp": "Unicamp", "unespar": "Unespar",
+    "prefeitura-rio": "Prefeitura do Rio",
+    "cgu": "CGU", "ibict": "Ibict", "fiocruz": "Fiocruz", "uff": "UFF",
+    "ufrrj": "UFRRJ", "ufrj": "UFRJ", "ufc": "UFC", "ufba": "UFBA", "ufg": "UFG",
+    "nic-br": "NIC.br", "anpad": "ANPAD", "spell": "SPELL", "intercom": "Intercom", "fbd": "Faculdade Baiana de Direito",
+    "andifes": "Andifes", "pucpr": "PUCPR", "pucrs": "PUCRS",
 }
 # Palavras-chave com acento. As demais aparecem trocando o hífen por espaço.
 TAGS = {
@@ -48,6 +57,10 @@ TAGS = {
     "governanca": "governança", "protecao-de-dados": "proteção de dados", "gestao": "gestão",
     "ia-generativa": "IA generativa", "educacao-digital": "educação digital",
     "inclusao-digital": "inclusão digital", "computacao": "computação", "bncc": "BNCC",
+    "servico-publico": "serviço público", "seguranca": "segurança", "etica-na-pesquisa": "ética na pesquisa",
+    "editoracao-cientifica": "editoração científica", "integridade-cientifica": "integridade científica",
+    "integridade-academica": "integridade acadêmica", "saude": "saúde",
+    "desinformacao": "desinformação", "inclusao": "inclusão", "educacao-profissional": "educação profissional",
 }
 SELO = SELO_DO_SITE
 
@@ -98,6 +111,14 @@ def callouts(md):
     return "\n".join(out)
 
 
+def tirar_conferencia(md):
+    """Remove a seção interna de conferência do curador (oculta no site e no acervo-completo.md; decisão 173)."""
+    return re.sub(
+        r"(?:\n---\s*\n+)?(?:<!--[^\n]*-->\s*\n)*^## Conferência do\(a\) curador\(a\)\s*\n(?:(?!^## ).*\n?)*",
+        "", md, flags=re.M,
+    )
+
+
 def limpar_corpo(md):
     """Tira da ficha o que o site já mostra no cabeçalho (título, capa, quadro, selo, diagramas)."""
     md = re.sub(r"^# .*\n", "", md, count=1, flags=re.M)
@@ -109,6 +130,7 @@ def limpar_corpo(md):
     md = re.sub(r"^> \[!\w+\]\n> \*\*Verificação:[^\n]*(?:\n>[^\n]*)*\n?", "", md, flags=re.M)
     # a seção de relacionados vira lista clicável no site
     md = re.sub(r"^## Marcos relacionados\s*\n(?:(?!^## ).*\n?)*", "", md, flags=re.M)
+    md = tirar_conferencia(md)
     return md.strip() + "\n"
 
 
@@ -199,7 +221,7 @@ def main():
         if not ms:
             continue
         N(id=f"esf:{g}", type="esfera", group=g, label=rot, val=14,
-          desc=f"{len(ms)} marco{'s' if len(ms) != 1 else ''} da esfera {rot.lower()}.")
+          desc=f"{len(ms)} documento{'s' if len(ms) != 1 else ''} da esfera {rot.lower()}.")
         E("root", f"esf:{g}", "contains")
         for m in ms:
             eid = f"em:{m['emissor']}"
@@ -239,9 +261,10 @@ def main():
                 ano=str(m["ano"]), esfera=m["esfera"], jurisdicao=m["jurisdicao"],
                 natureza=m["natureza"], nat=m["natureza_grupo"], situacao=m["situacao"], status=m.get("status") or "",
                 temas=m.get("temas") or [], rel=[r for r in (m.get("relacionados") or []) if r in ids],
-                fonte=m["fonte"], verificacao=m["verificacao"],
+                fonte=m["fonte"], verificacao=(f"{m['verificacao']}: {m['verificacao_nota']}" if m.get("verificacao_nota") else m["verificacao"]),
                 selo=SELO.get(meta.get("status_verificacao") or m["status_verificacao"], "rascunho"),
                 correlato=str(meta.get("correlato", "")).lower() in ("sim", "true", "yes"),
+                referencia=str(meta.get("referencia", "")).lower() in ("sim", "true", "yes"),
                 niveis=meta.get("niveis") or [], citar=meta.get("como_citar") or "",
                 conferido_em=str(meta.get("conferido_em") or ""), capa=(capa[len("site/"):] if capa.startswith("site/") else "../" + capa) if capa else "",
                 arquivo=m["arquivo"], resumo=resumo_curto(corpo),
@@ -291,9 +314,10 @@ def main():
 
     anos = [int(m["ano"]) for m in marcos if str(m.get("ano", "")).isdigit()]
     stats = {
-        "marcos": len(marcos),
-        "conferidos": sum(1 for n in nodes if n["type"] == "marco" and n["selo"] == "conferido"),
-        "parciais": sum(1 for n in nodes if n["type"] == "marco" and n["selo"] == "parcial"),
+        "marcos": sum(1 for n in nodes if n["type"] == "marco" and not n["referencia"]),
+        "referencias": sum(1 for n in nodes if n["type"] == "marco" and n["referencia"]),
+        "conferidos": sum(1 for n in nodes if n["type"] == "marco" and not n["referencia"] and n["selo"] == "conferido"),
+        "parciais": sum(1 for n in nodes if n["type"] == "marco" and not n["referencia"] and n["selo"] == "parcial"),
         "conexoes": len(edges),  # todas as linhas desenhadas no mapa
         "vinculantes": sum(1 for m in marcos if m["natureza_grupo"] == "vinculante"),
         "ano": max(anos) if anos else "",
@@ -323,11 +347,11 @@ NAO_PUBLICA = {"handoff.md"}
 # Pastas públicas explicadas na página Estrutura (as que começam com _ não são publicadas)
 EXPLICA = {
     "README.md": "apresentação do projeto", "AGENTS.md": "instruções para assistentes de IA",
-    "CLAUDE.md": "aponta para o `AGENTS.md`", "CONTEXT.md": "guia curto da pasta: o que ela guarda e onde estão as regras", "LICENSE.md": "licenças do conteúdo e do código", "CONTRIBUTING.md": "como contribuir (resumo)", "design-system.md": "cores, letras, ícones e componentes do site", "log-curadoria.md": "o que aconteceu com cada marco: revogações, links oficiais, selos", "log-tecnico.md": "registro técnico: decisões sobre site, scripts, pastas e regras", "log-triagem.md": "documentos avaliados, aceitos ou recusados", "graph-libs": "receita para refazer as bibliotecas do mapa 3D", "critica-design.md": "crítica de design do site e o que falta ajustar", "404.html": "página de erro (endereço não encontrado)",
+    "CLAUDE.md": "aponta para o `AGENTS.md`", "CONTEXT.md": "guia curto da pasta: o que ela guarda e onde estão as regras", "LICENSE.md": "licenças do conteúdo e do código", "CONTRIBUTING.md": "como contribuir (resumo)", "design-system.md": "cores, letras, ícones e componentes do site", "modelo-ficha-marco.md": "modelo oficial de ficha para marcos (v2)", "modelo-ficha-referencia.md": "modelo oficial de ficha curta para documentos de referência (v2)", "corpus.schema.json": "esquema formal (JSON Schema) que valida os dados de `site/data/corpus.json`", "roadmap.md": "visão, decisões conceituais e evolução planejada do acervo", "log-curadoria.md": "o que aconteceu com cada marco: revogações, links oficiais, selos", "log-tecnico.md": "registro técnico: decisões sobre site, scripts, pastas e regras", "log-triagem.md": "documentos avaliados, aceitos ou recusados", "graph-libs": "receita para refazer as bibliotecas do mapa 3D", "critica-design.md": "crítica de design do site e o que falta ajustar", "404.html": "página de erro (endereço não encontrado)",
     "corpus": "as fichas dos marcos, um arquivo por documento", "br": "Brasil", "int": "organismos internacionais",
-    "federal": "esfera federal", "estadual": "esfera estadual", "municipal": "esfera municipal",
+    "federal": "esfera federal", "estadual": "esfera estadual", "municipal": "esfera municipal", "entidades": "associações, entidades científicas e instituições privadas",
     "fora-do-recorte": "fichas que saíram do acervo, guardadas para registro",
-    "data": "os dados de todos os marcos em JSON e CSV e o acervo num só texto, para baixar (gerados)", "docs": "documentação do repositório",
+    "data": "os dados de todos os marcos em JSON e CSV e o acervo num só texto, para baixar (gerados)", "docs": "documentação do repositório", "archive": "histórico de versões anteriores dos modelos de ficha e do protocolo de curadoria",
     "assets": "imagens", "covers": "capas dos documentos", "logos": "logotipos", "photos": "fotos",
     "scripts": "programas que geram o índice, as pendências, os dados e o site",
     "site": "este site", "indice.py": "gera índice, pendências e dados", "site.py": "gera os dados do site", "selos.py": "os selos de verificação, num lugar só (lido pelos dois scripts)",
@@ -379,9 +403,15 @@ def arquivo_unico(nodes):
         corpo = re.sub(r"^---\n.*?\n---\n", "", corpo, flags=re.S)
         corpo = re.sub(r"<img[^>]*>\s*\n?", "", corpo)
         corpo = re.sub(r"^# .*\n", "", corpo, count=1, flags=re.M)
+        corpo = tirar_conferencia(corpo)
         corpo = re.sub(r"^(#+) ", lambda m: "#" * (len(m.group(1)) + 1) + " ", corpo, flags=re.M)
+        linha_selo = (
+            "- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)"
+            if n["referencia"]
+            else f"- **Selo:** {nome_selo.get(n['selo'], n['selo'])} ({n['verificacao']})"
+        )
         L += ["---", "", f"## {n['label']}", "",
-              f"- **Selo:** {nome_selo.get(n['selo'], n['selo'])} ({n['verificacao']})",
+              linha_selo,
               f"- **Órgão:** {n['orgao']} · **Esfera:** {n['esfera']} · **Data:** {n['data']}",
               f"- **Natureza:** {n['natureza']} · **Situação:** {n['situacao']}",
               f"- **Link oficial:** {n['fonte']}", "", corpo.strip(), ""]

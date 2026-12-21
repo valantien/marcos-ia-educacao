@@ -5,7 +5,7 @@
   --rule:#C9BCA3; --rule-solid:#B3A58A; --accent:#FF6B4A; --accent-ink:#FF6B4A; --accent-bg:#D3C5AC; --num:#1B1F3B;
   --on-accent:#1B1F3B;
   /* uma cor por esfera, da paleta de referência (azul, coral, sálvia, sol) */
-  --c-root:#FF6B4A; --c-int:#2B59FF; --c-fed:#D64545; --c-est:#056F88; --c-mun:#6D3FD0;
+  --c-root:#FF6B4A; --c-int:#2B59FF; --c-fed:#D64545; --c-est:#056F88; --c-mun:#6D3FD0; --c-ent:#4F7A21;
   --c-tag:#978A78; --c-proj:#5B6078;
   /* selos de verificação */
   --s-rascunho:#A82577; --s-parcial:#D9A12A; --s-conferido:#2F9E74; --s-em-revisao:#EF5A39;
@@ -30,7 +30,7 @@
     --paper:#2A1121; --card:#230E1C; --bone:#230E1C; --sand-2:#61374F; --ink:#FFFDF8; --soft:#E6D8DF; --faint:#B49FAB;
     --rule:rgba(255,253,248,.2); --rule-solid:#6E4560; --accent:#F0B13B; --accent-ink:#F0B13B; --accent-bg:#61374F; --num:#F0B13B;
     --on-accent:#24101C;
-    --c-root:#F0B13B; --c-int:#5FA2FF; --c-fed:#F0647A; --c-est:#3CC8D8; --c-mun:#B48CFF;
+    --c-root:#F0B13B; --c-int:#5FA2FF; --c-fed:#F0647A; --c-est:#3CC8D8; --c-mun:#B48CFF; --c-ent:#9BD46A;
     --c-tag:#9A8492; --c-proj:#F3E6D0;
     --s-rascunho:#F07AD0; --s-parcial:#D8C690; --s-conferido:#A9BA80; --s-em-revisao:#F59A5B;
     --paper-rgb:42,17,33; --card-rgb:35,14,28; --shadow-rgb:0,0,0;
@@ -43,7 +43,7 @@
     --paper:#2A1121; --card:#230E1C; --bone:#230E1C; --sand-2:#61374F; --ink:#FFFDF8; --soft:#E6D8DF; --faint:#B49FAB;
     --rule:rgba(255,253,248,.2); --rule-solid:#6E4560; --accent:#F0B13B; --accent-ink:#F0B13B; --accent-bg:#61374F; --num:#F0B13B;
     --on-accent:#24101C;
-    --c-root:#F0B13B; --c-int:#5FA2FF; --c-fed:#F0647A; --c-est:#3CC8D8; --c-mun:#B48CFF;
+    --c-root:#F0B13B; --c-int:#5FA2FF; --c-fed:#F0647A; --c-est:#3CC8D8; --c-mun:#B48CFF; --c-ent:#9BD46A;
     --c-tag:#9A8492; --c-proj:#F3E6D0;
     --s-rascunho:#F07AD0; --s-parcial:#D8C690; --s-conferido:#A9BA80; --s-em-revisao:#F59A5B;
     --paper-rgb:42,17,33; --card-rgb:35,14,28; --shadow-rgb:0,0,0;

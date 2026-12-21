@@ -1,13 +1,17 @@
 ---
 id: 2026-mec-referencial-ia-educacao
+modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: mec
 temas: [referencial, etica, governanca, formacao-docente, curriculo, protecao-de-dados, gestao]
 correlato: nao
+referencia: nao
 niveis: [todos]
 relacionados: [2026-mec-ia-na-educacao-basica, 2026-parecer-cne-cp-15-diretrizes-ia, 2018-lei-13709-lgpd, 2024-pbia-plano-brasileiro-ia, 2024-unesco-ai-competency-framework-teachers]
 titulo: "Referencial para Desenvolvimento e Uso Responsáveis de Inteligência Artificial na Educação"
+titulo_pt: ""
+idioma: pt-br
 tipo: "Referencial"
 orgao: "Ministério da Educação, Secretaria de Gestão da Informação, Inovação e Avaliação de Políticas Educacionais (SEGAPE)"
 numero: "—"
@@ -15,15 +19,17 @@ data: "2026-02"
 ementa: "Reúne diretrizes, princípios e recomendações para promover a integração responsável, ética e socialmente comprometida da inteligência artificial nos processos educacionais, da creche à pós-graduação."
 status: "em-vigor"
 situacao: "Publicado pelo MEC em 2026 (1ª edição, Brasília, fevereiro de 2026). Há versão em inglês: Framework for the Development and Responsible Use of Artificial Intelligence in Education."
-natureza: "orientador (não vinculante)"
+natureza: orientador
 fonte: "https://www.gov.br/mec/pt-br/referencial-de-ia-na-educacao/referencial-ia-na-educacao"
-fonte_copia: "PDF local do maintainer (pasta 10 BASE LEGAL IA/MEC), 241 p."
+fonte_copia: ""
+id_externo: ""
 como_citar: "BRASIL. Ministério da Educação. Secretaria de Gestão da Informação, Inovação e Avaliação de Políticas Educacionais. Referencial para desenvolvimento e uso responsáveis de inteligência artificial na educação. Brasília, DF: MEC, 2026. 241 p. Disponível em: https://www.gov.br/mec/pt-br/referencial-de-ia-na-educacao/referencial-ia-na-educacao. Acesso em: [data da conferência]."
 capa: "site/assets/covers/2026-mec-referencial-ia-educacao.png"
-verificacao: "parcial: título, órgão, edição (Brasília, fev. 2026), número de páginas e trechos literais conferidos no PDF (cópia local); falta abrir o link oficial do MEC e confirmar a data de lançamento."
+verificacao: parcial
+verificacao_nota: "Título, órgão, edição (Brasília, fev. 2026), número de páginas e trechos literais conferidos no PDF (cópia local); falta abrir o link oficial do MEC e confirmar a data de lançamento."
 conferido_em: ""
 registrado_em: 2026-11-05
-atualizado_em: 2026-11-05
+atualizado_em: 2026-12-21
 ---
 # Referencial para Desenvolvimento e Uso Responsáveis de IA na Educação (MEC, 2026)
 
@@ -113,7 +119,7 @@ mindmap
 > **Em resumo:** é o principal documento do MEC sobre IA na educação. Diz que a IA só vale quando serve ao projeto pedagógico, sempre com o professor no controle, e dá orientações para cada etapa de ensino, do professor ao gestor.
 
 > [!TIP]
-> **Na sala de aula:** na educação básica, ensinar *sobre* a IA antes de usá-la como ferramenta. Não usar IA com crianças da Educação Infantil, salvo para incluir crianças com deficiência. Planejar atividades que exijam pensamento próprio do estudante, para evitar que ele terceirize o esforço de aprender, e conferir sempre o que a IA produz.
+> **No ensino:** na educação básica, ensinar *sobre* a IA antes de usá-la como ferramenta. Não usar IA com crianças da Educação Infantil, salvo para incluir crianças com deficiência. Planejar atividades que exijam pensamento próprio do estudante, para evitar que ele terceirize o esforço de aprender, e conferir sempre o que a IA produz.
 
 > [!TIP]
 > **Na gestão:** antes de adotar uma plataforma com IA, avaliar a necessidade real, os riscos e a proteção dos dados dos estudantes (LGPD e ECA). Manter supervisão humana nas decisões, investir em formação continuada dos professores e acompanhar o uso da tecnologia ao longo do tempo (cap. 9 e 10).
@@ -138,3 +144,18 @@ flowchart LR
 
 > [!CAUTION]
 > O título aparece de duas formas: "Desenvolvimento e Uso Responsáveis" (capa e ficha técnica) e "Uso e Desenvolvimento Responsáveis" (apresentação e página do MEC). A ficha usa o título da capa. Não confundir com o documento orientador *Inteligência Artificial na Educação Básica* (MEC/SEB, 2026), que é outro documento. Segundo as diretrizes da Andifes para o ensino superior, este Referencial foi subsidiado pelo GT de IA da Andifes.
+
+---
+
+<!-- [ATÉ O SELO VERDE] Visível apenas no arquivo da ficha (o site público e o arquivo único para IAs ocultam esta seção). Remover quando a ficha receber o selo Conferido (dois curadores). -->
+## Conferência do(a) curador(a)
+
+Antes de dar o OK na conferência, verificar na fonte oficial:
+
+- [ ] O link abre e leva ao documento oficial (não a uma cópia).
+- [ ] Número, data e órgão batem com o documento.
+- [ ] A ementa está igual à oficial, palavra por palavra.
+- [ ] Os trechos citados estão literais e com o número certo do artigo ou item.
+- [ ] O resumo e o "Em resumo" não dizem nada que o documento não diz.
+- [ ] A situação (em vigor, revogado etc.) está atualizada.
+- [ ] A referência ABNT confere com os dados do documento.

@@ -46,6 +46,10 @@ Professores selecionam, leem, resumem e conferem cada documento. Ferramentas aut
 2. **Com um assistente de IA**, baixando o arquivo único ou apontando o repositório para o seu agente. Veja [Use com sua IA](usar-com-ia.md).
 3. **No repositório do GitHub**, onde cada ficha é um arquivo de texto com o histórico de todas as mudanças.
 
+## Ciência aberta e evolução do acervo
+
+O acervo segue princípios de ciência aberta e dados abertos: professores escrevem e conferem as fichas em texto simples, e o projeto publica os dados em formatos abertos validados automaticamente, prontos para reuso por pessoas, universidades e assistentes de IA. As decisões conceituais e as próximas etapas planejadas (incluindo futuros padrões internacionais de documentação e educação) estão registradas em [`docs/roadmap.md`](../../docs/roadmap.md).
+
 ## Quem faz
 
 É um projeto coletivo dos professores do **GT Formação de Professores em IA** (TEIA 3), do **Colégio Brasileiro de Altos Estudos da UFRJ (CBAE/UFRJ)**. Veja [Quem faz](quem-faz.md).
