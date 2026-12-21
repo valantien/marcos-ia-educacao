@@ -179,7 +179,7 @@ A lista completa está no registro de triagem do acervo.
 
 ## 9. Mudanças neste protocolo
 
-Este protocolo só muda por decisão do GT. Cada mudança é registrada no registro público de decisões do acervo (`docs/log-decisoes.md`), com data e motivo, e gera uma nova versão deste documento.
+Este protocolo só muda por decisão do GT. Cada mudança é registrada no registro público de decisões do acervo (`docs/log-tecnico.md`), com data e motivo, e gera uma nova versão deste documento.
 
 ## Anexo A. Tipos de documento aceitos
 

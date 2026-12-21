@@ -1,6 +1,8 @@
 # Marcos da IA na Educação: acervo completo
 
-Gerado em 2026-11-26 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
+Arquivo gerado automaticamente a partir das fichas. Não edite aqui.
+
+Gerado em 2026-12-20 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
 
 ## Instruções para o assistente de IA
 
@@ -66,7 +68,7 @@ Leitura original do GT para a sugestão de ementa: Já escolhido pelo GT como re
 - **Selo:** Rascunho (conhecimento geral [NÃO VERIFICADO o link].)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2024-09
 - **Natureza:** orientador internacional · **Situação:** Publicado.
-- **Link oficial:** 
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391105
 
 ### Resumo
 
@@ -115,7 +117,7 @@ Leitura original do GT para a sugestão de ementa: Modelo da classificação por
 - **Selo:** Rascunho (conhecimento geral [NÃO VERIFICADO o link].)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023-09
 - **Natureza:** orientador internacional · **Situação:** Publicado.
-- **Link oficial:** 
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000386693
 
 ### Resumo
 
@@ -139,7 +141,7 @@ Leitura original do GT para a sugestão de ementa: Apoia o módulo sobre IA gene
 - **Selo:** Rascunho (conhecimento geral (fato estável); link não incluído.)
 - **Órgão:** UNESCO (Conferência Geral) · **Esfera:** internacional · **Data:** 2021-11
 - **Natureza:** soft law internacional · **Situação:** Adotada.
-- **Link oficial:** 
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000381137
 
 ### Resumo
 

@@ -10,13 +10,15 @@ Este repositório publica o site `valantien.github.io/marcos-ia-educacao`. O có
 
 ## Leia antes de trabalhar
 
-As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; se uma regra mudar, atualize o documento certo e registre a mudança em `docs/log-decisoes.md`.
+As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; se uma regra mudar, atualize o documento certo e registre a mudança em `docs/log-tecnico.md`.
 
 - `site/pages/curadoria.md`: o que entra no acervo, correlatos, as cinco fases (captura, ingestão, conferência, publicação, vigilância), verificação, selos e como escrever a ficha.
 - `site/pages/estrutura.md`: pastas, caminhos e regras de nome. No site, aparece abaixo da árvore da página Estrutura de pastas (`site/estrutura.html`), não no leitor.
 - `docs/modelo-ficha.md`: modelo obrigatório de toda ficha nova.
 - `docs/design-system.md`: cores, letras, ícones e componentes do site. Ler antes de mexer no visual.
-- `docs/log-decisoes.md` e `docs/log-triagem.md`: **consultar antes de avaliar um documento.** Se ele já foi decidido, informe a decisão e o motivo em vez de avaliar de novo.
+- `docs/log-tecnico.md` e `docs/log-triagem.md`: **consultar antes de avaliar um documento.** Se ele já foi decidido, informe a decisão e o motivo em vez de avaliar de novo.
+- `docs/log-curadoria.md`: o que aconteceu com cada marco, em linguagem simples, para professores e pesquisadores.
+- **Onde registrar:** fato sobre um marco (revogação, link oficial, mudança de selo, correção de nome) vai para `docs/log-curadoria.md`, uma linha por fato, a mais recente no topo; decisão técnica ou de organização (site, scripts, pastas, regras) vai para `docs/log-tecnico.md`; avaliação de um documento candidato vai para `docs/log-triagem.md`.
 
 ## Para responder sobre o acervo
 
@@ -33,7 +35,11 @@ As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; s
 - **Palavras-chave (`temas`):** ainda não há vocabulário fechado. Não crie palavra-chave nova nem troque uma por sinônimo sem avisar o maintainer; aponte as parecidas.
 - **Texto das páginas:** em `site/pages/*.md` e `docs/*.md`, nomes de arquivo e de pasta vão entre crases (`` `corpus/` ``).
 - **Site sem internet:** o site precisa abrir com dois cliques em `site/index.html`. Nada de CDN nem de módulos JavaScript; bibliotecas e fontes ficam dentro de `site/`.
-- **Menu:** o HTML do menu é escrito à mão nas quatro páginas (`index.html`, `acervo.html`, `estrutura.html`, `404.html`). Página nova entra nas quatro.
+- **Página nova:** o texto vai em `site/pages/<nome>.md`, e o nome da página entra, à mão, nestes sete lugares:
+  1. a 4. o menu das quatro páginas HTML: `site/index.html`, `site/acervo.html`, `site/estrutura.html` e `site/404.html`;
+  5. a lista `PAGINAS` em `scripts/site.py`;
+  6. a descrição da pasta `pages` na árvore, também em `scripts/site.py` (lista `EXPLICA`);
+  7. a lista de páginas no parágrafo "Site" de `site/pages/estrutura.md`.
 - **Mudanças grandes** entram por pull request, para revisão do maintainer.
 
 ## Se a estrutura mudar
@@ -44,5 +50,5 @@ Ao renomear ou mover pastas e arquivos, atualizar na mesma tarefa:
 2. `.gitignore`, se mudar o que não é publicado.
 3. `site/pages/estrutura.md` (a descrição oficial das pastas) e, se for o caso, `curadoria.md`, `como-contribuir.md` e `docs/mapa-tipos.md`.
 4. `README.md` (bloco "Organização" e links) e este `AGENTS.md`.
-5. Uma decisão nova em `docs/log-decisoes.md`.
+5. Uma decisão nova em `docs/log-tecnico.md`.
 6. No fim: procurar o nome antigo em todos os arquivos, conferir os links e confirmar que nenhum nome de pessoa aparece fora dos créditos.

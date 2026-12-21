@@ -14,7 +14,7 @@ ementa: "Altera o Decreto Rio nº 50.434, de 23 de março de 2022, na forma que 
 situacao: "Em vigor."
 natureza: "vinculante (rede municipal)"
 fonte: "arquivo local: teia3/docs/drive/get/Decreto-de-altecao-do-GET.pdf"
-verificacao: "conferido no PDF local (página do D.O. Rio)."
+verificacao: "parcial: conferido no PDF local (página do D.O. Rio)."
 registrado_em: 2026-10-23
 ---
 # Decreto Rio nº 53.939, de 16 de fevereiro de 2024 — Altera o Decreto Rio nº 50.434/2022

@@ -14,6 +14,7 @@ Cada documento é uma ficha em Markdown, com cabeçalho de dados, resumo, trecho
 - **[Índice](docs/log-indice.md):** todos os marcos, por esfera e por tema.
 - **[Pendências](docs/log-pendencias.md):** o que ainda falta conferir na fonte.
 - **[Triagem](docs/log-triagem.md):** documentos avaliados, aceitos ou recusados, e por quê.
+- **[Curadoria](docs/log-curadoria.md):** o que aconteceu com cada marco (revogações, links oficiais, mudanças de selo).
 
 ## Documentação
 
@@ -24,14 +25,15 @@ Cada documento é uma ficha em Markdown, com cabeçalho de dados, resumo, trecho
 | [como-contribuir.md](site/pages/como-contribuir.md) | como sugerir, conferir ou fichar um documento |
 | [modelo-ficha.md](docs/modelo-ficha.md) | o modelo de cada ficha |
 | [mapa-tipos.md](docs/mapa-tipos.md) | os tipos de documento aceitos |
-| [log-decisoes.md](docs/log-decisoes.md) | o registro numerado de decisões do projeto |
+| [log-tecnico.md](docs/log-tecnico.md) | o registro técnico: decisões numeradas sobre site, scripts, pastas e regras |
+| [log-curadoria.md](docs/log-curadoria.md) | o registro dos fatos sobre os marcos (revogações, links, selos) |
 
 ## Organização
 
 ```
 corpus/   fichas dos marcos (br/, int/ e fora-do-recorte/)
 docs/     documentação
-scripts/  indice.py (índice, pendências e dados) e site.py (monta o site)
+scripts/  indice.py (índice, pendências e dados), site.py (monta o site) e selos.py (lista dos selos)
 site/     o site público (em construção; abra site/index.html para ver)
 ```
 

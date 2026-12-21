@@ -13,7 +13,7 @@ data: 2024-09
 ementa: "Define as competências em IA esperadas de estudantes."
 situacao: "Publicado."
 natureza: "orientador internacional"
-fonte: ""
+fonte: "https://unesdoc.unesco.org/ark:/48223/pf0000391105"
 verificacao: "conhecimento geral [NÃO VERIFICADO o link]."
 registrado_em: 2026-10-23
 ---

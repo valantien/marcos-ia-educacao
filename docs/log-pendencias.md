@@ -1,6 +1,6 @@
 # Pendências de verificação
 
-Gerado por `scripts/indice.py` em 2026-11-24. Não editar à mão.
+Gerado por `scripts/indice.py` em 2026-12-20. Não editar à mão.
 
 Marcos cuja verificação não está completa. Conferir na fonte oficial antes de citar no Documento-Base.
 

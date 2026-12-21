@@ -277,7 +277,7 @@ O registro de triagem do acervo contém a lista completa.
 
 ## 9. Mudanças neste protocolo
 
-Só o GT pode mudar este protocolo. O(a) maintainer registra cada mudança no registro público de decisões do acervo (`docs/log-decisoes.md`), com data e motivo. Cada mudança gera uma nova versão deste documento.
+Só o GT pode mudar este protocolo. O(a) maintainer registra cada mudança no registro público de decisões do acervo (`docs/log-tecnico.md`), com data e motivo. Cada mudança gera uma nova versão deste documento.
 
 ## Anexo A. Tipos de documento aceitos
 

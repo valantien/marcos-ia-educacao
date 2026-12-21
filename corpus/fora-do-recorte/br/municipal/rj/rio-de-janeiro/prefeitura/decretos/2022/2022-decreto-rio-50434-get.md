@@ -14,7 +14,7 @@ ementa: "Cria o Programa Ginásio Experimental Tecnológico no âmbito da Secret
 situacao: "Em vigor, com alterações do Decreto Rio nº 53.939/2024 (o programa passou a se chamar Ginásio Educacional Tecnológico)."
 natureza: "vinculante (rede municipal)"
 fonte: "arquivo local: teia3/docs/drive/get/DECRETO-RIO-No-50434-DE-23-DE-MARCO-DE-2022.pdf"
-verificacao: "conferido no PDF local."
+verificacao: "parcial: conferido no PDF local."
 registrado_em: 2026-10-23
 ---
 # Decreto Rio nº 50.434, de 23 de março de 2022 — Programa Ginásio Experimental Tecnológico

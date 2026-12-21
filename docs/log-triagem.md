@@ -1,6 +1,6 @@
 # Triagem dos candidatos
 
-Registro público de cada documento avaliado para o acervo: o que foi aceito, o que foi recusado e por quê. Serve para que ninguém precise reavaliar o que já foi decidido. As regras aplicadas estão em [curadoria.md](../site/pages/curadoria.md); o processo, em [pipeline.md](../site/pages/pipeline.md).
+Registro público de cada documento avaliado para o acervo: o que foi aceito, o que foi recusado e por quê. Serve para que ninguém precise reavaliar o que já foi decidido. As regras aplicadas estão em [curadoria.md](../site/pages/curadoria.md); o processo, na seção [As cinco fases](../site/pages/curadoria.md#as-cinco-fases).
 
 Triagem feita pelo maintainer do projeto, em nome do GT, a partir da pré-triagem de acervos de documentos reunidos pela equipe (05/11/2026). Títulos e anos foram conferidos nos próprios arquivos; a conferência no site oficial acontece na fase de conferência de cada ficha.
 
@@ -20,6 +20,13 @@ Triagem feita pelo maintainer do projeto, em nome do GT, a partir da pré-triage
 | Diretrizes para o uso de IA nas instituições de ensino superior do Brasil | Andifes, 2025–2026 | Exceção à regra de documentos oficiais: feito a pedido do MEC para subsidiar o referencial nacional |
 | Manual de boas práticas da publicação científica e recomendações aos autores | ANPAD, 2025 | Exceção à regra de documentos oficiais: associação científica de referência |
 | ECA Digital: Estatuto Digital da Criança e do Adolescente (Lei nº 15.211/2025) | Presidência da República, 17/09/2025 | Correlato, no tema novo "direitos de crianças e adolescentes no ambiente digital" (aprovação do tema pelo GT pendente). Cita IA só de passagem (art. 17, § 4º, VIII), mas regula perfilamento, sistemas de recomendação e proteção desde a concepção, que valem para ferramentas digitais usadas por estudantes. Decidido pelo maintainer em 18/11/2026 |
+| Diretrizes para uso da inteligência artificial na PUCPR (Resolução CONSUN nº 274/2024) | Pontifícia Universidade Católica do Paraná, 2024 | Exceção à regra de instituições privadas, decidida pelo maintainer em 10/12/2026: documento normativo bem estruturado sobre IA no ensino superior |
+| Portaria CAPES nº 494/2026: diretrizes para o uso de IA na pós-graduação stricto sensu, na avaliação e em programas e projetos fomentados pela CAPES | CAPES, DOU 14/12/2026 | Oficial e vinculante; IA na pesquisa e na pós-graduação (Academia e Pesquisa). Prioridade alta: alcance nacional |
+| Resolução UNESP nº 13/2025: utilização da IA na Unesp | Universidade Estadual Paulista, DOE-SP 16/05/2025 | Universidade pública; resolução inteira sobre IA |
+| Orientações para uso responsável de IA | Pró-Reitoria de Graduação da Unicamp | Universidade pública; orientação oficial sobre IA no ensino |
+| Instrução Normativa Conjunta nº 01/2025: diretrizes éticas no uso de ferramentas de IA | Universidade Estadual do Paraná (Unespar) | Universidade pública; norma de cinco pró-reitorias sobre IA |
+| Portaria nº 39/PRPPG/UFC, de 01/10/2025: uso de IA nos trabalhos acadêmicos da pós-graduação | Universidade Federal do Ceará | Universidade pública; regulamenta o uso de IA |
+| Guia para uso ético e responsável da IA generativa na UFBA | Universidade Federal da Bahia, abril/2025 | Universidade pública; elaborado por GT nomeado pela Portaria da Reitoria nº 345 (o cabeçalho "Pesquisa-Ação" é do modelo gráfico) |
 
 Já virou ficha (ficha-piloto): Referencial para Desenvolvimento e Uso Responsáveis de IA na Educação (MEC, 2026).
 
@@ -41,6 +48,7 @@ Já virou ficha (ficha-piloto): Referencial para Desenvolvimento e Uso Responsá
 | Decreto nº 12.651/2025 | Presidência da República | Trata de pesquisa com seres humanos, não de IA |
 | Diretrizes de Integridade Acadêmica | UFRJ, 2021 | Não cita IA |
 | Regulamento de IA generativa | Faculdade Baiana de Direito | Instituição privada, fora da abrangência |
+| Guia de integridade acadêmica (2024) | Universidade Federal de Goiás | Pergunta 1: IA não é o tema central (só a seção 9 trata de IA). Vai para Leituras de apoio e pode ser citado em "Marcos relacionados" na ficha da Portaria CAPES 494/2026 (decisão de 16/12/2026) |
 
 **Recusados em bloco**, por serem relatórios, estudos, artigos de trabalho, livros ou materiais de terceiros (fora do recorte de documentos oficiais de norma ou orientação):
 
@@ -58,6 +66,6 @@ Aproveitamento: o *Glossary of human-centric artificial intelligence* (Comissão
 - **Princípios de IA da OCDE** (Recomendação do Conselho, 2019, revisada em 2024): buscar o documento oficial.
 - **Plano Brasileiro de IA:** conferir se a ficha deve apontar para a edição final de 2025.
 - **Guia de uso ético de IA da Prefeitura do Rio (serviço público):** decidir se continua no acervo.
-- **Candidatos anteriores, ainda não avaliados** (23/10/2026, `[NÃO VERIFICADO]`): Estratégia Nacional de Escolas Conectadas (Decreto nº 11.713/2023); Lei nº 15.100/2025 (celulares nas escolas); BNC-Formação inicial (Res. CNE/CP nº 4/2024); DigCompEdu (Comissão Europeia, 2017).
+- **Candidatos anteriores, ainda não avaliados** (23/10/2026, `[NÃO VERIFICADO]`): Estratégia Nacional de Escolas Conectadas (Decreto nº 11.713/2023); Lei nº 15.100/2025 (celulares nas escolas); Diretrizes Curriculares Nacionais para a Formação Inicial de Profissionais do Magistério (Res. CNE/CP nº 4/2024); DigCompEdu (Comissão Europeia, 2017).
 - **Normas da SME Rio e da SEEDUC sobre IA nas escolas:** nada encontrado na busca de 23/10/2026.
 - **Homologação do Parecer CNE/CP 15/2026** e a resolução correspondente, quando forem publicadas.

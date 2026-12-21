@@ -13,7 +13,7 @@ data: 2023-09
 ementa: "Orientações para o uso de IA generativa na educação e na pesquisa."
 situacao: "Publicado."
 natureza: "orientador internacional"
-fonte: ""
+fonte: "https://unesdoc.unesco.org/ark:/48223/pf0000386693"
 verificacao: "conhecimento geral [NÃO VERIFICADO o link]."
 registrado_em: 2026-10-23
 ---

@@ -14,7 +14,7 @@ ementa: "Altera a Resolução SME nº 368, de 15 de dezembro de 2022, na forma q
 situacao: "Em vigor [pode ter sido atualizada depois; não verificado]."
 natureza: "vinculante (rede municipal)"
 fonte: "arquivo local: teia3/docs/drive/get/Res-SME-415.pdf"
-verificacao: "conferido no PDF local."
+verificacao: "parcial: conferido no PDF local."
 registrado_em: 2026-10-23
 ---
 # Resolução SME nº 415, de 28 de setembro de 2023 — Atualiza a lista de unidades GET

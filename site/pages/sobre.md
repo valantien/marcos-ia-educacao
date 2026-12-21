@@ -1,6 +1,6 @@
 # Sobre o acervo
 
-**Um acervo como um mapa onde as normas se encontram.**
+<p class="frase-cor" markdown="1">Um acervo como um mapa onde as normas se encontram.</p>
 
 **Uma base aberta de conhecimento sobre os documentos que orientam e regulam a inteligência artificial no ensino. A curadoria é feita por professores. O acervo fica no GitHub e pode ser consultado por pessoas neste site e por assistentes de IA.**
 

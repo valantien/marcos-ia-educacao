@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-24",
+ "gerado_em": "2026-12-20",
  "total": 16,
  "marcos": [
   {
@@ -15,6 +15,7 @@
    "ano": "2026",
    "ementa": "Institui a Política de Inteligência Artificial Fluminense, com Fórum e Comitê de Ética.",
    "situacao": "Publicado no DOERJ em 14/10/2026.",
+   "status": "",
    "natureza": "vinculante (administração estadual)",
    "natureza_grupo": "vinculante",
    "temas": [
@@ -45,6 +46,7 @@
    "ano": "2026",
    "ementa": "Aprovação do parecer sobre Diretrizes para a Utilização da Inteligência Artificial - IA na Educação Brasileira.",
    "situacao": "Aprovado pelo CNE em 01/09/2026; súmula no DOU de 06/10/2026 (Ed. 189, Seção 1, p. 18). Aguardando homologação do MEC, anunciada com mudanças em 13/10/2026.",
+   "status": "",
    "natureza": "vinculante após homologação",
    "natureza_grupo": "vinculante",
    "temas": [
@@ -83,6 +85,7 @@
    "ano": "2026",
    "ementa": "Orienta servidores municipais sobre o uso ético de IA.",
    "situacao": "Publicado.",
+   "status": "",
    "natureza": "orientador (servidores municipais)",
    "natureza_grupo": "orientador",
    "temas": [
@@ -114,6 +117,7 @@
    "ano": "2026",
    "ementa": "Orientações para o uso da IA na educação básica: pilares, frentes de uso e recomendações a gestores.",
    "situacao": "Publicado (lançado em webinar em 08/04/2026).",
+   "status": "",
    "natureza": "orientador (não vinculante)",
    "natureza_grupo": "orientador",
    "temas": [
@@ -149,6 +153,7 @@
    "ano": "2026",
    "ementa": "Reúne diretrizes, princípios e recomendações para promover a integração responsável, ética e socialmente comprometida da inteligência artificial nos processos educacionais, da creche à pós-graduação.",
    "situacao": "Publicado pelo MEC em 2026 (1ª edição, Brasília, fevereiro de 2026). Há versão em inglês: Framework for the Development and Responsible Use of Artificial Intelligence in Education.",
+   "status": "em-vigor",
    "natureza": "orientador (não vinculante)",
    "natureza_grupo": "orientador",
    "temas": [
@@ -190,6 +195,7 @@
    "ano": "2025",
    "ementa": "Define conhecimentos, habilidades e atitudes de letramento em IA para estudantes do ensino primário e secundário.",
    "situacao": "Rascunho em consulta pública desde 22/05/2025; versão final prevista para 2026 [NÃO VERIFICADO se já saiu].",
+   "status": "",
    "natureza": "orientador internacional",
    "natureza_grupo": "orientador",
    "temas": [
@@ -221,6 +227,7 @@
    "ano": "2024",
    "ementa": "Define as competências em IA esperadas de professores.",
    "situacao": "Publicado.",
+   "status": "",
    "natureza": "orientador internacional",
    "natureza_grupo": "orientador",
    "temas": [
@@ -253,6 +260,7 @@
    "ano": "2024",
    "ementa": "Define as competências em IA esperadas de estudantes.",
    "situacao": "Publicado.",
+   "status": "",
    "natureza": "orientador internacional",
    "natureza_grupo": "orientador",
    "temas": [
@@ -260,7 +268,7 @@
     "curriculo"
    ],
    "relacionados": [],
-   "fonte": "",
+   "fonte": "https://unesdoc.unesco.org/ark:/48223/pf0000391105",
    "verificacao": "conhecimento geral [NÃO VERIFICADO o link].",
    "status_verificacao": "nao-conferido",
    "registrado_em": "2026-10-23",
@@ -283,6 +291,7 @@
    "ano": "2024",
    "ementa": "Plano nacional de investimentos e ações em IA para 2024–2028.",
    "situacao": "Vigente como plano.",
+   "status": "",
    "natureza": "orientador",
    "natureza_grupo": "orientador",
    "temas": [
@@ -313,6 +322,7 @@
    "ano": "2024",
    "ementa": "Regras harmonizadas sobre inteligência artificial.",
    "situacao": "Em vigor desde 01/08/2024, com aplicação escalonada.",
+   "status": "",
    "natureza": "vinculante na UE; referência comparada para o Brasil",
    "natureza_grupo": "vinculante",
    "temas": [
@@ -344,6 +354,7 @@
    "ano": "2023",
    "ementa": "Orientações para o uso de IA generativa na educação e na pesquisa.",
    "situacao": "Publicado.",
+   "status": "",
    "natureza": "orientador internacional",
    "natureza_grupo": "orientador",
    "temas": [
@@ -351,7 +362,7 @@
     "orientacao"
    ],
    "relacionados": [],
-   "fonte": "",
+   "fonte": "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
    "verificacao": "conhecimento geral [NÃO VERIFICADO o link].",
    "status_verificacao": "nao-conferido",
    "registrado_em": "2026-10-23",
@@ -374,6 +385,7 @@
    "ano": "2023",
    "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial.",
    "situacao": "Aprovado no Senado em 10/12/2024; em comissão especial na Câmara, sem parecer; última movimentação conhecida em 02/09/2026. Não é lei.",
+   "status": "",
    "natureza": "não vigente",
    "natureza_grupo": "não vigente",
    "temas": [
@@ -406,6 +418,7 @@
    "ano": "2023",
    "ementa": "Institui a Política Nacional de Educação Digital e altera as Leis nºs 9.394/1996 (LDB), 9.448/1997, 10.260/2001 e 10.753/2003.",
    "situacao": "Em vigor.",
+   "status": "",
    "natureza": "vinculante",
    "natureza_grupo": "vinculante",
    "temas": [
@@ -437,6 +450,7 @@
    "ano": "2022",
    "ementa": "Normas sobre Computação na Educação Básica – Complemento à BNCC.",
    "situacao": "Em vigor.",
+   "status": "",
    "natureza": "vinculante",
    "natureza_grupo": "vinculante",
    "temas": [
@@ -468,13 +482,14 @@
    "ano": "2021",
    "ementa": "Primeiro instrumento normativo global sobre ética da IA, adotado pelos Estados-membros.",
    "situacao": "Adotada.",
+   "status": "",
    "natureza": "soft law internacional",
    "natureza_grupo": "orientador",
    "temas": [
     "etica"
    ],
    "relacionados": [],
-   "fonte": "",
+   "fonte": "https://unesdoc.unesco.org/ark:/48223/pf0000381137",
    "verificacao": "conhecimento geral (fato estável); link não incluído.",
    "status_verificacao": "nao-conferido",
    "registrado_em": "2026-10-23",
@@ -497,6 +512,7 @@
    "ano": "2018",
    "ementa": "Lei Geral de Proteção de Dados Pessoais.",
    "situacao": "Em vigor.",
+   "status": "",
    "natureza": "vinculante",
    "natureza_grupo": "vinculante",
    "temas": [

@@ -13,7 +13,7 @@ data: 2021-11
 ementa: "Primeiro instrumento normativo global sobre ética da IA, adotado pelos Estados-membros."
 situacao: "Adotada."
 natureza: "soft law internacional"
-fonte: ""
+fonte: "https://unesdoc.unesco.org/ark:/48223/pf0000381137"
 verificacao: "conhecimento geral (fato estável); link não incluído."
 registrado_em: 2026-10-23
 ---

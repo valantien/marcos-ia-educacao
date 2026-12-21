@@ -1,6 +1,6 @@
 # Design system do site
 
-Como o site é hoje: cores, letras, ícones, componentes e o mapa 3D. Antes de mudar o visual, leia este arquivo. As decisões que levaram a cada escolha estão em [`log-decisoes.md`](log-decisoes.md).
+Como o site é hoje: cores, letras, ícones, componentes e o mapa 3D. Antes de mudar o visual, leia este arquivo. As decisões que levaram a cada escolha estão em [`log-tecnico.md`](log-tecnico.md).
 
 ## Onde fica cada coisa
 
@@ -41,6 +41,8 @@ O site tem modo claro (padrão) e modo escuro, trocados pelo botão sol/lua. O c
 | Palavra-chave | `#978A78` | `#9A8492` |
 
 **Selos de verificação:** Rascunho (magenta), Parcial (amarelo; no escuro, palha), Conferido (verde), Em revisão (laranja). Os valores ficam em `--s-*` no `app.css`.
+
+**Selo de vigência "Revogado" (20/12/2026, decisão 149):** só para fichas com `status: revogado`. Etiqueta com ícone Lucide "ban", contorno e letra na cor do texto (`--ink`), ao lado do selo de verificação; nunca usa cor de selo. No mapa, o marco revogado vira esfera vazada (só a malha), na cor da esfera; nas listas, o nome fica riscado, com "· revogado" ao lado do ano. Classes `.tagr` e `.li .rev` no `app.css`.
 
 Regra: nunca duas cores no mesmo link.
 

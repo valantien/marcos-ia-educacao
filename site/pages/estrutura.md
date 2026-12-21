@@ -12,13 +12,16 @@ marcos-ia-educacao/
   LICENSE.md           licenças do conteúdo e do código
   CONTRIBUTING.md      como contribuir (resumo)
   corpus/              as fichas dos marcos (um arquivo .md por documento)
+    CONTEXT.md         guia curto da pasta, com links para as regras
     br/                Brasil: federal, estadual e municipal
     int/               organismos internacionais e blocos
     fora-do-recorte/   fichas que saíram do acervo, guardadas para registro
-  docs/                documentação do repositório
-  scripts/             indice.py (índice, pendências e dados), site.py (monta o site)
+  docs/                documentação do repositório e os registros (log-*.md)
+  scripts/             indice.py (índice, pendências e dados), site.py (monta o site),
+                       selos.py (os selos de verificação, lidos pelos dois scripts)
                        e graph-libs/ (receita das bibliotecas do mapa 3D)
   site/                o site público, publicado pelo GitHub Actions
+    CONTEXT.md         guia curto da pasta: o que é escrito à mão e o que é gerado
     assets/            visual do site e imagens: covers/ (capas), logos/, diagrams/
 ```
 
@@ -56,6 +59,14 @@ Para crescer, basta criar a pasta que falta: um estado novo é `corpus/br/estadu
 - Exceção: os arquivos-padrão da raiz, que ficam em maiúsculas por convenção (`README.md`, `AGENTS.md`, `CLAUDE.md`).
 - **Ficha:** `AAAA-tipo-numero-assunto-curto.md` (ex.: `2026-parecer-cne-cp-15-diretrizes-ia.md`). O nome do arquivo, sem `.md`, é também o `id` do marco.
 - **Capa:** `site/assets/covers/<id>.png`, com o mesmo `id` da ficha.
+
+## Registros
+
+Escritos à mão, o mais recente no topo:
+
+- `docs/log-curadoria.md`: o que aconteceu com cada marco (revogações, links oficiais, mudanças de selo), em linguagem simples.
+- `docs/log-tecnico.md`: registro técnico, com as decisões sobre site, scripts, pastas e regras.
+- `docs/log-triagem.md`: documentos avaliados para entrar no acervo, aceitos ou recusados, e por quê.
 
 ## Arquivos gerados
 

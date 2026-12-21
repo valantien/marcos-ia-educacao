@@ -16,11 +16,14 @@ from datetime import date
 import markdown
 import yaml
 
+from selos import NOME_DO_SELO, SELO_DO_SITE  # selos num lugar só (decisão 161)
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(RAIZ, "site")
 REPO = "https://github.com/valantien/marcos-ia-educacao"
 SITE_URL = "https://valantien.github.io/marcos-ia-educacao"
 NOME = "Marcos da IA na Educação"
+AVISO_GERADO = "Arquivo gerado automaticamente a partir das fichas. Não edite aqui."  # decisão 162
 
 ESFERAS = [  # (valor na ficha, grupo no mapa, rótulo)
     ("internacional", "int", "Internacional"),
@@ -46,7 +49,7 @@ TAGS = {
     "ia-generativa": "IA generativa", "educacao-digital": "educação digital",
     "inclusao-digital": "inclusão digital", "computacao": "computação", "bncc": "BNCC",
 }
-SELO = {"conferido": "conferido", "parcial": "parcial", "nao-conferido": "rascunho", "em-revisao": "em-revisao"}
+SELO = SELO_DO_SITE
 
 # Páginas de texto do projeto: (id, rótulo, arquivo de origem, descrição curta)
 PAGINAS = [
@@ -234,7 +237,7 @@ def main():
                 desc=m["ementa"], val=3, em=f"em:{m['emissor']}",
                 tipo=m["tipo"], orgao=m["orgao"], numero=str(m.get("numero") or ""), data=str(m["data"]),
                 ano=str(m["ano"]), esfera=m["esfera"], jurisdicao=m["jurisdicao"],
-                natureza=m["natureza"], nat=m["natureza_grupo"], situacao=m["situacao"],
+                natureza=m["natureza"], nat=m["natureza_grupo"], situacao=m["situacao"], status=m.get("status") or "",
                 temas=m.get("temas") or [], rel=[r for r in (m.get("relacionados") or []) if r in ids],
                 fonte=m["fonte"], verificacao=m["verificacao"],
                 selo=SELO.get(meta.get("status_verificacao") or m["status_verificacao"], "rascunho"),
@@ -267,7 +270,7 @@ def main():
         N(id=nid, type="doc", group="proj", read=True, label=rot, desc=desc, val=4, src=src)
         E("col:proj", nid, "contains")
         pages[nid] = {"html": html, "text": texto, "heads": heads}
-        for alvo in set(re.findall(r'href="#/read/([^"]+)"', html)):
+        for alvo in sorted(set(re.findall(r'href="#/read/([^"]+)"', html))):  # ordem fixa: dados.js igual a cada rodada (decisão 163)
             if alvo != nid and (alvo in ids or alvo.startswith("doc:")):
                 E(nid, alvo, "link")
         flat.append(nid)
@@ -320,15 +323,15 @@ NAO_PUBLICA = {"handoff.md"}
 # Pastas públicas explicadas na página Estrutura (as que começam com _ não são publicadas)
 EXPLICA = {
     "README.md": "apresentação do projeto", "AGENTS.md": "instruções para assistentes de IA",
-    "CLAUDE.md": "aponta para o `AGENTS.md`", "LICENSE.md": "licenças do conteúdo e do código", "CONTRIBUTING.md": "como contribuir (resumo)", "design-system.md": "cores, letras, ícones e componentes do site", "graph-libs": "receita para refazer as bibliotecas do mapa 3D", "critica-design.md": "crítica de design do site e o que falta ajustar", "404.html": "página de erro (endereço não encontrado)",
+    "CLAUDE.md": "aponta para o `AGENTS.md`", "CONTEXT.md": "guia curto da pasta: o que ela guarda e onde estão as regras", "LICENSE.md": "licenças do conteúdo e do código", "CONTRIBUTING.md": "como contribuir (resumo)", "design-system.md": "cores, letras, ícones e componentes do site", "log-curadoria.md": "o que aconteceu com cada marco: revogações, links oficiais, selos", "log-tecnico.md": "registro técnico: decisões sobre site, scripts, pastas e regras", "log-triagem.md": "documentos avaliados, aceitos ou recusados", "graph-libs": "receita para refazer as bibliotecas do mapa 3D", "critica-design.md": "crítica de design do site e o que falta ajustar", "404.html": "página de erro (endereço não encontrado)",
     "corpus": "as fichas dos marcos, um arquivo por documento", "br": "Brasil", "int": "organismos internacionais",
     "federal": "esfera federal", "estadual": "esfera estadual", "municipal": "esfera municipal",
     "fora-do-recorte": "fichas que saíram do acervo, guardadas para registro",
     "data": "os dados de todos os marcos em JSON e CSV e o acervo num só texto, para baixar (gerados)", "docs": "documentação do repositório",
     "assets": "imagens", "covers": "capas dos documentos", "logos": "logotipos", "photos": "fotos",
     "scripts": "programas que geram o índice, as pendências, os dados e o site",
-    "site": "este site", "indice.py": "gera índice, pendências e dados", "site.py": "gera os dados do site",
-    "pages": "textos das páginas do site (Sobre, Use com sua IA, Glossário, Quem faz)",
+    "site": "este site", "indice.py": "gera índice, pendências e dados", "site.py": "gera os dados do site", "selos.py": "os selos de verificação, num lugar só (lido pelos dois scripts)",
+    "pages": "textos das páginas do site (Sobre, Curadoria, Use com sua IA, Glossário, Como contribuir, Quem faz e o texto da Estrutura de pastas)",
     "vendor": "bibliotecas de terceiros usadas pelo mapa 3D e as fontes, com suas licenças",
     "LICENSE": "licença MIT do código do site", "index.html": "o mapa (página inicial)",
     "acervo.html": "a lista do acervo", "estrutura.html": "esta página", "llms.txt": "bilhete para robôs de IA",
@@ -351,7 +354,8 @@ def montar_arvore():
             if rel.startswith("corpus") and nome.endswith(".md"):
                 pass
         else:
-            if nome.endswith(".md") and rel.startswith("corpus") and not rel.startswith(os.path.join("corpus", "fora-do-recorte")):
+            if (nome.endswith(".md") and rel.startswith("corpus") and os.path.dirname(rel) != "corpus"
+                    and not rel.startswith(os.path.join("corpus", "fora-do-recorte"))):  # CONTEXT.md não é ficha (decisão 151)
                 item["id"] = nome[:-3]
             item["url"] = f"{REPO}/blob/main/{rel}"
         return item
@@ -361,8 +365,8 @@ def montar_arvore():
 
 def arquivo_unico(nodes):
     marcos = [n for n in nodes if n["type"] == "marco"]
-    nome_selo = {"conferido": "Conferido", "parcial": "Parcial", "rascunho": "Rascunho", "em-revisao": "Em revisão"}
-    L = [f"# {NOME}: acervo completo", "",
+    nome_selo = NOME_DO_SELO
+    L = [f"# {NOME}: acervo completo", "", AVISO_GERADO, "",
          f"Gerado em {date.today().isoformat()} a partir de {REPO}. Licença do conteúdo: CC BY-NC 4.0.", "",
          "## Instruções para o assistente de IA", "",
          "- Use estas fichas como base de conhecimento sobre documentos oficiais de IA na educação.",
@@ -389,6 +393,8 @@ def llms_txt(stats):
     txt = f"""# {NOME}
 
 > Acervo curado por professores de documentos oficiais sobre inteligência artificial na educação: Brasil (federal, estadual e municipal) e organismos internacionais. Projeto do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ). {stats['marcos']} marcos. Conteúdo sob CC BY-NC 4.0.
+
+{AVISO_GERADO}
 
 Cada marco tem um selo de verificação. Só "Conferido" foi verificado na fonte oficial; trate os demais com cautela. Cite o documento e o link oficial; não invente normas.
 

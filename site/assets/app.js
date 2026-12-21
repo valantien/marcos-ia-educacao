@@ -70,7 +70,10 @@ const cssDot = n => `var(--c-${COLOR[n.group] ? n.group : 'root'})`;
 
 const layerOn = Object.assign(Object.fromEntries(LAYERS.map(l => [l.key, !l.off])), store.get('layers', {}));
 const visible = n => n.group === 'root' || !!layerOn[n.group];
-const seloHTML = n => `<span class="selo ${n.selo}">${SELO[n.selo] || n.selo}</span>`;
+const BAN = '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>';
+// selo de vigência (decisão 149), separado do selo de verificação e sem cor de selo
+const vigHTML = n => n.status === 'revogado' ? `<span class="tagr" title="Documento revogado: ${esc(n.situacao || '')}">${BAN}revogado</span>` : '';
+const seloHTML = n => `<span class="selo ${n.selo}">${SELO[n.selo] || n.selo}</span>` + vigHTML(n);
 
 // ------------------------------------------------------------------ state
 const S = {
@@ -160,6 +163,7 @@ function makeNode(n) {
     color: c, emissive: c.clone(), emissiveIntensity: n.type === 'root' ? .22 : .14, roughness: .32, metalness: 0,
     transparent: true, opacity: n._o, flatShading: geo !== GEO.sphere,
   });
+  if (n.status === 'revogado') { mat.wireframe = true; mat.emissiveIntensity = .05; } // marco revogado vazado (decisão 149)
   const core = new THREE.Mesh(geo, mat);
   core.scale.setScalar(r * coreK(n));
   if (geo === GEO.tet) core.rotation.set(Math.random() * 6.28, Math.random() * 6.28, 0);
@@ -808,7 +812,7 @@ function renderInfo(n) {
     const ms = edgeIds(n, 'contains', 'out');
     h += kicker(n, esc(n.sub || '')) + `<h2>${esc(n.label)}</h2>` +
       `<div class="meta"><span><b>${ms.length}</b> marco${ms.length !== 1 ? 's' : ''} no acervo</span></div>` +
-      group('Marcos', ms.map(id => { const m = byId.get(id); return `<button class="li" data-go="${esc(id)}" style="--dot:${cssDot(m)}"><span class="sd ${m.selo}" title="${SELO[m.selo]}"></span><span>${esc(m.label)}</span><span class="m">${esc(m.ano)}</span></button>`; }).join(''), ms.length);
+      group('Marcos', ms.map(id => { const m = byId.get(id); return `<button class="li" data-go="${esc(id)}" style="--dot:${cssDot(m)}"><span class="sd ${m.selo}" title="${SELO[m.selo]}"></span><span${m.status === 'revogado' ? ' class="rev"' : ''}>${esc(m.label)}</span><span class="m">${esc(m.ano)}${m.status === 'revogado' ? ' · revogado' : ''}</span></button>`; }).join(''), ms.length);
   } else if (T === 'esfera') {
     const ems = edgeIds(n, 'contains', 'out');
     const total = ems.reduce((a, id) => a + edgeIds(byId.get(id), 'contains', 'out').length, 0);
