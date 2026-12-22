@@ -26,15 +26,15 @@ id_externo: "UNESDOC pf0000386162"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, ano de publicação e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores."
+verificacao_nota: "Título, órgão, ano de publicação e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # International Forum on AI and Education: Steering AI to Empower Teachers and Transform Teaching (Analytical Report)
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano de publicação e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

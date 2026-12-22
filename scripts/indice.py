@@ -4,7 +4,7 @@ site/data/corpus.csv) a partir do cabeçalho YAML de cada marco.
 Uso: python3 scripts/indice.py  (rodar na raiz do acervo)
 Os arquivos gerados não devem ser editados à mão.
 """
-import csv, glob, json, os, re, sys
+import csv, glob, json, os, re, sys, unicodedata
 from collections import defaultdict
 from datetime import date
 import yaml
@@ -16,6 +16,11 @@ PASTAS_MARCOS = {"br", "int"}  # subpastas de corpus/ lidas pelo script
 ESFERAS = ["internacional", "federal", "estadual", "municipal", "entidade"]
 OBRIGATORIOS = ["id", "titulo", "tipo", "esfera", "jurisdicao", "emissor", "data",
                 "ementa", "situacao", "natureza", "temas", "fonte", "verificacao"]
+
+
+def alfabetica(texto):
+    """Chave de ordem alfabética: ignora acentos e maiúsculas."""
+    return "".join(c for c in unicodedata.normalize("NFD", str(texto)) if not unicodedata.combining(c)).casefold()
 
 
 def e_referencia(m):
@@ -54,7 +59,9 @@ def main():
     arquivos = [f for f in glob.glob(os.path.join(RAIZ, "corpus", "*", "**", "*.md"), recursive=True)
                 if os.path.relpath(f, os.path.join(RAIZ, "corpus")).split(os.sep)[0] in PASTAS_MARCOS
                 and not os.path.basename(f).startswith("_")]
-    marcos = sorted((ler(f) for f in arquivos), key=lambda m: str(m["data"]), reverse=True)
+    # do mais novo para o mais antigo; na mesma data, ordem alfabética do título (decisão 203)
+    marcos = sorted((ler(f) for f in arquivos), key=lambda m: (alfabetica(m["titulo"]), m["id"]))
+    marcos.sort(key=lambda m: str(m["data"]), reverse=True)
     ids = {m["id"] for m in marcos}
     for m in marcos:
         for r in m.get("relacionados") or []:
@@ -125,6 +132,12 @@ def secoes(corpo):
         t = re.sub(r"(?:\n+---\s*)?(?:\n*<!--.*?-->\s*)+$", "", t, flags=re.S).strip()
         limpo[k] = t
     return limpo
+
+
+def em_resumo(corpo):
+    """Texto do quadro "Em resumo", usado pelas referências no lugar da seção Resumo (decisão 199)."""
+    m = re.search(r"^> \*\*Em resumo\.\*\*([^\n]*(?:\n>[^\n]*)*)", corpo, re.M)
+    return re.sub(r"\s*\n>\s*", " ", m.group(1)).strip() if m else ""
 
 
 def validar_esquema(dados):
@@ -205,7 +218,7 @@ def exportar(marcos, hoje):
             "verificacao": m["verificacao"], "verificacao_nota": str(m.get("verificacao_nota") or ""),
             "status_verificacao": status_verificacao(m["verificacao"]),
             "registrado_em": str(m.get("registrado_em", "")), "arquivo": m["_arquivo"],
-            "resumo": s.get("resumo", ""), "na_pratica": s.get("o que significa na prática", ""),
+            "resumo": s.get("resumo") or em_resumo(m["_corpo"]), "na_pratica": s.get("o que significa na prática", ""),
             "nota_gt": s.get("nota do gt", ""),
             "observacoes": s.get("observações", s.get("observacoes", "")),
         }

@@ -26,15 +26,15 @@ id_externo: "UNESDOC pf0000384003"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgãos, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores."
+verificacao_nota: "Título, órgãos, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Education and blockchain
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgãos, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

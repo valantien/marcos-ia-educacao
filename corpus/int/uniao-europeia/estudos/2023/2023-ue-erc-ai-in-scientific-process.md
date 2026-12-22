@@ -26,15 +26,15 @@ id_externo: "DOI 10.2828/10694; ISBN 978-92-9215-123-2; JZ-02-23-346-EN-N"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo e a validação por dois curadores."
+verificacao_nota: "Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Foresight: Use and impact of Artificial Intelligence in the scientific process
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

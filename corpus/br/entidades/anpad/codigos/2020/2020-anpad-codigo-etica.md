@@ -26,15 +26,15 @@ id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Data e aprovação conferidas na cópia local; o link leva ao site da ANPAD, falta achar o link direto do código e a conferência por dois curadores."
+verificacao_nota: "Data e aprovação conferidas na cópia local; o link leva ao site da ANPAD, falta achar o link direto do código."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Código de Ética da ANPAD
 
-> [!WARNING]
-> **Verificação: Rascunho.** Data e aprovação conferidas na cópia local; o link leva ao site da ANPAD, falta achar o link direto do código e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta achar o link direto do código.
 
 | | |
 |---|---|

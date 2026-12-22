@@ -20,21 +20,21 @@ ementa: "Disciplina o uso de ferramentas de Inteligência Artificial (IA) e de I
 status: "em-vigor"
 situacao: "Assinada em 01/06/2026 (Processo SEI nº 25388.000033/2026-21, SEI nº 6277864); passa a produzir efeitos 60 dias após a publicação (art. 18). Vinculante no âmbito da ENSP/Fiocruz."
 natureza: vinculante
-fonte: "https://ensp.fiocruz.br/"
+fonte: "https://informe.ensp.fiocruz.br/assets/anexos/5ed838d9f860fa3f9f09e181d68d5069.PDF"
 fonte_copia: ""
 id_externo: "SEI 25388.000033/2026-21"
 como_citar: "FUNDAÇÃO OSWALDO CRUZ. Escola Nacional de Saúde Pública Sergio Arouca. Portaria nº 69, de 1º de junho de 2026. Disciplina o uso de ferramentas de Inteligência Artificial (IA) e de Inteligência Artificial generativa (IA Gen), bem como estabelece diretrizes para a verificação de similaridade e de integridade acadêmica. Rio de Janeiro: ENSP/Fiocruz, 2026."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); o link leva ao portal da ENSP/Fiocruz, falta localizar o link direto de publicação oficial e conferir por dois curadores."
+verificacao_nota: "Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); link direto do PDF registrado em 22/12/2026; falta conferir por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Portaria ENSP/Fiocruz nº 69/2026 — Uso de IA e integridade acadêmica na ENSP
 
 > [!WARNING]
-> **Verificação: Rascunho.** Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); o link leva ao portal da ENSP/Fiocruz, falta localizar o link direto de publicação oficial e conferir por dois curadores.
+> **Verificação: Rascunho.** Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); link direto do PDF registrado em 22/12/2026; falta conferir por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Em vigor (efeitos 60 dias após publicação, art. 18) |
 | **Nível de ensino** | Pós-graduação (stricto sensu, lato sensu e qualificação profissional) |
 | **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao #protecao-de-dados |
-| **Link** | [portal ENSP/Fiocruz](https://ensp.fiocruz.br/) |
+| **Link** | [PDF oficial (Informe ENSP)](https://informe.ensp.fiocruz.br/assets/anexos/5ed838d9f860fa3f9f09e181d68d5069.PDF) |
 
 > [!NOTE]
 > **Ementa oficial:** Esta Portaria tem por objeto disciplinar o uso de ferramentas de Inteligência Artificial (IA) e de Inteligência Artificial generativa (IA Gen), bem como estabelecer diretrizes para a verificação de similaridade e de integridade acadêmica, aplicando-se a todos os trabalhos e atividades de Ensino e de Pesquisa desenvolvidos no âmbito da Escola Nacional de Saúde Pública Sergio Arouca (ENSP/Fiocruz) (art. 1º).

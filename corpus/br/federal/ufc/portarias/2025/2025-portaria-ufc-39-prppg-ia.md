@@ -20,21 +20,21 @@ ementa: "Dispõe sobre a obrigatoriedade de submissão de trabalhos acadêmicos 
 status: "em-vigor"
 situacao: "Assinada em 01/10/2025 e publicada no Boletim de Serviço Eletrônico em 02/10/2025 (Processo SEI nº 23067.053369/2025-11, SEI nº 5914231); revoga a Portaria nº 36/PRPPG/UFC (art. 10). Conferir na fonte oficial se houve aditivos ou alterações posteriores."
 natureza: vinculante
-fonte: "https://prppg.ufc.br/"
+fonte: "https://prppg.ufc.br/wp-content/uploads/2025/10/portaria-no-39-prppg-ufc.pdf"
 fonte_copia: ""
 id_externo: "SEI 23067.053369/2025-11"
 como_citar: "UNIVERSIDADE FEDERAL DO CEARÁ. Pró-Reitoria de Pesquisa e Pós-Graduação. Portaria nº 39/PRPPG/UFC, de 1º de outubro de 2025. Dispõe sobre a obrigatoriedade de submissão de trabalhos acadêmicos à ferramenta de verificação de similaridade e regulamenta o uso de Inteligência Artificial (IA) nos trabalhos acadêmicos e de conclusão de curso da Pós-Graduação da Universidade Federal do Ceará. Fortaleza: UFC, Boletim de Serviço Eletrônico, 2 out. 2025."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); o link leva ao portal da PRPPG/UFC, falta localizar o link direto da Portaria (e conferir eventuais aditivos de transição) e validar por dois curadores."
+verificacao_nota: "Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); link direto do PDF registrado em 22/12/2026; falta conferir eventuais aditivos de transição e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Portaria nº 39/PRPPG/UFC (2025) — Verificação de similaridade e uso de IA na pós-graduação da UFC
 
 > [!WARNING]
-> **Verificação: Rascunho.** Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); o link leva ao portal da PRPPG/UFC, falta localizar o link direto da Portaria (e conferir eventuais aditivos de transição) e validar por dois curadores.
+> **Verificação: Rascunho.** Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); link direto do PDF registrado em 22/12/2026; falta conferir eventuais aditivos de transição e validar por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Em vigor (Boletim de Serviço Eletrônico de 02/10/2025; conferir eventuais aditivos) |
 | **Nível de ensino** | Pós-graduação stricto sensu |
 | **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao |
-| **Link** | [portal PRPPG/UFC](https://prppg.ufc.br/) |
+| **Link** | [PDF oficial (PRPPG/UFC)](https://prppg.ufc.br/wp-content/uploads/2025/10/portaria-no-39-prppg-ufc.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Dispõe sobre a obrigatoriedade de submissão de trabalhos acadêmicos à ferramenta de verificação de similaridade e regulamenta o uso de Inteligência Artificial (IA) nos trabalhos acadêmicos e de conclusão de curso da Pós-Graduação da Universidade Federal do Ceará.

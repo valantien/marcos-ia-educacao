@@ -26,15 +26,15 @@ id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, editora e licença conferidos na cópia local; link oficial localizado no Cetic.br, falta abrir e conferir por dois curadores."
+verificacao_nota: "Título, editora e licença conferidos na cópia local; link oficial localizado no Cetic.br, falta abrir o link."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Inteligência artificial na educação: usos, oportunidades e riscos no cenário brasileiro (Estudos Setoriais NIC.br)
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, editora e licença conferidos na cópia local; link oficial localizado no Cetic.br, falta abrir e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|

@@ -20,21 +20,21 @@ ementa: "Aprova as diretrizes para o uso ético, transparente e responsável da 
 status: "em-vigor"
 situacao: "Aprovada ad referendum em 21/08/2024 pelo CONSUN/PUCPR, com vigência a partir do 2º semestre de 2024; vinculante no âmbito da PUCPR. Marco por exceção registrada pelo maintainer em 10/12/2026 (instituição privada com norma bem estruturada sobre IA no ensino superior)."
 natureza: vinculante
-fonte: "https://www.pucpr.br/"
+fonte: "https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf"
 fonte_copia: ""
 id_externo: ""
 como_citar: "PONTIFÍCIA UNIVERSIDADE CATÓLICA DO PARANÁ. Conselho Universitário. Resolução nº 274/2024 – CONSUN, de 21 de agosto de 2024. Diretrizes para o uso da Inteligência Artificial na PUCPR. Curitiba: PUCPR, 2024."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; o link leva ao portal da PUCPR, falta localizar o link direto da Resolução, conferir a ementa literal e os artigos no PDF e validar por dois curadores."
+verificacao_nota: "Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; link direto do PDF registrado em 22/12/2026; falta conferir a ementa literal e os artigos no PDF e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Resolução CONSUN nº 274/2024 (PUCPR) — Diretrizes para uso da Inteligência Artificial na PUCPR
 
 > [!WARNING]
-> **Verificação: Rascunho.** Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; o link leva ao portal da PUCPR, falta localizar o link direto da Resolução, conferir a ementa literal e os artigos no PDF e validar por dois curadores.
+> **Verificação: Rascunho.** Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; link direto do PDF registrado em 22/12/2026; falta conferir a ementa literal e os artigos no PDF e validar por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Em vigor desde o 2º semestre de 2024 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #diretrizes #ia-generativa #integridade-academica #avaliacao #etica |
-| **Link** | [portal PUCPR](https://www.pucpr.br/) |
+| **Link** | [PDF oficial (PUCPR)](https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Estabelece as Diretrizes para o uso da Inteligência Artificial na Pontifícia Universidade Católica do Paraná (PUCPR) [síntese; conferir ementa literal da Resolução no PDF oficial].

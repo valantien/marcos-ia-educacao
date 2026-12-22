@@ -129,6 +129,8 @@ def limpar_corpo(md):
     md = re.sub(r"(?:^\|.*\|\s*\n)+", lambda m: "" if "**Tipo**" in m.group(0) else m.group(0), md, flags=re.M)
     # aviso de verificação (o selo já aparece no topo)
     md = re.sub(r"^> \[!\w+\]\n> \*\*Verificação:[^\n]*(?:\n>[^\n]*)*\n?", "", md, flags=re.M)
+    # aviso das referências (a página já traz a mesma frase no topo; decisão 198)
+    md = re.sub(r"^> \[!\w+\]\n> \*\*Documento de referência\.\*\*[^\n]*(?:\n>[^\n]*)*\n?", "", md, flags=re.M)
     # a seção de relacionados vira lista clicável no site
     md = re.sub(r"^## Marcos relacionados\s*\n(?:(?!^## ).*\n?)*", "", md, flags=re.M)
     md = tirar_conferencia(md)
@@ -191,9 +193,10 @@ def regras_estrutura(ids_marcos):
     return html.replace('href="#/read/', 'href="index.html#/read/')
 
 
-def resumo_curto(md):
+def resumo_curto(md, reserva=""):
+    """Seção Resumo da ficha em texto simples; sem ela, usa a reserva (resumo do corpus.json)."""
     m = re.search(r"^## Resumo\s*\n(.*?)(?=^## |\Z)", md, re.S | re.M)
-    t = m.group(1) if m else ""
+    t = m.group(1) if m else reserva
     t = re.sub(r"[*_`>\[\]]", "", t)
     t = re.sub(r"^\s*-\s*", "", t, flags=re.M)
     t = re.sub(r"\s+", " ", t).strip()
@@ -268,7 +271,7 @@ def main():
                 referencia=str(meta.get("referencia", "")).lower() in ("sim", "true", "yes"),
                 niveis=meta.get("niveis") or [], citar=meta.get("como_citar") or "",
                 conferido_em=str(meta.get("conferido_em") or ""), capa=(capa[len("site/"):] if capa.startswith("site/") else "../" + capa) if capa else "",
-                arquivo=m["arquivo"], resumo=resumo_curto(corpo),
+                arquivo=m["arquivo"], resumo=resumo_curto(corpo, m.get("resumo") or ""),
             )
             N(**node)
             pages[m["id"]] = {"html": html, "text": texto, "heads": heads}

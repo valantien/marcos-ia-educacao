@@ -26,15 +26,15 @@ id_externo: "DOI 10.1787/062a7394-en"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores."
+verificacao_nota: "Título, órgão, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

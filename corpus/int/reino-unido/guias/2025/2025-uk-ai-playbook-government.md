@@ -26,15 +26,15 @@ id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, data de publicação e link oficial conferidos em buscas sobre o GOV.UK; falta abrir o documento original em inglês e a validação por dois curadores."
+verificacao_nota: "Título, órgão, data de publicação e link oficial conferidos em buscas sobre o GOV.UK; falta abrir o documento original em inglês."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Artificial Intelligence Playbook for the UK Government
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de publicação e link oficial conferidos em buscas sobre o GOV.UK; falta abrir o documento original em inglês e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o documento original em inglês.
 
 | | |
 |---|---|

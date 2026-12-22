@@ -26,15 +26,15 @@ id_externo: "UNESDOC pf0000391216"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Títulos, organização editorial (Maarit Jaakkola), anos e códigos UNESDOC das edições em português (pf0000391216, 2024) e inglês (pf0000384551, 2023) conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores."
+verificacao_nota: "Títulos, organização editorial (Maarit Jaakkola), anos e códigos UNESDOC das edições em português (pf0000391216, 2024) e inglês (pf0000384551, 2023) conferidos no catálogo da UNESCO; falta conferir o texto completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Reportagens sobre inteligência artificial: um manual para educadores de jornalismo
 
-> [!WARNING]
-> **Verificação: Rascunho.** Títulos, organização editorial (Maarit Jaakkola), anos e códigos UNESDOC das edições em português (`pf0000391216`, 2024) e inglês (`pf0000384551`, 2023) conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

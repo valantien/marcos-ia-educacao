@@ -20,21 +20,21 @@ ementa: "Orienta estudantes, docentes, pesquisadores e técnicos da Universidade
 status: "em-vigor"
 situacao: "Publicado em abril de 2025 por GT multidisciplinar nomeado pela Portaria da Reitoria nº 345 da UFBA; orientador institucional no âmbito da UFBA."
 natureza: orientador
-fonte: "https://www.ufba.br/"
+fonte: "https://ufba.br/sites/portal.ufba.br/files/guia_para_uso_etico_e_responsavel_da_inteligencia_artificial_generativa_na_universidade_federal_da_bahia.pdf"
 fonte_copia: ""
 id_externo: ""
 como_citar: "UNIVERSIDADE FEDERAL DA BAHIA. Guia para uso ético e responsável da Inteligência Artificial Generativa na Universidade Federal da Bahia. Salvador: UFBA, abr. 2025."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; o link leva ao portal da UFBA, falta localizar o link direto do PDF oficial, extrair trechos literais e validar por dois curadores."
+verificacao_nota: "Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Guia para uso ético e responsável da Inteligência Artificial Generativa na UFBA
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; o link leva ao portal da UFBA, falta localizar o link direto do PDF oficial, extrair trechos literais e validar por dois curadores.
+> **Verificação: Rascunho.** Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais e validar por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Publicado em abril de 2025 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #ia-generativa #orientacao #etica #governanca #protecao-de-dados #integridade-academica |
-| **Link** | [portal UFBA](https://www.ufba.br/) |
+| **Link** | [PDF oficial (UFBA)](https://ufba.br/sites/portal.ufba.br/files/guia_para_uso_etico_e_responsavel_da_inteligencia_artificial_generativa_na_universidade_federal_da_bahia.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Orientações institucionais da UFBA sobre fundamentos, riscos, governança, transparência e uso ético da inteligência artificial generativa pela comunidade universitária [síntese; conferir texto oficial no PDF].

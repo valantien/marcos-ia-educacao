@@ -19,10 +19,10 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Governo da França — Conseil de l'intelligence artificielle et du numérique (CIANum) · **Esfera:** internacional · **Data:** 2026-11-10
 - **Natureza:** orientador · **Situação:** Entregue em 10 de novembro de 2026 ao Presidente da República Francesa pela comissão « IA générative et vulnérabilités » do CIANum; relatório consultivo de governo estrangeiro.
-- **Link oficial:** https://www.conseil-ia-numerique.fr/
+- **Link oficial:** https://www.vie-publique.fr/rapport/305341-proteger-sans-empecher-nos-vulnerabilites-au-temps-de-l-ia-generative
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, comissão autora (CIANum), data de entrega (10/11/2026) e eixos principais conferidos em registros públicos franceses (Élysée, CIANum e Vie-publique); o link aponta provisoriamente para o portal oficial do CIANum — falta registrar a URL direta do relatório e concluir a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -31,7 +31,7 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 | **Data** | Entregue em 10 de novembro de 2026. |
 | **Natureza** | Relatório consultivo (governo estrangeiro) |
 | **Referência** | Documento de referência: não é marco (relatório consultivo de governo de outro país, fora do recorte de normas brasileiras e organismos internacionais (perguntas 3 e 4 da Curadoria)), mas ajuda a entender os marcos de proteção de menores e letramento em IA. |
-| **Link** | [portal oficial do CIANum](https://www.conseil-ia-numerique.fr/) |
+| **Link** | [página oficial do relatório (Vie-publique)](https://www.vie-publique.fr/rapport/305341-proteger-sans-empecher-nos-vulnerabilites-au-temps-de-l-ia-generative) |
 
 > [!IMPORTANT]
 > **Em resumo.** Analisa riscos individuais e coletivos da IA generativa — como "dívida cognitiva", dependência emocional em chatbots por crianças e adolescentes, desinformação e o avanço de uma "economia da cognição" — e propõe 18 recomendações para avaliar sistemas antes e depois de chegarem ao público e fortalecer o letramento em IA desde cedo. Útil como referência comparada para debates sobre proteção de menores e educação crítica.
@@ -45,8 +45,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 17 de julho de 2026 pela OECD Publishing (OECD Education Spotlights, nº 23); análise temática curta.
 - **Link oficial:** https://doi.org/10.1787/c4e5621f-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -69,8 +69,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 19 de fevereiro de 2026 pela OECD Publishing; guia internacional geral de devida diligência, sem parte dedicada à educação.
 - **Link oficial:** https://doi.org/10.1787/41671712-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -93,8 +93,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 3 de fevereiro de 2026 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 55); estudo prospectivo geral.
 - **Link oficial:** https://doi.org/10.1787/cb41117a-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -117,8 +117,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 19 de janeiro de 2026 pela OECD Publishing; relatório analítico internacional (não é norma nem orientação institucional).
 - **Link oficial:** https://doi.org/10.1787/062a7394-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -141,8 +141,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 15 de dezembro de 2025 pela Cambridge University Press; livro acadêmico de editora universitária internacional.
 - **Link oficial:** https://doi.org/10.1017/9781009572248
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, editora, data de publicação e DOI conferidos no catálogo da Cambridge Core; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -165,8 +165,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 7 de novembro de 2025 pela OECD Publishing; quadro conceitual da iniciativa High Performing Systems for Tomorrow.
 - **Link oficial:** https://doi.org/10.1787/73d7cb96-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -194,8 +194,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 25 de setembro de 2025 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 46); estudo analítico.
 - **Link oficial:** https://doi.org/10.1787/1e3dffa9-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -218,8 +218,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 3 de setembro de 2025 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 44); estudo de política geral de IA.
 - **Link oficial:** https://doi.org/10.1787/02f73362-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -242,8 +242,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 28 de maio de 2025 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 36); estudo setorial fora da educação.
 - **Link oficial:** https://doi.org/10.1787/5fbd42ab-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -266,8 +266,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 23 de maio de 2025 pela OECD Publishing (OECD Education Spotlights, nº 20); análise temática curta.
 - **Link oficial:** https://doi.org/10.1787/ca56c7d6-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -346,8 +346,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 10 de fevereiro de 2025 no portal GOV.UK (atualiza e substitui o Generative AI Framework for HMG, de janeiro de 2024); guia de governo estrangeiro para o setor público em geral.
 - **Link oficial:** https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de publicação e link oficial conferidos em buscas sobre o GOV.UK; falta abrir o documento original em inglês e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o documento original em inglês.
 
 | | |
 |---|---|
@@ -375,8 +375,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 2025 pela UNESCO (mês não conferido); coletânea de ensaios de diversos autores.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000395236
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -392,6 +392,30 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
+## Brasil: relatório de avaliação de prontidão para ética na inteligência artificial
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** UNESCO (Representação no Brasil) · **Esfera:** internacional · **Data:** 2025
+- **Natureza:** orientador · **Situação:** Publicado em 2025 pela UNESCO (mês não conferido); relatório de diagnóstico nacional aplicando a metodologia RAM.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000393091
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Relatório |
+| **Órgão** | UNESCO (Representação no Brasil) |
+| **Data** | Publicado em 2025 (mês não conferido). |
+| **Natureza** | Relatório de diagnóstico |
+| **Referência** | Documento de referência: não é marco (relatório de diagnóstico nacional, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000393091) |
+
+> [!IMPORTANT]
+> **Em resumo.** Aplica a Metodologia de Avaliação de Prontidão (RAM) da UNESCO ao Brasil, mapeando avanços, lacunas regulatórias, infraestrutura, formação de talentos e desafios de governança ética da IA no país. Útil para situar os marcos brasileiros no panorama nacional.
+
+---
+
 ## Estratégia da UNESCO para o Brasil 2025–2027
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -399,8 +423,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 2025 pela UNESCO no Brasil (mês não conferido); documento de planejamento institucional que menciona IA apenas de passagem.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000393636
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -416,27 +440,59 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
-## Brasil: relatório de avaliação de prontidão para ética na inteligência artificial
+## AI Competency Framework for Students (UNESCO)
 
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO (Representação no Brasil) · **Esfera:** internacional · **Data:** 2025
-- **Natureza:** orientador · **Situação:** Publicado em 2025 pela UNESCO (mês não conferido); relatório de diagnóstico nacional aplicando a metodologia RAM.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000393091
+- **Selo:** Rascunho (rascunho: Conhecimento geral; link oficial do UNESDOC conferido na decisão 146, falta conferir o conteúdo completo por dois curadores.)
+- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2024-09
+- **Natureza:** orientador · **Situação:** Publicado; orientador internacional.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391105
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> **Verificação: Rascunho.** Conhecimento geral; link oficial do UNESDOC conferido na decisão 146, falta conferir o conteúdo completo por dois curadores.
 
 | | |
 |---|---|
-| **Tipo** | Relatório |
-| **Órgão** | UNESCO (Representação no Brasil) |
-| **Data** | Publicado em 2025 (mês não conferido). |
-| **Natureza** | Relatório de diagnóstico |
-| **Referência** | Documento de referência: não é marco (relatório de diagnóstico nacional, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000393091) |
+| **Tipo** | Referencial de competências |
+| **Órgão** | UNESCO |
+| **ID** | Sem número · 09/2024 |
+| **Esfera** | Internacional |
+| **Natureza** | Orientador internacional |
+| **Situação** | Publicado |
+| **Nível de ensino** | Educação Básica |
+| **Palavras-chave** | #competencias #curriculo |
+| **Link** | [UNESDOC pf0000391105](https://unesdoc.unesco.org/ark:/48223/pf0000391105) |
+
+> [!NOTE]
+> **Ementa oficial:** Define as competências em IA esperadas de estudantes.
+
+### Resumo
+
+- Publicado junto com o referencial para professores [conhecimento geral].
+
+### Trechos do documento
+
+> [NÃO VERIFICADO — preencher com trechos literais da fonte oficial (UNESDOC) na conferência.]
+
+### O que significa na prática
 
 > [!IMPORTANT]
-> **Em resumo.** Aplica a Metodologia de Avaliação de Prontidão (RAM) da UNESCO ao Brasil, mapeando avanços, lacunas regulatórias, infraestrutura, formação de talentos e desafios de governança ética da IA no país. Útil para situar os marcos brasileiros no panorama nacional.
+> **Em resumo:** Mostra o que se espera que os alunos aprendam sobre IA.
+
+> [!TIP]
+> **No ensino:** Ajuda a definir objetivos de aprendizagem ao trabalhar IA em sala.
+
+> [!TIP]
+> **Na gestão:** Referência para incluir IA no currículo da escola ou da rede.
+
+### Como citar
+
+> [!NOTE]
+> [NÃO VERIFICADO — preencher a referência ABNT após conferência na fonte oficial.]
+
+### Observações
+
+> [!CAUTION]
+> **Nota do GT:** Leitura original do GT para a sugestão de ementa: Ajuda a ementa a mostrar ao professor o que se espera que ele desenvolva nos alunos.
 
 ---
 
@@ -497,62 +553,6 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
-## AI Competency Framework for Students (UNESCO)
-
-- **Selo:** Rascunho (rascunho: Conhecimento geral; link oficial do UNESDOC conferido na decisão 146, falta conferir o conteúdo completo por dois curadores.)
-- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2024-09
-- **Natureza:** orientador · **Situação:** Publicado; orientador internacional.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391105
-
-> [!WARNING]
-> **Verificação: Rascunho.** Conhecimento geral; link oficial do UNESDOC conferido na decisão 146, falta conferir o conteúdo completo por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Referencial de competências |
-| **Órgão** | UNESCO |
-| **ID** | Sem número · 09/2024 |
-| **Esfera** | Internacional |
-| **Natureza** | Orientador internacional |
-| **Situação** | Publicado |
-| **Nível de ensino** | Educação Básica |
-| **Palavras-chave** | #competencias #curriculo |
-| **Link** | [UNESDOC pf0000391105](https://unesdoc.unesco.org/ark:/48223/pf0000391105) |
-
-> [!NOTE]
-> **Ementa oficial:** Define as competências em IA esperadas de estudantes.
-
-### Resumo
-
-- Publicado junto com o referencial para professores [conhecimento geral].
-
-### Trechos do documento
-
-> [NÃO VERIFICADO — preencher com trechos literais da fonte oficial (UNESDOC) na conferência.]
-
-### O que significa na prática
-
-> [!IMPORTANT]
-> **Em resumo:** Mostra o que se espera que os alunos aprendam sobre IA.
-
-> [!TIP]
-> **No ensino:** Ajuda a definir objetivos de aprendizagem ao trabalhar IA em sala.
-
-> [!TIP]
-> **Na gestão:** Referência para incluir IA no currículo da escola ou da rede.
-
-### Como citar
-
-> [!NOTE]
-> [NÃO VERIFICADO — preencher a referência ABNT após conferência na fonte oficial.]
-
-### Observações
-
-> [!CAUTION]
-> **Nota do GT:** Leitura original do GT para a sugestão de ementa: Ajuda a ementa a mostrar ao professor o que se espera que ele desenvolva nos alunos.
-
----
-
 ## The potential impact of Artificial Intelligence on equity and inclusion in education
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -560,8 +560,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 14 de agosto de 2024 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 23); estudo analítico.
 - **Link oficial:** https://doi.org/10.1787/15df715b-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -634,30 +634,6 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
-## Competences and governance practices for artificial intelligence in the public sector
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** Comissão Europeia — Centro Comum de Investigação (JRC) · **Esfera:** internacional · **Data:** 2024
-- **Natureza:** orientador · **Situação:** Publicado em 2024 pelo Serviço das Publicações da União Europeia (mês não conferido); relatório científico-político do JRC sobre o setor público em geral.
-- **Link oficial:** https://data.europa.eu/doi/10.2760/7895569
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e códigos JRC/catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo e a validação por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Relatório |
-| **Órgão** | Comissão Europeia — Centro Comum de Investigação (JRC) |
-| **Data** | Publicado em 2024 (mês não conferido). |
-| **Natureza** | Relatório de pesquisa |
-| **Referência** | Documento de referência: não é marco (relatório de pesquisa voltado ao setor público em geral, sem parte dedicada à educação (perguntas 2 e 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2760/7895569) |
-
-> [!IMPORTANT]
-> **Em resumo.** Investiga quais competências profissionais e arranjos de governança as administrações públicas precisam construir para adotar IA de forma responsável. Útil para gestores públicos e redes de ensino pensarem a capacitação interna e o controle de ferramentas contratadas.
-
----
-
 ## Adoption of AI, Blockchain and other emerging technologies within the European public sector
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -665,8 +641,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 2024 pelo Serviço das Publicações da União Europeia (mês não conferido); relatório de observatório sobre o setor público em geral.
 - **Link oficial:** https://data.europa.eu/doi/10.2799/3438251
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir na cópia local se corresponde exatamente a esta edição e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta conferir na cópia local se corresponde exatamente a esta edição.
 
 | | |
 |---|---|
@@ -682,51 +658,51 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
-## Reportagens sobre inteligência artificial: um manual para educadores de jornalismo
+## Artificial intelligence and education – A teacher-centred approach to safety and health
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO (IPDC e Representação da UNESCO no Brasil) · **Esfera:** internacional · **Data:** 2024
-- **Natureza:** orientador · **Situação:** Edição em português publicada em 2024 pela UNESCO e pela Representação da UNESCO no Brasil (tradução do original em inglês Reporting on artificial intelligence: a handbook for journalism educators, de 2023).
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391216
+- **Órgão:** Agência Europeia para a Segurança e Saúde no Trabalho (EU-OSHA) · **Esfera:** internacional · **Data:** 2024
+- **Natureza:** orientador · **Situação:** Publicado em 2024 pela EU-OSHA / Serviço das Publicações da União Europeia (mês não conferido); estudo e documento de discussão.
+- **Link oficial:** https://data.europa.eu/doi/10.2802/80935
 
-> [!WARNING]
-> **Verificação: Rascunho.** Títulos, organização editorial (Maarit Jaakkola), anos e códigos UNESDOC das edições em português (`pf0000391216`, 2024) e inglês (`pf0000384551`, 2023) conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
-| **Tipo** | Manual |
-| **Órgão** | UNESCO (IPDC e Representação da UNESCO no Brasil) |
-| **Data** | Edição em português publicada em 2024 (original em inglês de 2023; meses não conferidos). |
-| **Natureza** | Material didático / manual temático |
-| **Referência** | Documento de referência: não é marco (manual didático organizado por especialistas para formação em jornalismo, não norma nem orientação normativa geral (pergunta 4 da Curadoria)), mas ajuda a entender os marcos de educação midiática e letramento em IA. |
-| **Link** | [fonte oficial (português)](https://unesdoc.unesco.org/ark:/48223/pf0000391216) · [original em inglês](https://unesdoc.unesco.org/ark:/48223/pf0000384551) |
+| **Tipo** | Estudo |
+| **Órgão** | Agência Europeia para a Segurança e Saúde no Trabalho (EU-OSHA) |
+| **Data** | Publicado em 2024 (mês não conferido). |
+| **Natureza** | Estudo |
+| **Referência** | Documento de referência: não é marco (estudo sobre saúde e segurança no trabalho docente, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2802/80935) |
 
 > [!IMPORTANT]
-> **Em resumo.** Reúne fundamentos técnicos acessíveis, análise de vieses, dinâmicas de poder, direitos humanos e sugestões pedagógicas para ensinar estudantes e profissionais de jornalismo a investigar e noticiar a inteligência artificial sem exageros nem simplificações. Útil como leitura de apoio na interseção entre ensino superior, educação midiática e letramento crítico em IA.
+> **Em resumo.** Analisa como a adoção de ferramentas digitais e de IA nas escolas afeta a carga de trabalho, o estresse, a autonomia e o bem-estar dos professores, propondo medidas preventivas centradas no docente. Útil para complementar os marcos educacionais sob a ótica da saúde ocupacional.
 
 ---
 
-## Educar en la era de la inteligencia artificial: antes que prohibir, enseñar a pensar
+## Competences and governance practices for artificial intelligence in the public sector
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO (Escritório Regional em Montevidéu) · **Esfera:** internacional · **Data:** 2024
-- **Natureza:** orientador · **Situação:** Publicado em 2024 pelo Escritório da UNESCO em Montevidéu (mês não conferido); ensaio assinado por especialista (não é orientação institucional).
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000392040
+- **Órgão:** Comissão Europeia — Centro Comum de Investigação (JRC) · **Esfera:** internacional · **Data:** 2024
+- **Natureza:** orientador · **Situação:** Publicado em 2024 pelo Serviço das Publicações da União Europeia (mês não conferido); relatório científico-político do JRC sobre o setor público em geral.
+- **Link oficial:** https://data.europa.eu/doi/10.2760/7895569
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, escritório regional, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
-| **Tipo** | Ensaio |
-| **Órgão** | UNESCO (Escritório Regional em Montevidéu) |
+| **Tipo** | Relatório |
+| **Órgão** | Comissão Europeia — Centro Comum de Investigação (JRC) |
 | **Data** | Publicado em 2024 (mês não conferido). |
-| **Natureza** | Ensaio assinado |
-| **Referência** | Documento de referência: não é marco (ensaio de autoria individual, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000392040) |
+| **Natureza** | Relatório de pesquisa |
+| **Referência** | Documento de referência: não é marco (relatório de pesquisa voltado ao setor público em geral, sem parte dedicada à educação (perguntas 2 e 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2760/7895569) |
 
 > [!IMPORTANT]
-> **Em resumo.** Defende que as escolas priorizem o desenvolvimento do pensamento crítico, da leitura de fontes e da mediação pedagógica em vez da proibição simples de ferramentas de IA generativa. Leitura de apoio próxima do contexto escolar latino-americano.
+> **Em resumo.** Investiga quais competências profissionais e arranjos de governança as administrações públicas precisam construir para adotar IA de forma responsável. Útil para gestores públicos e redes de ensino pensarem a capacitação interna e o controle de ferramentas contratadas.
 
 ---
 
@@ -737,8 +713,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 2024 pelo IIPE UNESCO (edição em português; mês não conferido); relatoria de seminário.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391418
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -754,27 +730,51 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
-## Artificial intelligence and education – A teacher-centred approach to safety and health
+## Educar en la era de la inteligencia artificial: antes que prohibir, enseñar a pensar
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** Agência Europeia para a Segurança e Saúde no Trabalho (EU-OSHA) · **Esfera:** internacional · **Data:** 2024
-- **Natureza:** orientador · **Situação:** Publicado em 2024 pela EU-OSHA / Serviço das Publicações da União Europeia (mês não conferido); estudo e documento de discussão.
-- **Link oficial:** https://data.europa.eu/doi/10.2802/80935
+- **Órgão:** UNESCO (Escritório Regional em Montevidéu) · **Esfera:** internacional · **Data:** 2024
+- **Natureza:** orientador · **Situação:** Publicado em 2024 pelo Escritório da UNESCO em Montevidéu (mês não conferido); ensaio assinado por especialista (não é orientação institucional).
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000392040
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
-| **Tipo** | Estudo |
-| **Órgão** | Agência Europeia para a Segurança e Saúde no Trabalho (EU-OSHA) |
+| **Tipo** | Ensaio |
+| **Órgão** | UNESCO (Escritório Regional em Montevidéu) |
 | **Data** | Publicado em 2024 (mês não conferido). |
-| **Natureza** | Estudo |
-| **Referência** | Documento de referência: não é marco (estudo sobre saúde e segurança no trabalho docente, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2802/80935) |
+| **Natureza** | Ensaio assinado |
+| **Referência** | Documento de referência: não é marco (ensaio de autoria individual, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000392040) |
 
 > [!IMPORTANT]
-> **Em resumo.** Analisa como a adoção de ferramentas digitais e de IA nas escolas afeta a carga de trabalho, o estresse, a autonomia e o bem-estar dos professores, propondo medidas preventivas centradas no docente. Útil para complementar os marcos educacionais sob a ótica da saúde ocupacional.
+> **Em resumo.** Defende que as escolas priorizem o desenvolvimento do pensamento crítico, da leitura de fontes e da mediação pedagógica em vez da proibição simples de ferramentas de IA generativa. Leitura de apoio próxima do contexto escolar latino-americano.
+
+---
+
+## Reportagens sobre inteligência artificial: um manual para educadores de jornalismo
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** UNESCO (IPDC e Representação da UNESCO no Brasil) · **Esfera:** internacional · **Data:** 2024
+- **Natureza:** orientador · **Situação:** Edição em português publicada em 2024 pela UNESCO e pela Representação da UNESCO no Brasil (tradução do original em inglês Reporting on artificial intelligence: a handbook for journalism educators, de 2023).
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391216
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Manual |
+| **Órgão** | UNESCO (IPDC e Representação da UNESCO no Brasil) |
+| **Data** | Edição em português publicada em 2024 (original em inglês de 2023; meses não conferidos). |
+| **Natureza** | Material didático / manual temático |
+| **Referência** | Documento de referência: não é marco (manual didático organizado por especialistas para formação em jornalismo, não norma nem orientação normativa geral (pergunta 4 da Curadoria)), mas ajuda a entender os marcos de educação midiática e letramento em IA. |
+| **Link** | [fonte oficial (português)](https://unesdoc.unesco.org/ark:/48223/pf0000391216) · [original em inglês](https://unesdoc.unesco.org/ark:/48223/pf0000384551) |
+
+> [!IMPORTANT]
+> **Em resumo.** Reúne fundamentos técnicos acessíveis, análise de vieses, dinâmicas de poder, direitos humanos e sugestões pedagógicas para ensinar estudantes e profissionais de jornalismo a investigar e noticiar a inteligência artificial sem exageros nem simplificações. Útil como leitura de apoio na interseção entre ensino superior, educação midiática e letramento crítico em IA.
 
 ---
 
@@ -834,30 +834,6 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
-## Open data for AI: what now?
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023-07
-- **Natureza:** orientador · **Situação:** Publicado em julho de 2023 pela UNESCO; documento de política de dados abertos ligado à Recomendação sobre a Ética da IA, sem foco direto no ensino.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000385841
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, mês, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Estudo |
-| **Órgão** | UNESCO |
-| **Data** | Publicado em julho de 2023. |
-| **Natureza** | Estudo / diretrizes gerais |
-| **Referência** | Documento de referência: não é marco (estudo e recomendações gerais sobre dados abertos para IA, sem parte dedicada ao ensino (perguntas 2 e 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000385841) |
-
-> [!IMPORTANT]
-> **Em resumo.** Apresenta um roteiro em três fases (preparar, abrir e acompanhar) para que países e instituições disponibilizem dados abertos de qualidade (princípios FAIR) com salvaguardas contra vieses e riscos de privacidade. Dialoga diretamente com ciência aberta e governança de dados.
-
----
-
 ## Generative AI and the future of education
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -865,8 +841,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em julho de 2023 pela UNESCO; ensaio de reflexão assinado, anterior ao Guia para IA generativa na educação e na pesquisa (setembro de 2023).
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000385877
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, autoria institucional (Stefania Giannini, UNESCO), mês/ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -882,6 +858,30 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
+## Open data for AI: what now?
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023-07
+- **Natureza:** orientador · **Situação:** Publicado em julho de 2023 pela UNESCO; documento de política de dados abertos ligado à Recomendação sobre a Ética da IA, sem foco direto no ensino.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000385841
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Estudo |
+| **Órgão** | UNESCO |
+| **Data** | Publicado em julho de 2023. |
+| **Natureza** | Estudo / diretrizes gerais |
+| **Referência** | Documento de referência: não é marco (estudo e recomendações gerais sobre dados abertos para IA, sem parte dedicada ao ensino (perguntas 2 e 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000385841) |
+
+> [!IMPORTANT]
+> **Em resumo.** Apresenta um roteiro em três fases (preparar, abrir e acompanhar) para que países e instituições disponibilizem dados abertos de qualidade (princípios FAIR) com salvaguardas contra vieses e riscos de privacidade. Dialoga diretamente com ciência aberta e governança de dados.
+
+---
+
 ## Artificial Intelligence and the Future of Teaching and Learning: Insights and Recommendations
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -889,8 +889,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em maio de 2023 pelo Office of Educational Technology do Departamento de Educação dos EUA; documento de governo estrangeiro.
 - **Link oficial:** https://www2.ed.gov/documents/ai-report/ai-report.pdf
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, mês, ano e link oficial do Departamento de Educação dos EUA conferidos em busca; falta abrir o link e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|
@@ -906,27 +906,27 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
-## Foresight: Use and impact of Artificial Intelligence in the scientific process
+## AI Report: by the European Digital Education Hub's Squad on Artificial Intelligence in Education
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** Comissão Europeia — Agência de Execução do Conselho Europeu de Investigação (ERCEA / ERC) · **Esfera:** internacional · **Data:** 2023
-- **Natureza:** orientador · **Situação:** Publicado em 2023 pelo Serviço das Publicações da União Europeia (mês não conferido); estudo prospectivo baseado em pesquisa com bolsistas do ERC.
-- **Link oficial:** https://data.europa.eu/doi/10.2828/10694
+- **Órgão:** Comissão Europeia — Agência de Execução Europeia da Educação e da Cultura (EACEA / European Digital Education Hub) · **Esfera:** internacional · **Data:** 2023
+- **Natureza:** orientador · **Situação:** Publicado em 2023 pelo Serviço das Publicações da União Europeia (mês não informado no colofão); relatório de grupo de trabalho (reflete a visão dos autores, não necessariamente a posição oficial da Comissão Europeia). Licença CC BY 4.0.
+- **Link oficial:** https://data.europa.eu/doi/10.2797/828281
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link oficial.
 
 | | |
 |---|---|
-| **Tipo** | Estudo |
-| **Órgão** | Comissão Europeia — Agência de Execução do Conselho Europeu de Investigação (ERCEA / ERC) |
-| **Data** | Publicado em 2023 (mês não conferido). |
-| **Natureza** | Estudo prospectivo |
-| **Referência** | Documento de referência: não é marco (estudo baseado em levantamento com pesquisadores, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2828/10694) |
+| **Tipo** | Relatório |
+| **Órgão** | Comissão Europeia — Agência de Execução Europeia da Educação e da Cultura (EACEA / European Digital Education Hub) |
+| **Data** | Publicado em 2023 (mês não informado no colofão). Licença CC BY 4.0. |
+| **Natureza** | Relatório |
+| **Referência** | Documento de referência: não é marco (relatório informativo de grupo de trabalho, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2797/828281) |
 
 > [!IMPORTANT]
-> **Em resumo.** Analisa como pesquisadores europeus de diferentes áreas utilizam IA na produção científica e quais riscos e desafios vislumbram para a integridade, a reprodutibilidade e a avaliação da pesquisa até 2030. Útil para contextualizar diretrizes de IA no ensino superior e na pós-graduação.
+> **Em resumo.** Reúne cenários práticos, reflexões e recomendações elaboradas por educadores e especialistas do Hub Europeu de Educação Digital sobre o uso de IA no ensino, na avaliação e na formação de professores. Útil para ilustrar como os debates europeus sobre IA se traduzem no cotidiano escolar.
 
 ---
 
@@ -937,8 +937,8 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pelo Serviço das Publicações da União Europeia (mês não conferido); reúne resultados de eventos realizados em 2022. O registro de triagem indicava 2022: corrigido para 2023 pelo número de catálogo e DOI.
 - **Link oficial:** https://data.europa.eu/doi/10.2760/91814
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano de publicação (2023), ISBN, DOI e códigos JRC/catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -956,30 +956,6 @@ Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao
 
 > [!CAUTION]
 > O registro de triagem listava este documento como de 2022 (ano da conferência e dos seminários); o ano foi corrigido para **2023** com base na publicação oficial do JRC (`KJ-04-23-549-EN-N` e DOI `10.2760/91814`).
-
----
-
-## AI Report: by the European Digital Education Hub's Squad on Artificial Intelligence in Education
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** Comissão Europeia — Agência de Execução Europeia da Educação e da Cultura (EACEA / European Digital Education Hub) · **Esfera:** internacional · **Data:** 2023
-- **Natureza:** orientador · **Situação:** Publicado em 2023 pelo Serviço das Publicações da União Europeia (mês não informado no colofão); relatório de grupo de trabalho (reflete a visão dos autores, não necessariamente a posição oficial da Comissão Europeia). Licença CC BY 4.0.
-- **Link oficial:** https://data.europa.eu/doi/10.2797/828281
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI, número de catálogo e licença conferidos na cópia local do PDF; falta abrir o link oficial e conferir por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Relatório |
-| **Órgão** | Comissão Europeia — Agência de Execução Europeia da Educação e da Cultura (EACEA / European Digital Education Hub) |
-| **Data** | Publicado em 2023 (mês não informado no colofão). Licença CC BY 4.0. |
-| **Natureza** | Relatório |
-| **Referência** | Documento de referência: não é marco (relatório informativo de grupo de trabalho, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2797/828281) |
-
-> [!IMPORTANT]
-> **Em resumo.** Reúne cenários práticos, reflexões e recomendações elaboradas por educadores e especialistas do Hub Europeu de Educação Digital sobre o uso de IA no ensino, na avaliação e na formação de professores. Útil para ilustrar como os debates europeus sobre IA se traduzem no cotidiano escolar.
 
 ---
 
@@ -1056,51 +1032,27 @@ flowchart LR
 
 ---
 
-## Metodologia de avaliação de prontidão: um recurso da Recomendação sobre a Ética da Inteligência Artificial
+## Foresight: Use and impact of Artificial Intelligence in the scientific process
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023
-- **Natureza:** orientador · **Situação:** Publicado em 2023 pela UNESCO (edição em português; mês não conferido); guia geral para avaliação de prontidão nacional, sem parte dedicada ao ensino.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000385198
+- **Órgão:** Comissão Europeia — Agência de Execução do Conselho Europeu de Investigação (ERCEA / ERC) · **Esfera:** internacional · **Data:** 2023
+- **Natureza:** orientador · **Situação:** Publicado em 2023 pelo Serviço das Publicações da União Europeia (mês não conferido); estudo prospectivo baseado em pesquisa com bolsistas do ERC.
+- **Link oficial:** https://data.europa.eu/doi/10.2828/10694
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
-| **Tipo** | Guia metodológico |
-| **Órgão** | UNESCO |
+| **Tipo** | Estudo |
+| **Órgão** | Comissão Europeia — Agência de Execução do Conselho Europeu de Investigação (ERCEA / ERC) |
 | **Data** | Publicado em 2023 (mês não conferido). |
-| **Natureza** | Orientador internacional |
-| **Referência** | Documento de referência: não é marco (metodologia geral de prontidão nacional em IA, sem parte dedicada ao ensino (pergunta 2 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000385198) |
+| **Natureza** | Estudo prospectivo |
+| **Referência** | Documento de referência: não é marco (estudo baseado em levantamento com pesquisadores, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2828/10694) |
 
 > [!IMPORTANT]
-> **Em resumo.** Detalha o instrumento RAM (Readiness Assessment Methodology), usado pelos países-membros da UNESCO — incluindo o Brasil — para diagnosticar capacidades legais, institucionais, científicas e educacionais na implementação da Recomendação sobre a Ética da IA.
-
----
-
-## Para aproveitar a era da inteligência artificial na educação superior: um guia às partes interessadas do ensino superior
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO IESALC (Instituto Internacional para a Educação Superior na América Latina e no Caribe) · **Esfera:** internacional · **Data:** 2023
-- **Natureza:** orientador · **Situação:** Publicado em 2023 pelo UNESCO IESALC (tradução em português de Harnessing the era of artificial intelligence in higher education; mês não conferido); documento de trabalho.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000386670
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Documento de trabalho |
-| **Órgão** | UNESCO IESALC (Instituto Internacional para a Educação Superior na América Latina e no Caribe) |
-| **Data** | Publicado em 2023 (mês não conferido). |
-| **Natureza** | Documento de trabalho |
-| **Referência** | Documento de referência: não é marco (documento de trabalho introdutório, não norma nem orientação formal (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000386670) |
-
-> [!IMPORTANT]
-> **Em resumo.** Apresenta um panorama acessível sobre usos de IA no ensino superior, implicações para ensino, pesquisa e gestão universitária e questões de governança institucional na América Latina e no Caribe.
+> **Em resumo.** Analisa como pesquisadores europeus de diferentes áreas utilizam IA na produção científica e quais riscos e desafios vislumbram para a integridade, a reprodutibilidade e a avaliação da pesquisa até 2030. Útil para contextualizar diretrizes de IA no ensino superior e na pós-graduação.
 
 ---
 
@@ -1111,8 +1063,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pela UNESCO (mês não conferido), relatando os debates do Fórum Internacional realizado em dezembro de 2022. O registro de triagem indicava 2022: corrigido para 2023 pelo registro UNESDOC.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000386162
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano de publicação e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1133,6 +1085,30 @@ flowchart LR
 
 ---
 
+## Metodologia de avaliação de prontidão: um recurso da Recomendação sobre a Ética da Inteligência Artificial
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023
+- **Natureza:** orientador · **Situação:** Publicado em 2023 pela UNESCO (edição em português; mês não conferido); guia geral para avaliação de prontidão nacional, sem parte dedicada ao ensino.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000385198
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Guia metodológico |
+| **Órgão** | UNESCO |
+| **Data** | Publicado em 2023 (mês não conferido). |
+| **Natureza** | Orientador internacional |
+| **Referência** | Documento de referência: não é marco (metodologia geral de prontidão nacional em IA, sem parte dedicada ao ensino (pergunta 2 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000385198) |
+
+> [!IMPORTANT]
+> **Em resumo.** Detalha o instrumento RAM (Readiness Assessment Methodology), usado pelos países-membros da UNESCO — incluindo o Brasil — para diagnosticar capacidades legais, institucionais, científicas e educacionais na implementação da Recomendação sobre a Ética da IA.
+
+---
+
 ## Missing links in AI governance
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -1140,8 +1116,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pela UNESCO e Mila (mês não conferido); livro coletivo com 18 contribuições de pesquisadores e sociedade civil.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000384787
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, coeditores, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1157,6 +1133,30 @@ flowchart LR
 
 ---
 
+## Para aproveitar a era da inteligência artificial na educação superior: um guia às partes interessadas do ensino superior
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** UNESCO IESALC (Instituto Internacional para a Educação Superior na América Latina e no Caribe) · **Esfera:** internacional · **Data:** 2023
+- **Natureza:** orientador · **Situação:** Publicado em 2023 pelo UNESCO IESALC (tradução em português de Harnessing the era of artificial intelligence in higher education; mês não conferido); documento de trabalho.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000386670
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Documento de trabalho |
+| **Órgão** | UNESCO IESALC (Instituto Internacional para a Educação Superior na América Latina e no Caribe) |
+| **Data** | Publicado em 2023 (mês não conferido). |
+| **Natureza** | Documento de trabalho |
+| **Referência** | Documento de referência: não é marco (documento de trabalho introdutório, não norma nem orientação formal (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000386670) |
+
+> [!IMPORTANT]
+> **Em resumo.** Apresenta um panorama acessível sobre usos de IA no ensino superior, implicações para ensino, pesquisa e gestão universitária e questões de governança institucional na América Latina e no Caribe.
+
+---
+
 ## Artificial Intelligence and Education: A critical view through the lens of human rights, democracy and the rule of law
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -1164,8 +1164,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em novembro de 2022 pelo Conselho da Europa; relatório encomendado com autoria de pesquisadores (as opiniões expressas são dos autores e não refletem necessariamente a política oficial do Conselho da Europa).
 - **Link oficial:** https://rm.coe.int/artificial-intelligence-and-education-a-critical-view-through-the-lens/1680a886bd
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, mês, ISBN, código PREMS e aviso de autoria conferidos na cópia local do PDF; link oficial do repositório do Conselho da Europa localizado, falta abrir o link e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|
@@ -1178,6 +1178,54 @@ flowchart LR
 
 > [!IMPORTANT]
 > **Em resumo.** Relatório publicado pelo Conselho da Europa que examina criticamente usos, promessas e riscos da IA na educação a partir dos direitos humanos, da democracia e do Estado de Direito. Ajuda a fundamentar limites éticos, proteção de dados de estudantes e necessidades de regulação no setor educacional.
+
+---
+
+## Artificial intelligence and digital transformation: competencies for civil servants
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** UNESCO e Broadband Commission for Sustainable Development · **Esfera:** internacional · **Data:** 2022
+- **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO e Broadband Commission (mês não conferido); referencial geral voltado a servidores públicos, sem parte dedicada ao ensino.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000383325
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Referencial de competências |
+| **Órgão** | UNESCO e Broadband Commission for Sustainable Development |
+| **Data** | Publicado em 2022 (mês não conferido). |
+| **Natureza** | Orientador internacional |
+| **Referência** | Documento de referência: não é marco (referencial geral de IA para servidores públicos, sem parte dedicada ao ensino (pergunta 2 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000383325) |
+
+> [!IMPORTANT]
+> **Em resumo.** Mapeia competências digitais e de IA necessárias a gestores e servidores públicos em planejamento, governança de dados e execução de políticas. Útil como apoio para equipes técnico-administrativas de secretarias de educação e universidades públicas.
+
+---
+
+## Currículos de IA para a educação básica: um mapeamento de currículos de IA aprovados pelos governos
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2022
+- **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO (edição em português; mês não conferido); estudo de mapeamento comparativo.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000380602
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Mapeamento |
+| **Órgão** | UNESCO |
+| **Data** | Publicado em 2022 (mês não conferido). |
+| **Natureza** | Mapeamento / estudo |
+| **Referência** | Documento de referência: não é marco (estudo comparativo de currículos existentes, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000380602) |
+
+> [!IMPORTANT]
+> **Em resumo.** Compara currículos oficiais de IA adotados na educação básica em diferentes países, analisando objetivos de aprendizagem, conteúdos técnicos e éticos e formação de professores. Útil como referência comparada para implementar Computação e letramento em IA nas redes de ensino.
 
 ---
 
@@ -1252,27 +1300,95 @@ flowchart LR
 
 ---
 
-## Orientações para professores e educadores sobre o combate à desinformação e a promoção da literacia digital através da educação e da formação
+## Education and blockchain
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** Comissão Europeia — Direção-Geral da Educação, da Juventude, do Desporto e da Cultura · **Esfera:** internacional · **Data:** 2022
-- **Natureza:** orientador · **Situação:** Publicado em 2022 pelo Serviço das Publicações da União Europeia (mês não conferido); orientador internacional focado em desinformação e literacia digital.
-- **Link oficial:** https://data.europa.eu/doi/10.2766/218432
+- **Órgão:** UNESCO e Commonwealth of Learning · **Esfera:** internacional · **Data:** 2022
+- **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO e Commonwealth of Learning (mês não conferido); estudo sobre blockchain na educação, sem foco em IA.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000384003
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o conteúdo completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
-| **Tipo** | Orientações |
-| **Órgão** | Comissão Europeia — Direção-Geral da Educação, da Juventude, do Desporto e da Cultura |
+| **Tipo** | Estudo |
+| **Órgão** | UNESCO e Commonwealth of Learning |
 | **Data** | Publicado em 2022 (mês não conferido). |
-| **Natureza** | Orientador internacional |
-| **Referência** | Documento de referência: não é marco (trata de desinformação e literacia digital, citando IA apenas no glossário (pergunta 1 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2766/218432) |
+| **Natureza** | Estudo |
+| **Referência** | Documento de referência: não é marco (estudo sobre tecnologia blockchain sem foco em IA (perguntas 1 e 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000384003) |
 
 > [!IMPORTANT]
-> **Em resumo.** Guia da Comissão Europeia com atividades, conceitos e estratégias didáticas para ajudar professores a desenvolver a literacia digital dos estudantes e enfrentar a desinformação. Útil como apoio prático para trabalhar senso crítico diante de conteúdos digitais e sintéticos.
+> **Em resumo.** Avalia casos de uso, custos, riscos e limites do blockchain na educação — especialmente em credenciais digitais e registros acadêmicos — ajudando a contextualizar tecnologias emergentes vizinhas ao debate de transformação digital escolar.
+
+---
+
+## Guidelines for ICT in education policies and masterplans
+
+- **Selo:** Rascunho (rascunho: Título, órgão, ano, código UNESDOC e existência da seção própria de IA (2.5.3) conferidos no catálogo da UNESCO e na triagem de 21/12/2026; falta conferir o texto completo, extrair trechos literais da seção 2.5.3 e validar por dois curadores.)
+- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2022
+- **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO; orientador internacional para planejamento setorial de TIC e tecnologias emergentes na educação.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000380926
+
+> [!WARNING]
+> **Verificação: Rascunho.** Título, órgão, ano, código UNESDOC e existência da seção própria de IA (2.5.3) conferidos no catálogo da UNESCO e na triagem de 21/12/2026; falta conferir o texto completo, extrair trechos literais da seção 2.5.3 e validar por dois curadores.
+
+| | |
+|---|---|
+| **Tipo** | Guia |
+| **Órgão** | UNESCO |
+| **ID** | UNESDOC pf0000380926, 2022 |
+| **Esfera** | Internacional |
+| **Natureza** | Orientador (referência internacional) |
+| **Situação** | Publicado em 2022 |
+| **Nível de ensino** | Todos |
+| **Palavras-chave** | #politica-publica #educacao-digital #planejamento #governanca #orientacao |
+| **Link** | [UNESDOC](https://unesdoc.unesco.org/ark:/48223/pf0000380926) |
+
+> [!NOTE]
+> **Ementa oficial:** Diretrizes da UNESCO para formulação e atualização de políticas públicas e planos diretores de TIC na educação, incluindo governança de tecnologias emergentes como a inteligência artificial [síntese; conferir apresentação oficial no PDF].
+
+### Mapa do documento
+
+<!-- Mapa mental: fazer depois da conferência na fonte (modelo de ficha). -->
+
+### Resumo
+
+- Oferece um roteiro metodológico completo para ministérios e secretarias de educação planejarem, financiarem e avaliarem políticas e planos diretores de TIC alinhados ao ODS 4 [conferido no UNESDOC].
+- Dedica seção própria à **inteligência artificial na educação (seção 2.5.3)**, orientando a incorporação de princípios humanísticos, proteção de dados e avaliação de impacto ao integrar IA nos planos digitais dos sistemas de ensino [seção conferida na triagem de 21/12/2026; conferir redação literal no PDF].
+- Aborda ainda conectividade inclusiva, recursos educacionais abertos, sustentabilidade ambiental (*green ICT*), desenvolvimento profissional docente e governança de dados educacionais [conferir seções no PDF oficial].
+
+### Trechos do documento
+
+*(Trechos literais da seção 2.5.3 sobre IA e das diretrizes de governança pendentes de extração direta do PDF oficial `pf0000380926` na fase de conferência.)*
+
+### O que significa na prática
+
+> [!IMPORTANT]
+> **Em resumo:** Manual da UNESCO que mostra como encaixar a inteligência artificial dentro de uma política ampla de tecnologia educacional, evitando compras isoladas e conectando infraestrutura, currículo e formação de professores.
+
+> [!TIP]
+> **Na gestão:** Utilizar o roteiro de plano diretor (diagnóstico, desenho, orçamento, implementação e monitoramento) ao estruturar políticas municipais, estaduais ou institucionais de educação digital que incluam IA.
+
+### Como citar
+
+> [!NOTE]
+> UNESCO. Guidelines for ICT in education policies and masterplans. Paris: UNESCO, 2022. Disponível em: https://unesdoc.unesco.org/ark:/48223/pf0000380926.
+
+### Marcos relacionados
+
+```mermaid
+flowchart LR
+  A[Guidelines ICT Policies UNESCO 2022] --- B[AI and Education Policy-makers 2021]
+  A --- C[Consenso de Beijing 2019]
+  A --- D[PNED - Lei 14.533/2023]
+```
+
+### Observações
+
+> [!CAUTION]
+> Classificado como **Marco** pela regra da pergunta 1 da Curadoria (maintainer, 21/12/2026), por possuir seção própria dedicada à IA (seção 2.5.3).
 
 ---
 
@@ -1348,71 +1464,27 @@ flowchart LR
 
 ---
 
-## Guidelines for ICT in education policies and masterplans
+## Orientações para professores e educadores sobre o combate à desinformação e a promoção da literacia digital através da educação e da formação
 
-- **Selo:** Rascunho (rascunho: Título, órgão, ano, código UNESDOC e existência da seção própria de IA (2.5.3) conferidos no catálogo da UNESCO e na triagem de 21/12/2026; falta conferir o texto completo, extrair trechos literais da seção 2.5.3 e validar por dois curadores.)
-- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2022
-- **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO; orientador internacional para planejamento setorial de TIC e tecnologias emergentes na educação.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000380926
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** Comissão Europeia — Direção-Geral da Educação, da Juventude, do Desporto e da Cultura · **Esfera:** internacional · **Data:** 2022
+- **Natureza:** orientador · **Situação:** Publicado em 2022 pelo Serviço das Publicações da União Europeia (mês não conferido); orientador internacional focado em desinformação e literacia digital.
+- **Link oficial:** https://data.europa.eu/doi/10.2766/218432
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, código UNESDOC e existência da seção própria de IA (2.5.3) conferidos no catálogo da UNESCO e na triagem de 21/12/2026; falta conferir o texto completo, extrair trechos literais da seção 2.5.3 e validar por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
-| **Tipo** | Guia |
-| **Órgão** | UNESCO |
-| **ID** | UNESDOC pf0000380926, 2022 |
-| **Esfera** | Internacional |
-| **Natureza** | Orientador (referência internacional) |
-| **Situação** | Publicado em 2022 |
-| **Nível de ensino** | Todos |
-| **Palavras-chave** | #politica-publica #educacao-digital #planejamento #governanca #orientacao |
-| **Link** | [UNESDOC](https://unesdoc.unesco.org/ark:/48223/pf0000380926) |
-
-> [!NOTE]
-> **Ementa oficial:** Diretrizes da UNESCO para formulação e atualização de políticas públicas e planos diretores de TIC na educação, incluindo governança de tecnologias emergentes como a inteligência artificial [síntese; conferir apresentação oficial no PDF].
-
-### Mapa do documento
-
-<!-- Mapa mental: fazer depois da conferência na fonte (modelo de ficha). -->
-
-### Resumo
-
-- Oferece um roteiro metodológico completo para ministérios e secretarias de educação planejarem, financiarem e avaliarem políticas e planos diretores de TIC alinhados ao ODS 4 [conferido no UNESDOC].
-- Dedica seção própria à **inteligência artificial na educação (seção 2.5.3)**, orientando a incorporação de princípios humanísticos, proteção de dados e avaliação de impacto ao integrar IA nos planos digitais dos sistemas de ensino [seção conferida na triagem de 21/12/2026; conferir redação literal no PDF].
-- Aborda ainda conectividade inclusiva, recursos educacionais abertos, sustentabilidade ambiental (*green ICT*), desenvolvimento profissional docente e governança de dados educacionais [conferir seções no PDF oficial].
-
-### Trechos do documento
-
-*(Trechos literais da seção 2.5.3 sobre IA e das diretrizes de governança pendentes de extração direta do PDF oficial `pf0000380926` na fase de conferência.)*
-
-### O que significa na prática
+| **Tipo** | Orientações |
+| **Órgão** | Comissão Europeia — Direção-Geral da Educação, da Juventude, do Desporto e da Cultura |
+| **Data** | Publicado em 2022 (mês não conferido). |
+| **Natureza** | Orientador internacional |
+| **Referência** | Documento de referência: não é marco (trata de desinformação e literacia digital, citando IA apenas no glossário (pergunta 1 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://data.europa.eu/doi/10.2766/218432) |
 
 > [!IMPORTANT]
-> **Em resumo:** Manual da UNESCO que mostra como encaixar a inteligência artificial dentro de uma política ampla de tecnologia educacional, evitando compras isoladas e conectando infraestrutura, currículo e formação de professores.
-
-> [!TIP]
-> **Na gestão:** Utilizar o roteiro de plano diretor (diagnóstico, desenho, orçamento, implementação e monitoramento) ao estruturar políticas municipais, estaduais ou institucionais de educação digital que incluam IA.
-
-### Como citar
-
-> [!NOTE]
-> UNESCO. Guidelines for ICT in education policies and masterplans. Paris: UNESCO, 2022. Disponível em: https://unesdoc.unesco.org/ark:/48223/pf0000380926.
-
-### Marcos relacionados
-
-```mermaid
-flowchart LR
-  A[Guidelines ICT Policies UNESCO 2022] --- B[AI and Education Policy-makers 2021]
-  A --- C[Consenso de Beijing 2019]
-  A --- D[PNED - Lei 14.533/2023]
-```
-
-### Observações
-
-> [!CAUTION]
-> Classificado como **Marco** pela regra da pergunta 1 da Curadoria (maintainer, 21/12/2026), por possuir seção própria dedicada à IA (seção 2.5.3).
+> **Em resumo.** Guia da Comissão Europeia com atividades, conceitos e estratégias didáticas para ajudar professores a desenvolver a literacia digital dos estudantes e enfrentar a desinformação. Útil como apoio prático para trabalhar senso crítico diante de conteúdos digitais e sintéticos.
 
 ---
 
@@ -1423,8 +1495,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em português em 2022 pela UNESCO e OMS/OPAS (edição original em inglês de 2021; mês não conferido); guia sobre saúde escolar, sem tratar de IA.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000381906
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgãos, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1437,78 +1509,6 @@ flowchart LR
 
 > [!IMPORTANT]
 > **Em resumo.** Oferece diretrizes e etapas para transformar escolas em ambientes voltados à saúde física, mental e ao bem-estar de estudantes e professores. Pode servir como apoio quando o debate de IA nas escolas dialoga com proteção integral e bem-estar escolar.
-
----
-
-## Currículos de IA para a educação básica: um mapeamento de currículos de IA aprovados pelos governos
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2022
-- **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO (edição em português; mês não conferido); estudo de mapeamento comparativo.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000380602
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Mapeamento |
-| **Órgão** | UNESCO |
-| **Data** | Publicado em 2022 (mês não conferido). |
-| **Natureza** | Mapeamento / estudo |
-| **Referência** | Documento de referência: não é marco (estudo comparativo de currículos existentes, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000380602) |
-
-> [!IMPORTANT]
-> **Em resumo.** Compara currículos oficiais de IA adotados na educação básica em diferentes países, analisando objetivos de aprendizagem, conteúdos técnicos e éticos e formação de professores. Útil como referência comparada para implementar Computação e letramento em IA nas redes de ensino.
-
----
-
-## Education and blockchain
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO e Commonwealth of Learning · **Esfera:** internacional · **Data:** 2022
-- **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO e Commonwealth of Learning (mês não conferido); estudo sobre blockchain na educação, sem foco em IA.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000384003
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgãos, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Estudo |
-| **Órgão** | UNESCO e Commonwealth of Learning |
-| **Data** | Publicado em 2022 (mês não conferido). |
-| **Natureza** | Estudo |
-| **Referência** | Documento de referência: não é marco (estudo sobre tecnologia blockchain sem foco em IA (perguntas 1 e 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000384003) |
-
-> [!IMPORTANT]
-> **Em resumo.** Avalia casos de uso, custos, riscos e limites do blockchain na educação — especialmente em credenciais digitais e registros acadêmicos — ajudando a contextualizar tecnologias emergentes vizinhas ao debate de transformação digital escolar.
-
----
-
-## Artificial intelligence and digital transformation: competencies for civil servants
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO e Broadband Commission for Sustainable Development · **Esfera:** internacional · **Data:** 2022
-- **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO e Broadband Commission (mês não conferido); referencial geral voltado a servidores públicos, sem parte dedicada ao ensino.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000383325
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgãos, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Referencial de competências |
-| **Órgão** | UNESCO e Broadband Commission for Sustainable Development |
-| **Data** | Publicado em 2022 (mês não conferido). |
-| **Natureza** | Orientador internacional |
-| **Referência** | Documento de referência: não é marco (referencial geral de IA para servidores públicos, sem parte dedicada ao ensino (pergunta 2 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000383325) |
-
-> [!IMPORTANT]
-> **Em resumo.** Mapeia competências digitais e de IA necessárias a gestores e servidores públicos em planejamento, governança de dados e execução de políticas. Útil como apoio para equipes técnico-administrativas de secretarias de educação e universidades públicas.
 
 ---
 
@@ -1639,30 +1639,6 @@ flowchart LR
 
 ---
 
-## Understanding the impact of artificial intelligence on skills development
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** UNESCO-UNEVOC (Centro Internacional de Educação e Formação Técnica e Profissional) · **Esfera:** internacional · **Data:** 2021
-- **Natureza:** orientador · **Situação:** Publicado em 2021 pelo UNESCO-UNEVOC (mês não conferido); estudo analítico.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000376162
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Estudo |
-| **Órgão** | UNESCO-UNEVOC (Centro Internacional de Educação e Formação Técnica e Profissional) |
-| **Data** | Publicado em 2021 (mês não conferido). |
-| **Natureza** | Estudo |
-| **Referência** | Documento de referência: não é marco (estudo analítico, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000376162) |
-
-> [!IMPORTANT]
-> **Em resumo.** Examina como a automação orientada por IA transforma profissões de nível intermediário e propõe respostas para instituições de educação técnica e profissional atualizarem currículos, métodos de ensino e aprendizagem ao longo da vida.
-
----
-
 ## Impactos da difusão da inteligência artificial (IA) na educação técnica de nível médio
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -1670,8 +1646,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em 2021 pela UNESCO no Brasil em parceria com o MEC (mês não conferido); estudo técnico de autoria externa.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000375710
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1687,6 +1663,30 @@ flowchart LR
 
 ---
 
+## Understanding the impact of artificial intelligence on skills development
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** UNESCO-UNEVOC (Centro Internacional de Educação e Formação Técnica e Profissional) · **Esfera:** internacional · **Data:** 2021
+- **Natureza:** orientador · **Situação:** Publicado em 2021 pelo UNESCO-UNEVOC (mês não conferido); estudo analítico.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000376162
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Estudo |
+| **Órgão** | UNESCO-UNEVOC (Centro Internacional de Educação e Formação Técnica e Profissional) |
+| **Data** | Publicado em 2021 (mês não conferido). |
+| **Natureza** | Estudo |
+| **Referência** | Documento de referência: não é marco (estudo analítico, não norma nem orientação oficial (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://unesdoc.unesco.org/ark:/48223/pf0000376162) |
+
+> [!IMPORTANT]
+> **Em resumo.** Examina como a automação orientada por IA transforma profissões de nível intermediário e propõe respostas para instituições de educação técnica e profissional atualizarem currículos, métodos de ensino e aprendizagem ao longo da vida.
+
+---
+
 ## Artificial intelligence: media and information literacy, human rights and freedom of expression
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -1694,8 +1694,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em 2020 pelo UNESCO IITE (mês não conferido); estudo temático.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000375983
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1718,8 +1718,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em 11 de junho de 2019 pela OECD Publishing; relatório analítico geral sobre IA na sociedade.
 - **Link oficial:** https://doi.org/10.1787/eedfee77-en
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1813,8 +1813,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em abril de 2019 (edição em português publicada em 2019 pelo Serviço das Publicações da UE); orientador geral, sem parte dedicada à educação.
 - **Link oficial:** https://data.europa.eu/doi/10.2759/2686
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o conteúdo completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1837,8 +1837,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em 2019 pela UNESCO (mês não conferido); relatório final de conferência internacional.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000370967
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1933,8 +1933,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em 27 de setembro de 2017 (copyright outubro de 2017) pelo Conselho da Europa; relatório de pesquisa com autoria externa, voltado à desinformação.
 - **Link oficial:** https://rm.coe.int/information-disorder-report-november-2017/1680764666
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data, número DGI(2017)09 e código PREMS conferidos na cópia local do PDF; link oficial do Conselho da Europa localizado, falta abrir o link e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|
@@ -1957,8 +1957,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Declaração adotada em maio de 2015 e Marco de Ação em novembro de 2015; edição oficial consolidada publicada em 2016 no UNESDOC (pf0000245656). Não trata de IA.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000245656
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgãos, ano da publicação consolidada e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -1986,8 +1986,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em 2013 pela UNESCO (mês não conferido); inventário de recursos sobre competência em informação, sem tratar de IA.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000219667
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -2323,13 +2323,13 @@ flowchart LR
 
 ## Guia para o uso responsável da IA nas atividades de ensino, pesquisa e extensão do Instituto Oswaldo Cruz (IOC/Fiocruz)
 
-- **Selo:** Rascunho (rascunho: Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; o link leva ao portal do IOC/Fiocruz, falta localizar o link direto da versão aprovada, extrair trechos literais e validar por dois curadores.)
+- **Selo:** Rascunho (rascunho: Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; link direto do PDF no site do IOC registrado em 22/12/2026; falta confirmar se é a versão aprovada, extrair trechos literais e validar por dois curadores.)
 - **Órgão:** Instituto Oswaldo Cruz (IOC/Fiocruz — Comitê Técnico-Científico em IA e Câmara Técnica de Ensino) · **Esfera:** federal · **Data:** 2026-09
 - **Natureza:** orientador · **Situação:** Versão de setembro de 2026 (conforme arquivo da triagem); orientador institucional no âmbito do IOC/Fiocruz. Conferir na fonte oficial se houve versão final publicada posteriormente.
-- **Link oficial:** https://www.ioc.fiocruz.br/
+- **Link oficial:** https://www.ioc.fiocruz.br/sites/default/files/drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; o link leva ao portal do IOC/Fiocruz, falta localizar o link direto da versão aprovada, extrair trechos literais e validar por dois curadores.
+> **Verificação: Rascunho.** Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; link direto do PDF no site do IOC registrado em 22/12/2026; falta confirmar se é a versão aprovada, extrair trechos literais e validar por dois curadores.
 
 | | |
 |---|---|
@@ -2341,7 +2341,7 @@ flowchart LR
 | **Situação** | Publicado/em validação em setembro de 2026 (conferir versão final aprovada) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
 | **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-cientifica #etica |
-| **Link** | [portal IOC/Fiocruz](https://www.ioc.fiocruz.br/) |
+| **Link** | [PDF oficial (IOC/Fiocruz)](https://www.ioc.fiocruz.br/sites/default/files/drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Orientações institucionais do Comitê Técnico-Científico em IA e da Câmara Técnica de Ensino do IOC/Fiocruz para o uso responsável da IA no ensino, na pesquisa e na extensão [síntese; conferir redação oficial no PDF aprovado].
@@ -2387,19 +2387,19 @@ flowchart LR
 ### Observações
 
 > [!CAUTION]
-> O arquivo da pasta de triagem (`drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf`) indica versão de setembro/2026; na conferência, confirmar se existe versão final publicada pelo IOC/Fiocruz e registrar o link direto.
+> O arquivo da pasta de triagem (`drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf`) indica versão de setembro/2026; na conferência, confirmar se é a versão final: o arquivo de mesmo nome está publicado no site do IOC/Fiocruz (link registrado em 22/12/2026).
 
 ---
 
 ## Portaria ENSP/Fiocruz nº 69/2026 — Uso de IA e integridade acadêmica na ENSP
 
-- **Selo:** Rascunho (rascunho: Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); o link leva ao portal da ENSP/Fiocruz, falta localizar o link direto de publicação oficial e conferir por dois curadores.)
+- **Selo:** Rascunho (rascunho: Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); link direto do PDF registrado em 22/12/2026; falta conferir por dois curadores.)
 - **Órgão:** Escola Nacional de Saúde Pública Sergio Arouca (ENSP/Fiocruz) · **Esfera:** federal · **Data:** 2026-06-01
 - **Natureza:** vinculante · **Situação:** Assinada em 01/06/2026 (Processo SEI nº 25388.000033/2026-21, SEI nº 6277864); passa a produzir efeitos 60 dias após a publicação (art. 18). Vinculante no âmbito da ENSP/Fiocruz.
-- **Link oficial:** https://ensp.fiocruz.br/
+- **Link oficial:** https://informe.ensp.fiocruz.br/assets/anexos/5ed838d9f860fa3f9f09e181d68d5069.PDF
 
 > [!WARNING]
-> **Verificação: Rascunho.** Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); o link leva ao portal da ENSP/Fiocruz, falta localizar o link direto de publicação oficial e conferir por dois curadores.
+> **Verificação: Rascunho.** Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); link direto do PDF registrado em 22/12/2026; falta conferir por dois curadores.
 
 | | |
 |---|---|
@@ -2411,7 +2411,7 @@ flowchart LR
 | **Situação** | Em vigor (efeitos 60 dias após publicação, art. 18) |
 | **Nível de ensino** | Pós-graduação (stricto sensu, lato sensu e qualificação profissional) |
 | **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao #protecao-de-dados |
-| **Link** | [portal ENSP/Fiocruz](https://ensp.fiocruz.br/) |
+| **Link** | [PDF oficial (Informe ENSP)](https://informe.ensp.fiocruz.br/assets/anexos/5ed838d9f860fa3f9f09e181d68d5069.PDF) |
 
 > [!NOTE]
 > **Ementa oficial:** Esta Portaria tem por objeto disciplinar o uso de ferramentas de Inteligência Artificial (IA) e de Inteligência Artificial generativa (IA Gen), bem como estabelecer diretrizes para a verificação de similaridade e de integridade acadêmica, aplicando-se a todos os trabalhos e atividades de Ensino e de Pesquisa desenvolvidos no âmbito da Escola Nacional de Saúde Pública Sergio Arouca (ENSP/Fiocruz) (art. 1º).
@@ -2736,30 +2736,6 @@ flowchart LR
 
 ---
 
-## Inteligência artificial na editoração científica em Ciência Aberta: riscos, integridade científica e governança editorial
-
-- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
-- **Órgão:** Instituto Brasileiro de Informação em Ciência e Tecnologia (Ibict/MCTI) · **Esfera:** federal · **Data:** 2026
-- **Natureza:** orientador · **Situação:** Publicado em 2026 pela Editora Ibict (mês não conferido); estudo (não regula nem orienta em nome do órgão). DOI 10.22477/9788570132253. Licença CC BY 4.0.
-- **Link oficial:** https://omp-editora.prd.ibict.br/index.php/edibict/catalog/download/385/550/2874?inline=1
-
-> [!WARNING]
-> **Verificação: Rascunho.** Título, editora, ano, ISBN e DOI conferidos na página da Editora Ibict; falta a conferência por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Livro |
-| **Órgão** | Instituto Brasileiro de Informação em Ciência e Tecnologia (Ibict/MCTI) |
-| **Data** | Publicado em 2026 pela Editora Ibict (mês não conferido). DOI 10.22477/9788570132253. Licença CC BY 4.0. |
-| **Natureza** | Estudo (não regula nem orienta em nome do órgão) |
-| **Referência** | Documento de referência: não é marco (é estudo com autoria individual, não norma nem orientação em nome do órgão (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://omp-editora.prd.ibict.br/index.php/edibict/catalog/download/385/550/2874?inline=1) |
-
-> [!IMPORTANT]
-> **Em resumo.** Livro de quatro pesquisadores, publicado pelo Ibict, sobre o uso de IA por revistas científicas: riscos, integridade científica e regras editoriais. Útil para quem edita periódicos e para entender as políticas de declaração de uso de IA.
-
----
-
 ## Guia de boas práticas em Inteligência Artificial para pesquisa e educação na Casa de Oswaldo Cruz (COC/Fiocruz)
 
 - **Selo:** Rascunho (rascunho: Título, órgão, ano e DOI Zenodo conferidos no registro de triagem e em busca na web; falta abrir o DOI, confirmar versão mais recente, extrair trechos literais e validar por dois curadores.)
@@ -2831,15 +2807,39 @@ flowchart LR
 
 ---
 
+## Inteligência artificial na editoração científica em Ciência Aberta: riscos, integridade científica e governança editorial
+
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
+- **Órgão:** Instituto Brasileiro de Informação em Ciência e Tecnologia (Ibict/MCTI) · **Esfera:** federal · **Data:** 2026
+- **Natureza:** orientador · **Situação:** Publicado em 2026 pela Editora Ibict (mês não conferido); estudo (não regula nem orienta em nome do órgão). DOI 10.22477/9788570132253. Licença CC BY 4.0.
+- **Link oficial:** https://omp-editora.prd.ibict.br/index.php/edibict/catalog/download/385/550/2874?inline=1
+
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
+
+| | |
+|---|---|
+| **Tipo** | Livro |
+| **Órgão** | Instituto Brasileiro de Informação em Ciência e Tecnologia (Ibict/MCTI) |
+| **Data** | Publicado em 2026 pela Editora Ibict (mês não conferido). DOI 10.22477/9788570132253. Licença CC BY 4.0. |
+| **Natureza** | Estudo (não regula nem orienta em nome do órgão) |
+| **Referência** | Documento de referência: não é marco (é estudo com autoria individual, não norma nem orientação em nome do órgão (pergunta 4 da Curadoria)), mas ajuda a entender os marcos. |
+| **Link** | [fonte oficial](https://omp-editora.prd.ibict.br/index.php/edibict/catalog/download/385/550/2874?inline=1) |
+
+> [!IMPORTANT]
+> **Em resumo.** Livro de quatro pesquisadores, publicado pelo Ibict, sobre o uso de IA por revistas científicas: riscos, integridade científica e regras editoriais. Útil para quem edita periódicos e para entender as políticas de declaração de uso de IA.
+
+---
+
 ## Ferramentas IA para otimização do trabalho (UFF)
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Universidade Federal Fluminense (GT IA, Comissão Eficiência na Gestão) · **Esfera:** federal · **Data:** 2025-11-25
 - **Natureza:** orientador · **Situação:** Data aproximada: arquivo criado em 25/11/2025 (metadado do PDF; data de publicação não conferida); catálogo de ferramentas.
-- **Link oficial:** https://gtia.uff.br/
+- **Link oficial:** https://gtia.uff.br/wp-content/uploads/sites/112/2026/02/2025-11-25-Guia-IA-UFF-Ferramentas-IA-para-Otimiza%C3%A7%C3%A3o-do-Trabalho-livro-digital-1.pdf
 
-> [!WARNING]
-> **Verificação: Rascunho.** Órgão e conteúdo conferidos na cópia local; o link leva ao site do GT IA da UFF, falta achar o link direto do PDF e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|
@@ -2848,7 +2848,7 @@ flowchart LR
 | **Data** | Data aproximada: arquivo criado em 25/11/2025 (metadado do PDF; data de publicação não conferida). |
 | **Natureza** | Orientador (catálogo de ferramentas) |
 | **Referência** | Documento de referência: não é marco (lista de ferramentas para servidores, sem parte sobre ensino (pergunta 2 da Curadoria)), mas ajuda a entender os marcos. |
-| **Link** | [fonte oficial](https://gtia.uff.br/) |
+| **Link** | [PDF oficial (GT IA/UFF)](https://gtia.uff.br/wp-content/uploads/sites/112/2026/02/2025-11-25-Guia-IA-UFF-Ferramentas-IA-para-Otimiza%C3%A7%C3%A3o-do-Trabalho-livro-digital-1.pdf) |
 
 > [!IMPORTANT]
 > **Em resumo.** Lista comentada de ferramentas de IA (texto, imagem, áudio, transcrição de reuniões, apresentações) para servidores da UFF ganharem tempo no trabalho administrativo.
@@ -2862,8 +2862,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Data aproximada: arquivo criado em 05/11/2025 (metadado do PDF); plano interno (não regula nem orienta).
 - **Link oficial:** https://gtia.uff.br/wp-content/uploads/sites/112/2025/11/Plano-de-acao-GT-IA-UFF-livro-digital.pdf
 
-> [!WARNING]
-> **Verificação: Rascunho.** Órgão e conteúdo conferidos na cópia local; link oficial localizado no site do GT IA, falta abrir e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|
@@ -2886,8 +2886,8 @@ flowchart LR
 - **Natureza:** vinculante · **Situação:** Decreto de 7 de outubro de 2025.
 - **Link oficial:** https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Decreto/D12651.htm
 
-> [!WARNING]
-> **Verificação: Rascunho.** Número, data e ementa conferidos no Planalto; falta a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -2905,13 +2905,13 @@ flowchart LR
 
 ## Portaria nº 39/PRPPG/UFC (2025) — Verificação de similaridade e uso de IA na pós-graduação da UFC
 
-- **Selo:** Rascunho (rascunho: Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); o link leva ao portal da PRPPG/UFC, falta localizar o link direto da Portaria (e conferir eventuais aditivos de transição) e validar por dois curadores.)
+- **Selo:** Rascunho (rascunho: Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); link direto do PDF registrado em 22/12/2026; falta conferir eventuais aditivos de transição e validar por dois curadores.)
 - **Órgão:** Universidade Federal do Ceará (Pró-Reitoria de Pesquisa e Pós-Graduação — PRPPG) · **Esfera:** federal · **Data:** 2025-10-01
 - **Natureza:** vinculante · **Situação:** Assinada em 01/10/2025 e publicada no Boletim de Serviço Eletrônico em 02/10/2025 (Processo SEI nº 23067.053369/2025-11, SEI nº 5914231); revoga a Portaria nº 36/PRPPG/UFC (art. 10). Conferir na fonte oficial se houve aditivos ou alterações posteriores.
-- **Link oficial:** https://prppg.ufc.br/
+- **Link oficial:** https://prppg.ufc.br/wp-content/uploads/2025/10/portaria-no-39-prppg-ufc.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); o link leva ao portal da PRPPG/UFC, falta localizar o link direto da Portaria (e conferir eventuais aditivos de transição) e validar por dois curadores.
+> **Verificação: Rascunho.** Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); link direto do PDF registrado em 22/12/2026; falta conferir eventuais aditivos de transição e validar por dois curadores.
 
 | | |
 |---|---|
@@ -2923,7 +2923,7 @@ flowchart LR
 | **Situação** | Em vigor (Boletim de Serviço Eletrônico de 02/10/2025; conferir eventuais aditivos) |
 | **Nível de ensino** | Pós-graduação stricto sensu |
 | **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao |
-| **Link** | [portal PRPPG/UFC](https://prppg.ufc.br/) |
+| **Link** | [PDF oficial (PRPPG/UFC)](https://prppg.ufc.br/wp-content/uploads/2025/10/portaria-no-39-prppg-ufc.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Dispõe sobre a obrigatoriedade de submissão de trabalhos acadêmicos à ferramenta de verificação de similaridade e regulamenta o uso de Inteligência Artificial (IA) nos trabalhos acadêmicos e de conclusão de curso da Pós-Graduação da Universidade Federal do Ceará.
@@ -3064,13 +3064,13 @@ flowchart LR
 
 ## Guia para uso ético e responsável da Inteligência Artificial Generativa na UFBA
 
-- **Selo:** Rascunho (rascunho: Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; o link leva ao portal da UFBA, falta localizar o link direto do PDF oficial, extrair trechos literais e validar por dois curadores.)
+- **Selo:** Rascunho (rascunho: Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais e validar por dois curadores.)
 - **Órgão:** Universidade Federal da Bahia (Grupo de Trabalho instituído pela Portaria da Reitoria nº 345) · **Esfera:** federal · **Data:** 2025-04
 - **Natureza:** orientador · **Situação:** Publicado em abril de 2025 por GT multidisciplinar nomeado pela Portaria da Reitoria nº 345 da UFBA; orientador institucional no âmbito da UFBA.
-- **Link oficial:** https://www.ufba.br/
+- **Link oficial:** https://ufba.br/sites/portal.ufba.br/files/guia_para_uso_etico_e_responsavel_da_inteligencia_artificial_generativa_na_universidade_federal_da_bahia.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; o link leva ao portal da UFBA, falta localizar o link direto do PDF oficial, extrair trechos literais e validar por dois curadores.
+> **Verificação: Rascunho.** Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais e validar por dois curadores.
 
 | | |
 |---|---|
@@ -3082,7 +3082,7 @@ flowchart LR
 | **Situação** | Publicado em abril de 2025 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #ia-generativa #orientacao #etica #governanca #protecao-de-dados #integridade-academica |
-| **Link** | [portal UFBA](https://www.ufba.br/) |
+| **Link** | [PDF oficial (UFBA)](https://ufba.br/sites/portal.ufba.br/files/guia_para_uso_etico_e_responsavel_da_inteligencia_artificial_generativa_na_universidade_federal_da_bahia.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Orientações institucionais da UFBA sobre fundamentos, riscos, governança, transparência e uso ético da inteligência artificial generativa pela comunidade universitária [síntese; conferir texto oficial no PDF].
@@ -3212,13 +3212,13 @@ flowchart LR
 
 ## Guia para uso ético e responsável da Inteligência Artificial Generativa na UFRRJ
 
-- **Selo:** Rascunho (rascunho: Título e órgão conferidos no registro de triagem e em busca sobre o portal da UFRRJ; o link leva ao portal institucional, falta confirmar ano/mês exatos na ficha catalográfica, localizar o link direto do e-book, extrair trechos literais e validar por dois curadores.)
+- **Selo:** Rascunho (rascunho: Título e órgão conferidos no registro de triagem e em busca sobre o portal da UFRRJ; link direto do e-book registrado em 22/12/2026; falta confirmar ano/mês exatos, extrair trechos literais e validar por dois curadores.)
 - **Órgão:** Universidade Federal Rural do Rio de Janeiro (UFRRJ) · **Esfera:** federal · **Data:** 2025
 - **Natureza:** orientador · **Situação:** Publicado em formato de e-book institucional pela UFRRJ (ano e mês exatos a conferir na ficha catalográfica); orientador institucional no âmbito da UFRRJ.
-- **Link oficial:** https://portal.ufrrj.br/
+- **Link oficial:** https://institutos.ufrrj.br/ice/wp-content/uploads/sites/2/2026/03/Ebook-GUIA-PARA-USO-ETICO-E-RESPONSAVEL-DA-INTELIGENCIA-ARTIFICIAL-GENERATIVA-NA-UNIVERSIDADE-FEDERAL-RURAL-DO-RIO-DE-JANEIRO-2.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título e órgão conferidos no registro de triagem e em busca sobre o portal da UFRRJ; o link leva ao portal institucional, falta confirmar ano/mês exatos na ficha catalográfica, localizar o link direto do e-book, extrair trechos literais e validar por dois curadores.
+> **Verificação: Rascunho.** Título e órgão conferidos no registro de triagem e em busca sobre o portal da UFRRJ; link direto do e-book registrado em 22/12/2026; falta confirmar ano/mês exatos, extrair trechos literais e validar por dois curadores.
 
 | | |
 |---|---|
@@ -3227,10 +3227,10 @@ flowchart LR
 | **ID** | UFRRJ, 2025 (data exata a conferir) |
 | **Esfera** | Federal |
 | **Natureza** | Orientador (no âmbito da UFRRJ) |
-| **Situação** | Publicado em formato de e-book institucional (conferir data exata e link direto) |
+| **Situação** | Publicado em formato de e-book institucional (conferir data exata) |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #ia-generativa #orientacao #etica #integridade-academica #pesquisa |
-| **Link** | [portal UFRRJ](https://portal.ufrrj.br/) |
+| **Link** | [PDF oficial (UFRRJ)](https://institutos.ufrrj.br/ice/wp-content/uploads/sites/2/2026/03/Ebook-GUIA-PARA-USO-ETICO-E-RESPONSAVEL-DA-INTELIGENCIA-ARTIFICIAL-GENERATIVA-NA-UNIVERSIDADE-FEDERAL-RURAL-DO-RIO-DE-JANEIRO-2.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Guia institucional da UFRRJ com orientações para o uso ético e responsável da inteligência artificial generativa no ensino, na pesquisa, na extensão e nas atividades administrativas [síntese; conferir texto oficial no e-book].
@@ -3276,7 +3276,7 @@ flowchart LR
 ### Observações
 
 > [!CAUTION]
-> Conferir na ficha catalográfica do PDF local o ano exato de publicação (se 2024 ou 2025), ISBN (se houver) e a URL direta no portal da UFRRJ.
+> Conferir na ficha catalográfica do PDF local o ano exato de publicação (se 2024 ou 2025) e o ISBN (se houver).
 
 ---
 
@@ -3287,8 +3287,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em dezembro de 2024 (dia não informado no documento); orientador interno (vale para a CGU).
 - **Link oficial:** https://repositorio.cgu.gov.br/bitstream/1/94718/2/Guia_de_uso_respons%c3%a1vel_de_IA_v5_publicacao.pdf
 
-> [!WARNING]
-> **Verificação: Rascunho.** Órgão, mês e objetivo conferidos na cópia local; link oficial localizado no repositório da CGU, falta abrir e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|
@@ -3443,13 +3443,13 @@ flowchart LR
 
 ## Guia de Integridade Acadêmica da UFG (edição 2024 — seção sobre IA)
 
-- **Selo:** Rascunho (rascunho: Título, órgão, ano (2024) e inclusão da seção 9 sobre uso responsável da IA conferidos na triagem e em busca sobre o portal da UFG; o link leva ao portal institucional, falta localizar o link direto do PDF, extrair trechos literais da seção 9 e validar por dois curadores.)
+- **Selo:** Rascunho (rascunho: Título, órgão, ano (2024) e inclusão da seção 9 sobre uso responsável da IA conferidos na triagem e em busca sobre o portal da UFG; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais da seção 9 e validar por dois curadores.)
 - **Órgão:** Universidade Federal de Goiás (Comitê de Integridade Acadêmica — CIA/UFG) · **Esfera:** federal · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Edição atualizada em 2024 pelo Comitê de Integridade Acadêmica da UFG (atualizando a versão original de 2022); orientador institucional no âmbito da UFG.
-- **Link oficial:** https://www.ufg.br/
+- **Link oficial:** https://files.cercomp.ufg.br/weby/up/1678/o/Guia_de_integridade_acade%CC%82mica_-_2024_-_com_alterac%CC%A7o%CC%83es.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano (2024) e inclusão da seção 9 sobre uso responsável da IA conferidos na triagem e em busca sobre o portal da UFG; o link leva ao portal institucional, falta localizar o link direto do PDF, extrair trechos literais da seção 9 e validar por dois curadores.
+> **Verificação: Rascunho.** Título, órgão, ano (2024) e inclusão da seção 9 sobre uso responsável da IA conferidos na triagem e em busca sobre o portal da UFG; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais da seção 9 e validar por dois curadores.
 
 | | |
 |---|---|
@@ -3461,7 +3461,7 @@ flowchart LR
 | **Situação** | Edição atualizada em 2024 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #integridade-academica #integridade-cientifica #ia-generativa #pesquisa #orientacao |
-| **Link** | [portal UFG](https://www.ufg.br/) |
+| **Link** | [PDF oficial (UFG)](https://files.cercomp.ufg.br/weby/up/1678/o/Guia_de_integridade_acade%CC%82mica_-_2024_-_com_alterac%CC%A7o%CC%83es.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Guia institucional de integridade acadêmica do Comitê de Integridade Acadêmica da UFG, atualizado em 2024 com seção específica dedicada ao uso responsável da inteligência artificial [síntese; conferir texto oficial no PDF].
@@ -3516,7 +3516,7 @@ flowchart LR
 - **Selo:** Rascunho (rascunho: Tramitação conferida em fonte secundária (CASRAI, revisada em 25/09/2026). Ementa de conhecimento geral.)
 - **Órgão:** Senado Federal / Câmara dos Deputados · **Esfera:** federal · **Data:** 2023-05-03
 - **Natureza:** nao-vigente · **Situação:** Aprovado no Senado em 10/12/2024; em comissão especial na Câmara, sem parecer; última movimentação conhecida em 02/09/2026. Não é lei.
-- **Link oficial:** https://www.camara.leg.br/
+- **Link oficial:** https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
 
 > [!WARNING]
 > **Verificação: Rascunho.** Tramitação conferida em fonte secundária (CASRAI, revisada em 25/09/2026). Ementa de conhecimento geral.
@@ -3531,7 +3531,7 @@ flowchart LR
 | **Situação** | Aprovado no Senado em 10/12/2024; em comissão especial na Câmara. Não é lei. |
 | **Nível de ensino** | Todos |
 | **Palavras-chave** | #regulacao-geral #risco |
-| **Link** | [Câmara dos Deputados (buscar link direto do PL)](https://www.camara.leg.br/) |
+| **Link** | [Câmara dos Deputados, tramitação do PL](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262) |
 
 > [!NOTE]
 > **Ementa oficial:** Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial.
@@ -3747,13 +3747,13 @@ flowchart LR
 
 ## Diretrizes sobre Integridade Acadêmica (UFRJ)
 
-- **Selo:** Rascunho (rascunho: Título, órgão, data de aprovação pelo CEPG (29/05/2015) e trechos literais conferidos na cópia local do folder oficial (4 páginas); o link leva ao portal da PR-2/UFRJ, falta localizar o link direto do documento e conferir se já saiu versão atualizada com IA, além da validação por dois curadores.)
+- **Selo:** Rascunho (rascunho: Título, órgão, data de aprovação pelo CEPG (29/05/2015) e trechos literais conferidos na cópia local do folder oficial (4 páginas); link direto do PDF, no site Conexão UFRJ, registrado em 22/12/2026; falta conferir se já saiu versão atualizada com IA, além da validação por dois curadores.)
 - **Órgão:** Universidade Federal do Rio de Janeiro (Conselho de Ensino para Graduados — CEPG / CTEP / PR-2) · **Esfera:** federal · **Data:** 2015-05-29
 - **Natureza:** orientador · **Situação:** Aprovadas em 29/05/2015 pelo Conselho de Ensino para Graduados (CEPG/UFRJ); edição em folder da CTEP/PR-2 divulgada em 2021. Conferir se a atualização recente conduzida pela PR-2/CTEP/CRIA já foi aprovada.
-- **Link oficial:** https://pr2.ufrj.br/
+- **Link oficial:** https://conexao.ufrj.br/wp-content/uploads/2021/09/Folder_Diretrizes-Integridade-Academica_UFRJ_2021-1.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de aprovação pelo CEPG (29/05/2015) e trechos literais conferidos na cópia local do folder oficial (4 páginas); o link leva ao portal da PR-2/UFRJ, falta localizar o link direto do documento e conferir se já saiu versão atualizada com IA, além da validação por dois curadores.
+> **Verificação: Rascunho.** Título, órgão, data de aprovação pelo CEPG (29/05/2015) e trechos literais conferidos na cópia local do folder oficial (4 páginas); link direto do PDF, no site Conexão UFRJ, registrado em 22/12/2026; falta conferir se já saiu versão atualizada com IA, além da validação por dois curadores.
 
 | | |
 |---|---|
@@ -3766,7 +3766,7 @@ flowchart LR
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #integridade-academica #integridade-cientifica #etica-na-pesquisa #pesquisa #diretrizes |
 | **Correlato** | Documento correlato: não trata diretamente de IA, mas fixa os princípios de autoria intelectual, combate ao plágio e conduta responsável em pesquisa (tema correlato *integridade acadêmica e científica*). |
-| **Link** | [portal PR-2/UFRJ](https://pr2.ufrj.br/) |
+| **Link** | [PDF oficial (Conexão UFRJ)](https://conexao.ufrj.br/wp-content/uploads/2021/09/Folder_Diretrizes-Integridade-Academica_UFRJ_2021-1.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** As Diretrizes sobre Integridade Acadêmica da UFRJ refletem o diálogo da universidade com questões consideradas cruciais nas discussões locais e internacionais sobre honestidade intelectual, autoria, plágio, conduta responsável na pesquisa e conflitos de interesse (Preâmbulo, p. 2).
@@ -3881,13 +3881,13 @@ flowchart LR
 
 ## Diretrizes para a Integração da Inteligência Artificial na Rede Estadual da Bahia
 
-- **Selo:** Rascunho (rascunho: Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; o link aponta provisoriamente para o portal da SEC-BA — falta registrar a URL direta do PDF e concluir a conferência por dois curadores.)
+- **Selo:** Rascunho (rascunho: Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; link direto do PDF registrado em 22/12/2026; falta concluir a conferência por dois curadores.)
 - **Órgão:** Secretaria da Educação do Estado da Bahia (SEC-BA) e Instituto Anísio Teixeira (IAT) · **Esfera:** estadual · **Data:** 2026
 - **Natureza:** orientador · **Situação:** Publicado em 2026 pela Secretaria da Educação do Estado da Bahia (SEC-BA) em parceria com o Instituto Anísio Teixeira (IAT); documento orientador para a rede pública estadual, com previsão de revisão anual (p. 27).
-- **Link oficial:** https://www.ba.gov.br/educacao/
+- **Link oficial:** https://www.ba.gov.br/educacao/sites/site-sec/files/2026-02/Diretrizes%20para%20a%20Integra%C3%A7%C3%A3o%20da%20Intelig%C3%AAncia%20Artificial%20na%20Rede%20Estadual%20da%20Bahia.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; o link aponta provisoriamente para o portal da SEC-BA — falta registrar a URL direta do PDF e concluir a conferência por dois curadores.
+> **Verificação: Rascunho.** Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; link direto do PDF registrado em 22/12/2026; falta concluir a conferência por dois curadores.
 
 | | |
 |---|---|
@@ -3899,7 +3899,7 @@ flowchart LR
 | **Situação** | Publicado em 2026; previsão de revisão anual (p. 27) |
 | **Nível de ensino** | Educação básica (infantil, fundamental, médio e profissional) |
 | **Palavras-chave** | #politica-publica #curriculo #formacao-docente #letramento-ia #avaliacao #etica #protecao-de-dados |
-| **Link** | [Portal oficial da SEC-BA](https://www.ba.gov.br/educacao/) |
+| **Link** | [PDF oficial (SEC-BA)](https://www.ba.gov.br/educacao/sites/site-sec/files/2026-02/Diretrizes%20para%20a%20Integra%C3%A7%C3%A3o%20da%20Intelig%C3%AAncia%20Artificial%20na%20Rede%20Estadual%20da%20Bahia.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Marco orientador da Secretaria da Educação do Estado da Bahia para a integração responsável, ética, inclusiva e pedagógica da Inteligência Artificial na educação básica da rede estadual baiana (síntese do item 2.1, p. 7; o documento não traz ementa destacada).
@@ -3964,13 +3964,13 @@ flowchart LR
 
 ## Instrução Normativa Conjunta nº 01/2025 (Unespar) — Diretrizes éticas no uso de ferramentas de IA
 
-- **Selo:** Rascunho (rascunho: Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); o link leva ao portal da Unespar, falta localizar o link direto do documento e conferir por dois curadores.)
+- **Selo:** Rascunho (rascunho: Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); link direto registrado em 22/12/2026; falta conferir por dois curadores.)
 - **Órgão:** Universidade Estadual do Paraná (Unespar — PROEC, PROGESP, PROGRAD, PROPEDH e PRPPG) · **Esfera:** estadual · **Data:** 2025-12-09
 - **Natureza:** vinculante · **Situação:** Assinada pelas cinco pró-reitorias em Paranavaí/PR em 09/12/2025; em vigor na data da publicação (art. 11). Recomenda constituição de comissão específica para regulamentação definitiva pelos Conselhos Superiores (art. 10).
-- **Link oficial:** https://www.unespar.edu.br/
+- **Link oficial:** https://ppgsed.unespar.edu.br/PRPPG/estrategias/pag-inicial/resolveuid/c1b5c494d15d44198fcf7c4d7d33f79f
 
 > [!WARNING]
-> **Verificação: Rascunho.** Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); o link leva ao portal da Unespar, falta localizar o link direto do documento e conferir por dois curadores.
+> **Verificação: Rascunho.** Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); link direto registrado em 22/12/2026; falta conferir por dois curadores.
 
 | | |
 |---|---|
@@ -3982,7 +3982,7 @@ flowchart LR
 | **Situação** | Em vigor (09/12/2025; caráter normativo pontual até resolução dos Conselhos Superiores, art. 10) |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #diretrizes #etica #ia-generativa #integridade-academica #avaliacao #pesquisa |
-| **Link** | [portal Unespar](https://www.unespar.edu.br/) |
+| **Link** | [documento oficial (Unespar)](https://ppgsed.unespar.edu.br/PRPPG/estrategias/pag-inicial/resolveuid/c1b5c494d15d44198fcf7c4d7d33f79f) |
 
 > [!NOTE]
 > **Ementa oficial:** Diretrizes éticas no uso de ferramentas de Inteligência Artificial no ensino, na pesquisa, na extensão, na criação artística e na gestão acadêmica da Unespar (preâmbulo e art. 1º).
@@ -4132,13 +4132,13 @@ flowchart LR
 
 ## Orientações para Uso Responsável de IA (PRG/Unicamp)
 
-- **Selo:** Rascunho (rascunho: Título, órgão, conteúdo integral e trechos literais conferidos na cópia local do PDF oficial (2 páginas); o documento não traz data impressa, o link leva ao portal da PRG/Unicamp — falta localizar o link direto e confirmar a data de publicação, além da validação por dois curadores.)
+- **Selo:** Rascunho (rascunho: Título, órgão, conteúdo integral e trechos literais conferidos na cópia local do PDF oficial (2 páginas); o documento não traz data impressa, link direto registrado em 22/12/2026; falta confirmar a data de publicação, além da validação por dois curadores.)
 - **Órgão:** Universidade Estadual de Campinas (Pró-Reitoria de Graduação — PRG/Unicamp) · **Esfera:** estadual · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Publicado pela Pró-Reitoria de Graduação da Unicamp (documento sem data impressa; ano estimado 2024, a confirmar na página oficial da PRG); orientador institucional (explicitamente não normativo).
-- **Link oficial:** https://www.prg.unicamp.br/
+- **Link oficial:** https://prg.unicamp.br/arquivo/uploads/orientacoes-para-uso-responsavel-de-ia
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, conteúdo integral e trechos literais conferidos na cópia local do PDF oficial (2 páginas); o documento não traz data impressa, o link leva ao portal da PRG/Unicamp — falta localizar o link direto e confirmar a data de publicação, além da validação por dois curadores.
+> **Verificação: Rascunho.** Título, órgão, conteúdo integral e trechos literais conferidos na cópia local do PDF oficial (2 páginas); o documento não traz data impressa, link direto registrado em 22/12/2026; falta confirmar a data de publicação, além da validação por dois curadores.
 
 | | |
 |---|---|
@@ -4150,7 +4150,7 @@ flowchart LR
 | **Situação** | Publicado pela PRG/Unicamp (verificar relação com a Deliberação CONSU-A-005/2026) |
 | **Nível de ensino** | Ensino superior (graduação) |
 | **Palavras-chave** | #ia-generativa #orientacao #integridade-academica #avaliacao #etica |
-| **Link** | [portal PRG/Unicamp](https://www.prg.unicamp.br/) |
+| **Link** | [documento oficial (PRG/Unicamp)](https://prg.unicamp.br/arquivo/uploads/orientacoes-para-uso-responsavel-de-ia) |
 
 > [!NOTE]
 > **Ementa oficial:** Estas orientações descrevem as expectativas para o uso de ferramentas de IA generativa pela comunidade da UNICAMP. O objetivo deste documento não é ser normativo, mas assegurar que os usuários dessas ferramentas tenham informação clara e institucional sobre os limites do uso responsável e aceitável em nossa comunidade (p. 1).
@@ -4271,8 +4271,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Aprovada pelo Conselho Universitário (CONSUN) em 24 de setembro de 2026 (49 artigos e Anexo I — Glossário), com período de transição de 180 dias (art. 49); norma interna de instituição privada.
 - **Link oficial:** https://www.pucrs.br/
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, data de aprovação pelo CONSUN (24/09/2026) e estrutura integral (49 artigos e Anexo I, 55 p.) conferidos na edição oficial em PDF; o link aponta provisoriamente para o portal da universidade — falta registrar a URL direta da norma e concluir a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta registrar a URL direta da norma.
 
 | | |
 |---|---|
@@ -4368,8 +4368,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado em novembro de 2025 (data tirada do endereço do arquivo no Cetic.br); estudo. Licença CC BY-NC 4.0.
 - **Link oficial:** https://cetic.br/media/docs/publicacoes/7/pt/20251124074142/estudos_setoriais-ia_na_educacao.pdf
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, editora e licença conferidos na cópia local; link oficial localizado no Cetic.br, falta abrir e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|
@@ -4387,13 +4387,13 @@ flowchart LR
 
 ## Manual de Boas Práticas da Publicação Científica e Recomendações Especiais aos Autores (ANPAD, v2.1)
 
-- **Selo:** Rascunho (rascunho: Título, versão (2.1), mês/ano (maio/2025) e diretrizes centrais sobre IA generativa conferidos em busca sobre o portal da ANPAD e no registro de triagem; o link leva ao portal da ANPAD, falta localizar o link direto dos dois PDFs (Manual e Recomendações aos Autores), extrair trechos literais e validar por dois curadores.)
+- **Selo:** Rascunho (rascunho: Título, versão (2.1), mês/ano (maio/2025) e diretrizes centrais sobre IA generativa conferidos em busca sobre o portal da ANPAD e no registro de triagem; link direto do Manual registrado em 22/12/2026; falta localizar o link direto das Recomendações aos Autores, extrair trechos literais e validar por dois curadores.)
 - **Órgão:** Associação Nacional de Pós-Graduação e Pesquisa em Administração (ANPAD) · **Esfera:** entidade · **Data:** 2025-05
 - **Natureza:** orientador · **Situação:** Publicado em maio de 2025 (versão 2.1, acompanhada das Recomendações Especiais aos Autores); orientador para autores, revisores e periódicos da área. Marco por exceção registrada (condição 'b' da Curadoria: entidade científica nacional de referência sem fins lucrativos).
-- **Link oficial:** https://anpad.org.br/
+- **Link oficial:** https://anpad.blob.core.windows.net/files/2025_Boas_Praticas.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, versão (2.1), mês/ano (maio/2025) e diretrizes centrais sobre IA generativa conferidos em busca sobre o portal da ANPAD e no registro de triagem; o link leva ao portal da ANPAD, falta localizar o link direto dos dois PDFs (Manual e Recomendações aos Autores), extrair trechos literais e validar por dois curadores.
+> **Verificação: Rascunho.** Título, versão (2.1), mês/ano (maio/2025) e diretrizes centrais sobre IA generativa conferidos em busca sobre o portal da ANPAD e no registro de triagem; link direto do Manual registrado em 22/12/2026; falta localizar o link direto das Recomendações aos Autores, extrair trechos literais e validar por dois curadores.
 
 | | |
 |---|---|
@@ -4405,7 +4405,7 @@ flowchart LR
 | **Situação** | Em vigor desde maio de 2025 (acompanhado das Recomendações Especiais aos Autores) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
 | **Palavras-chave** | #editoracao-cientifica #integridade-cientifica #ia-generativa #pesquisa #etica-na-pesquisa |
-| **Link** | [portal ANPAD](https://anpad.org.br/) |
+| **Link** | [PDF oficial do Manual (ANPAD)](https://anpad.blob.core.windows.net/files/2025_Boas_Praticas.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Manual de Boas Práticas da Publicação Científica (v2.1) e Recomendações Especiais aos Autores da ANPAD, incorporando diretrizes de transparência, autoria humana e limites éticos para o uso de IA generativa na pesquisa e na revisão por pares [síntese; conferir texto oficial nos PDFs].
@@ -4464,8 +4464,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Aprovado pelo Núcleo Docente Estruturante em 23/10/2024 (nome do arquivo); regra interna de instituição privada.
 - **Link oficial:** https://faculdadebaianadedireito.com.br/
 
-> [!WARNING]
-> **Verificação: Rascunho.** Objeto e data conferidos na cópia local; o link leva ao site da faculdade, falta achar o link direto e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta achar o link direto.
 
 | | |
 |---|---|
@@ -4488,8 +4488,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Versão em inglês publicada em outubro de 2024 (data tirada do endereço do arquivo no Cetic.br); estudo. Licença CC BY-NC 4.0.
 - **Link oficial:** https://cetic.br/media/docs/publicacoes/7/20241010191241/sectoral_studies_ai_in_healthcare.pdf
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, editora e licença conferidos na cópia local; link oficial localizado no Cetic.br, falta abrir e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|
@@ -4507,13 +4507,13 @@ flowchart LR
 
 ## Resolução CONSUN nº 274/2024 (PUCPR) — Diretrizes para uso da Inteligência Artificial na PUCPR
 
-- **Selo:** Rascunho (rascunho: Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; o link leva ao portal da PUCPR, falta localizar o link direto da Resolução, conferir a ementa literal e os artigos no PDF e validar por dois curadores.)
+- **Selo:** Rascunho (rascunho: Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; link direto do PDF registrado em 22/12/2026; falta conferir a ementa literal e os artigos no PDF e validar por dois curadores.)
 - **Órgão:** Pontifícia Universidade Católica do Paraná (Conselho Universitário — CONSUN / OIAES-PUCPR) · **Esfera:** entidade · **Data:** 2024-08-21
 - **Natureza:** vinculante · **Situação:** Aprovada ad referendum em 21/08/2024 pelo CONSUN/PUCPR, com vigência a partir do 2º semestre de 2024; vinculante no âmbito da PUCPR. Marco por exceção registrada pelo maintainer em 10/12/2026 (instituição privada com norma bem estruturada sobre IA no ensino superior).
-- **Link oficial:** https://www.pucpr.br/
+- **Link oficial:** https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf
 
 > [!WARNING]
-> **Verificação: Rascunho.** Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; o link leva ao portal da PUCPR, falta localizar o link direto da Resolução, conferir a ementa literal e os artigos no PDF e validar por dois curadores.
+> **Verificação: Rascunho.** Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; link direto do PDF registrado em 22/12/2026; falta conferir a ementa literal e os artigos no PDF e validar por dois curadores.
 
 | | |
 |---|---|
@@ -4525,7 +4525,7 @@ flowchart LR
 | **Situação** | Em vigor desde o 2º semestre de 2024 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #diretrizes #ia-generativa #integridade-academica #avaliacao #etica |
-| **Link** | [portal PUCPR](https://www.pucpr.br/) |
+| **Link** | [PDF oficial (PUCPR)](https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Estabelece as Diretrizes para o uso da Inteligência Artificial na Pontifícia Universidade Católica do Paraná (PUCPR) [síntese; conferir ementa literal da Resolução no PDF oficial].
@@ -4586,8 +4586,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Publicado pela Editora Intercom em 2024 (mês não conferido); guia com autoria individual. O log de triagem dizia 2023: corrigido pela ficha catalográfica.
 - **Link oficial:** https://www.ufrgs.br/bibliotecacentral/diretrizes-para-o-uso-etico-e-responsavel-da-inteligencia-artificial-generativa-um-guia-pratico-para-pesquisadores/
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, editora, ano e ISBN conferidos na cópia local; o link é a página da Biblioteca Central da UFRGS que divulga o guia, falta achar a página da Editora Intercom e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta achar a página da Editora Intercom.
 
 | | |
 |---|---|
@@ -4608,10 +4608,10 @@ flowchart LR
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Associação Nacional de Pós-Graduação e Pesquisa em Administração (ANPAD) · **Esfera:** entidade · **Data:** 2022
 - **Natureza:** orientador · **Situação:** Versão 2022 (nome do arquivo); o PDF foi criado em outubro de 2021. Data exata não conferida; regra interna da associação.
-- **Link oficial:** https://anpad.org.br/
+- **Link oficial:** https://anpad.blob.core.windows.net/files/2022_manual_POIT.pdf
 
-> [!WARNING]
-> **Verificação: Rascunho.** Conteúdo conferido na cópia local; o link leva ao site da ANPAD, falta achar o link direto e a data exata, e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta achar a data exata.
 
 | | |
 |---|---|
@@ -4620,7 +4620,7 @@ flowchart LR
 | **Data** | Versão 2022 (nome do arquivo); o PDF foi criado em outubro de 2021. Data exata não conferida. |
 | **Natureza** | Regra interna da associação |
 | **Referência** | Documento de referência: não é marco (regra interna de associação privada), mas ajuda a entender os marcos. |
-| **Link** | [fonte](https://anpad.org.br/) |
+| **Link** | [PDF oficial (ANPAD)](https://anpad.blob.core.windows.net/files/2022_manual_POIT.pdf) |
 
 > [!IMPORTANT]
 > **Em resumo.** Manual interno da ANPAD sobre como funcionam as coordenações das divisões acadêmicas e a avaliação dos trabalhos nos eventos.
@@ -4634,8 +4634,8 @@ flowchart LR
 - **Natureza:** orientador · **Situação:** Aprovado na 113ª Assembleia Geral Ordinária, em 08/12/2020; regra interna da associação.
 - **Link oficial:** https://anpad.org.br/
 
-> [!WARNING]
-> **Verificação: Rascunho.** Data e aprovação conferidas na cópia local; o link leva ao site da ANPAD, falta achar o link direto do código e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta achar o link direto do código.
 
 | | |
 |---|---|

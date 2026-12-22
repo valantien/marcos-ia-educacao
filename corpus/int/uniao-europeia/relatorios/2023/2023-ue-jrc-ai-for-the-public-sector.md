@@ -26,15 +26,15 @@ id_externo: "DOI 10.2760/91814; ISBN 978-92-68-04011-9; JRC133826; KJ-04-23-549-
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, ano de publicação (2023), ISBN, DOI e códigos JRC/catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo e a validação por dois curadores."
+verificacao_nota: "Título, órgão, ano de publicação (2023), ISBN, DOI e códigos JRC/catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Artificial Intelligence for the Public Sector
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano de publicação (2023), ISBN, DOI e códigos JRC/catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

@@ -26,15 +26,15 @@ id_externo: "DOI 10.2766/218432; ISBN 978-92-76-55100-3; NC-09-22-371-PT-N"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o conteúdo completo e a validação por dois curadores."
+verificacao_nota: "Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o conteúdo completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Orientações para professores e educadores sobre o combate à desinformação e a promoção da literacia digital através da educação e da formação
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o conteúdo completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

@@ -20,21 +20,21 @@ ementa: "Apresenta diretrizes éticas no uso de ferramentas de inteligência art
 status: "em-vigor"
 situacao: "Assinada pelas cinco pró-reitorias em Paranavaí/PR em 09/12/2025; em vigor na data da publicação (art. 11). Recomenda constituição de comissão específica para regulamentação definitiva pelos Conselhos Superiores (art. 10)."
 natureza: vinculante
-fonte: "https://www.unespar.edu.br/"
+fonte: "https://ppgsed.unespar.edu.br/PRPPG/estrategias/pag-inicial/resolveuid/c1b5c494d15d44198fcf7c4d7d33f79f"
 fonte_copia: ""
 id_externo: ""
 como_citar: "UNIVERSIDADE ESTADUAL DO PARANÁ. Pró-Reitorias de Extensão e Cultura, de Gestão de Pessoas, de Ensino de Graduação, de Políticas Estudantis e Direitos Humanos, e de Pesquisa e Pós-Graduação. Instrução Normativa Conjunta nº 01/2025, de 9 de dezembro de 2025. Diretrizes éticas no uso de ferramentas de Inteligência Artificial. Paranavaí: Unespar, 2025."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); o link leva ao portal da Unespar, falta localizar o link direto do documento e conferir por dois curadores."
+verificacao_nota: "Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); link direto registrado em 22/12/2026; falta conferir por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Instrução Normativa Conjunta nº 01/2025 (Unespar) — Diretrizes éticas no uso de ferramentas de IA
 
 > [!WARNING]
-> **Verificação: Rascunho.** Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); o link leva ao portal da Unespar, falta localizar o link direto do documento e conferir por dois curadores.
+> **Verificação: Rascunho.** Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); link direto registrado em 22/12/2026; falta conferir por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Em vigor (09/12/2025; caráter normativo pontual até resolução dos Conselhos Superiores, art. 10) |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #diretrizes #etica #ia-generativa #integridade-academica #avaliacao #pesquisa |
-| **Link** | [portal Unespar](https://www.unespar.edu.br/) |
+| **Link** | [documento oficial (Unespar)](https://ppgsed.unespar.edu.br/PRPPG/estrategias/pag-inicial/resolveuid/c1b5c494d15d44198fcf7c4d7d33f79f) |
 
 > [!NOTE]
 > **Ementa oficial:** Diretrizes éticas no uso de ferramentas de Inteligência Artificial no ensino, na pesquisa, na extensão, na criação artística e na gestão acadêmica da Unespar (preâmbulo e art. 1º).

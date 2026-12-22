@@ -26,15 +26,15 @@ id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Órgão, mês e objetivo conferidos na cópia local; link oficial localizado no repositório da CGU, falta abrir e conferir por dois curadores."
+verificacao_nota: "Órgão, mês e objetivo conferidos na cópia local; link oficial localizado no repositório da CGU, falta abrir o link."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Guia de uso responsável de IA (CGU)
 
-> [!WARNING]
-> **Verificação: Rascunho.** Órgão, mês e objetivo conferidos na cópia local; link oficial localizado no repositório da CGU, falta abrir e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|

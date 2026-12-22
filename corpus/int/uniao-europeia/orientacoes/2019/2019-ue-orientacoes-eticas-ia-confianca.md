@@ -26,15 +26,15 @@ id_externo: "DOI 10.2759/2686; ISBN 978-92-76-11988-3; KK-02-19-841-PT-N"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o conteúdo completo e a validação por dois curadores."
+verificacao_nota: "Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o conteúdo completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Orientações éticas para uma IA de confiança
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir o conteúdo completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

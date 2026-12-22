@@ -14,13 +14,20 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
 }catch(e){}})();
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23E8DFCE'/%3E%3Cg transform='translate%284 4%29' fill='none' stroke='%23FF6B4A' stroke-width='1.7' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M7.6 9.6 L16.4 9.6 L12 17.2 Z' fill='%23FF6B4A' fill-opacity='.35'/%3E%3Cpath d='M12 2 L20.66 7 L20.66 17 L12 22 L3.34 17 L3.34 7 Z'/%3E%3Cpath d='M12 2 L7.6 9.6 M12 2 L16.4 9.6 M20.66 7 L16.4 9.6 M20.66 17 L16.4 9.6 M20.66 17 L12 17.2 M12 22 L12 17.2 M3.34 17 L12 17.2 M3.34 17 L7.6 9.6 M3.34 7 L7.6 9.6'/%3E%3C/g%3E%3C/svg%3E">
+<script>
+/* endereço errado com pastas a mais (ex.: /marcos-ia-educacao/pasta/errado): indica a pasta certa do site
+   para o visual e os links. Só age no site publicado; no computador nada muda (auditoria 22/12/2026) */
+(function(){var B='/marcos-ia-educacao/';if(location.protocol==='file:'||location.pathname.indexOf(B)!==0)return;
+var b=document.createElement('base');b.href=B;document.head.appendChild(b);
+document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('a.pular');if(a)a.href=location.pathname+location.search+'#conteudo'})})();
+</script>
 <link rel="stylesheet" href="assets/fontes.css">
 <link rel="stylesheet" href="assets/paginas.css">
 <link rel="stylesheet" href="assets/transicoes.css">
 </head><body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header><div class="bar">
-  <a class="brand" href="index.html"><svg class="i bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.6 9.6 L16.4 9.6 L12 17.2 Z" fill="currentColor" fill-opacity=".28"/><path d="M12 2 L20.66 7 L20.66 17 L12 22 L3.34 17 L3.34 7 Z"/><path d="M12 2 L7.6 9.6 M12 2 L16.4 9.6 M20.66 7 L16.4 9.6 M20.66 17 L16.4 9.6 M20.66 17 L12 17.2 M12 22 L12 17.2 M3.34 17 L12 17.2 M3.34 17 L7.6 9.6 M3.34 7 L7.6 9.6"/></svg><span>Marcos IA EDU</span></a>
+  <a class="brand" href="index.html" aria-label="Marcos IA EDU, página inicial"><svg class="i bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.6 9.6 L16.4 9.6 L12 17.2 Z" fill="currentColor" fill-opacity=".28"/><path d="M12 2 L20.66 7 L20.66 17 L12 22 L3.34 17 L3.34 7 Z"/><path d="M12 2 L7.6 9.6 M12 2 L16.4 9.6 M20.66 7 L16.4 9.6 M20.66 17 L16.4 9.6 M20.66 17 L12 17.2 M12 22 L12 17.2 M3.34 17 L12 17.2 M3.34 17 L7.6 9.6 M3.34 7 L7.6 9.6"/></svg><span>Marcos IA EDU</span></a>
   <nav class="links t-dropdown" id="nav-links" data-origin="top-right" aria-label="Páginas do site">
     <a href="index.html">Mapa</a>
     <a href="acervo.html">Acervo</a>

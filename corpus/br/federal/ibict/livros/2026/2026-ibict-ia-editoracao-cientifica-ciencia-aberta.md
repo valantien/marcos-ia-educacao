@@ -26,15 +26,15 @@ id_externo: "DOI 10.22477/9788570132253; ISBN 978-85-7013-225-3"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, editora, ano, ISBN e DOI conferidos na página da Editora Ibict; falta a conferência por dois curadores."
+verificacao_nota: "Título, editora, ano, ISBN e DOI conferidos na página da Editora Ibict."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Inteligência artificial na editoração científica em Ciência Aberta: riscos, integridade científica e governança editorial
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, editora, ano, ISBN e DOI conferidos na página da Editora Ibict; falta a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

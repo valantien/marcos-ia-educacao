@@ -20,21 +20,21 @@ ementa: "Estabelece diretrizes de boas práticas científicas e integridade acad
 status: "em-vigor"
 situacao: "Edição atualizada em 2024 pelo Comitê de Integridade Acadêmica da UFG (atualizando a versão original de 2022); orientador institucional no âmbito da UFG."
 natureza: orientador
-fonte: "https://www.ufg.br/"
+fonte: "https://files.cercomp.ufg.br/weby/up/1678/o/Guia_de_integridade_acade%CC%82mica_-_2024_-_com_alterac%CC%A7o%CC%83es.pdf"
 fonte_copia: ""
 id_externo: ""
 como_citar: "UNIVERSIDADE FEDERAL DE GOIÁS. Comitê de Integridade Acadêmica. Guia de Integridade Acadêmica. Goiânia: UFG, 2024."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, ano (2024) e inclusão da seção 9 sobre uso responsável da IA conferidos na triagem e em busca sobre o portal da UFG; o link leva ao portal institucional, falta localizar o link direto do PDF, extrair trechos literais da seção 9 e validar por dois curadores."
+verificacao_nota: "Título, órgão, ano (2024) e inclusão da seção 9 sobre uso responsável da IA conferidos na triagem e em busca sobre o portal da UFG; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais da seção 9 e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Guia de Integridade Acadêmica da UFG (edição 2024 — seção sobre IA)
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano (2024) e inclusão da seção 9 sobre uso responsável da IA conferidos na triagem e em busca sobre o portal da UFG; o link leva ao portal institucional, falta localizar o link direto do PDF, extrair trechos literais da seção 9 e validar por dois curadores.
+> **Verificação: Rascunho.** Título, órgão, ano (2024) e inclusão da seção 9 sobre uso responsável da IA conferidos na triagem e em busca sobre o portal da UFG; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais da seção 9 e validar por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Edição atualizada em 2024 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #integridade-academica #integridade-cientifica #ia-generativa #pesquisa #orientacao |
-| **Link** | [portal UFG](https://www.ufg.br/) |
+| **Link** | [PDF oficial (UFG)](https://files.cercomp.ufg.br/weby/up/1678/o/Guia_de_integridade_acade%CC%82mica_-_2024_-_com_alterac%CC%A7o%CC%83es.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Guia institucional de integridade acadêmica do Comitê de Integridade Acadêmica da UFG, atualizado em 2024 com seção específica dedicada ao uso responsável da inteligência artificial [síntese; conferir texto oficial no PDF].

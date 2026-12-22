@@ -26,15 +26,15 @@ id_externo: "DOI 10.1787/15df715b-en"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores."
+verificacao_nota: "Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # The potential impact of Artificial Intelligence on equity and inclusion in education
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, série, número, data de publicação e DOI conferidos no catálogo da OCDE; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

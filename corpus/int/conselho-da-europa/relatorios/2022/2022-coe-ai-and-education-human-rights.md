@@ -26,15 +26,15 @@ id_externo: "ISBN 978-92-871-9236-3; PREMS 092922"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, mês, ISBN, código PREMS e aviso de autoria conferidos na cópia local do PDF; link oficial do repositório do Conselho da Europa localizado, falta abrir o link e conferir por dois curadores."
+verificacao_nota: "Título, órgão, mês, ISBN, código PREMS e aviso de autoria conferidos na cópia local do PDF; link oficial do repositório do Conselho da Europa localizado, falta abrir o link."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Artificial Intelligence and Education: A critical view through the lens of human rights, democracy and the rule of law
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, mês, ISBN, código PREMS e aviso de autoria conferidos na cópia local do PDF; link oficial do repositório do Conselho da Europa localizado, falta abrir o link e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|

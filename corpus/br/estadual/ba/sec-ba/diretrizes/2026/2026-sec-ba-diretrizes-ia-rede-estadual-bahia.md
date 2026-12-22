@@ -20,21 +20,21 @@ ementa: "Marco orientador da Secretaria da Educação do Estado da Bahia para a 
 status: "em-vigor"
 situacao: "Publicado em 2026 pela Secretaria da Educação do Estado da Bahia (SEC-BA) em parceria com o Instituto Anísio Teixeira (IAT); documento orientador para a rede pública estadual, com previsão de revisão anual (p. 27)."
 natureza: orientador
-fonte: "https://www.ba.gov.br/educacao/"
+fonte: "https://www.ba.gov.br/educacao/sites/site-sec/files/2026-02/Diretrizes%20para%20a%20Integra%C3%A7%C3%A3o%20da%20Intelig%C3%AAncia%20Artificial%20na%20Rede%20Estadual%20da%20Bahia.pdf"
 fonte_copia: ""
 id_externo: ""
 como_citar: "BAHIA. Secretaria da Educação do Estado da Bahia; Instituto Anísio Teixeira. Diretrizes para a Integração da Inteligência Artificial na Rede Estadual da Bahia. Salvador: SEC-BA, 2026. 35 p."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; o link aponta provisoriamente para o portal da SEC-BA — falta registrar a URL direta do PDF e concluir a conferência por dois curadores."
+verificacao_nota: "Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; link direto do PDF registrado em 22/12/2026; falta concluir a conferência por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Diretrizes para a Integração da Inteligência Artificial na Rede Estadual da Bahia
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; o link aponta provisoriamente para o portal da SEC-BA — falta registrar a URL direta do PDF e concluir a conferência por dois curadores.
+> **Verificação: Rascunho.** Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; link direto do PDF registrado em 22/12/2026; falta concluir a conferência por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Publicado em 2026; previsão de revisão anual (p. 27) |
 | **Nível de ensino** | Educação básica (infantil, fundamental, médio e profissional) |
 | **Palavras-chave** | #politica-publica #curriculo #formacao-docente #letramento-ia #avaliacao #etica #protecao-de-dados |
-| **Link** | [Portal oficial da SEC-BA](https://www.ba.gov.br/educacao/) |
+| **Link** | [PDF oficial (SEC-BA)](https://www.ba.gov.br/educacao/sites/site-sec/files/2026-02/Diretrizes%20para%20a%20Integra%C3%A7%C3%A3o%20da%20Intelig%C3%AAncia%20Artificial%20na%20Rede%20Estadual%20da%20Bahia.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Marco orientador da Secretaria da Educação do Estado da Bahia para a integração responsável, ética, inclusiva e pedagógica da Inteligência Artificial na educação básica da rede estadual baiana (síntese do item 2.1, p. 7; o documento não traz ementa destacada).

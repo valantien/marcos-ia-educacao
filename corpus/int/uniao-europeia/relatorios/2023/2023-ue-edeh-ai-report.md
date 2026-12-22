@@ -26,15 +26,15 @@ id_externo: "DOI 10.2797/828281; ISBN 978-92-9488-587-6; EC-06-23-043-EN-N"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, ano, ISBN, DOI, número de catálogo e licença conferidos na cópia local do PDF; falta abrir o link oficial e conferir por dois curadores."
+verificacao_nota: "Título, órgão, ano, ISBN, DOI, número de catálogo e licença conferidos na cópia local do PDF; falta abrir o link oficial."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # AI Report: by the European Digital Education Hub's Squad on Artificial Intelligence in Education
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI, número de catálogo e licença conferidos na cópia local do PDF; falta abrir o link oficial e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link oficial.
 
 | | |
 |---|---|

@@ -20,21 +20,21 @@ ementa: "Relatório oficial da comissão « IA générative et vulnérabilités 
 situacao: "Entregue em 10 de novembro de 2026 ao Presidente da República Francesa pela comissão « IA générative et vulnérabilités » do CIANum; relatório consultivo de governo estrangeiro."
 status: "referencia-internacional"
 natureza: orientador
-fonte: "https://www.conseil-ia-numerique.fr/"
+fonte: "https://www.vie-publique.fr/rapport/305341-proteger-sans-empecher-nos-vulnerabilites-au-temps-de-l-ia-generative"
 fonte_copia: ""
 id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, comissão autora (CIANum), data de entrega (10/11/2026) e eixos principais conferidos em registros públicos franceses (Élysée, CIANum e Vie-publique); o campo fonte aponta provisoriamente para o portal oficial do CIANum — falta registrar a URL direta do relatório e concluir a validação por dois curadores."
+verificacao_nota: "Título, comissão autora (CIANum), data de entrega (10/11/2026) e eixos principais conferidos em registros públicos franceses (Élysée, CIANum e Vie-publique); link direto do relatório registrado em 22/12/2026."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, comissão autora (CIANum), data de entrega (10/11/2026) e eixos principais conferidos em registros públicos franceses (Élysée, CIANum e Vie-publique); o link aponta provisoriamente para o portal oficial do CIANum — falta registrar a URL direta do relatório e concluir a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|
@@ -43,7 +43,7 @@ atualizado_em: 2026-12-21
 | **Data** | Entregue em 10 de novembro de 2026. |
 | **Natureza** | Relatório consultivo (governo estrangeiro) |
 | **Referência** | Documento de referência: não é marco (relatório consultivo de governo de outro país, fora do recorte de normas brasileiras e organismos internacionais (perguntas 3 e 4 da Curadoria)), mas ajuda a entender os marcos de proteção de menores e letramento em IA. |
-| **Link** | [portal oficial do CIANum](https://www.conseil-ia-numerique.fr/) |
+| **Link** | [página oficial do relatório (Vie-publique)](https://www.vie-publique.fr/rapport/305341-proteger-sans-empecher-nos-vulnerabilites-au-temps-de-l-ia-generative) |
 
 > [!IMPORTANT]
 > **Em resumo.** Analisa riscos individuais e coletivos da IA generativa — como "dívida cognitiva", dependência emocional em chatbots por crianças e adolescentes, desinformação e o avanço de uma "economia da cognição" — e propõe 18 recomendações para avaliar sistemas antes e depois de chegarem ao público e fortalecer o letramento em IA desde cedo. Útil como referência comparada para debates sobre proteção de menores e educação crítica.

@@ -559,7 +559,24 @@ function targetOffset() {
   if (isMobile()) return { x: 0, y: S.mode === 'focus' ? innerHeight * .25 : S.mode === 'overview' ? innerHeight / 2 - (MOBILE_TOP + panel.heroTop) / 2 : 0 };
   if (S.mode === 'read') return { x: panel.reader / 2, y: 0 };
   if (S.mode === 'focus') return { x: (panel.info + 16) / 2, y: 0 };
-  return { x: -(panel.hero + 28) / 2 * .85, y: 0 };
+  return { x: -(panel.hero + 28) / 2 * .85, y: overviewY() };
+}
+// computador: deixa o mapa no meio da altura da tela. O grafo é mais comprido para um lado e muda de altura
+// enquanto gira, então mede o que aparece (topo e base) e acompanha devagar. Depois que a pessoa arrasta ou
+// dá zoom, a posição fica como está, até a próxima volta à página inicial.
+let midY = 0, midHeld = false;
+function overviewY() {
+  if (S.mode !== 'overview' || midHeld) return midY;
+  let top = Infinity, base = -Infinity;
+  for (const n of nodes) {
+    if (n.x === undefined || !visible(n)) continue;
+    const p = project(n);
+    if (!p.front) continue;
+    top = Math.min(top, p.y); base = Math.max(base, p.y);
+  }
+  // o meio fica 8 px abaixo do centro exato, por causa da barra de cima
+  if (base > top) midY = clamp((top + base) / 2 + view.y - (innerHeight / 2 + 8), -innerHeight * .2, innerHeight * .2);
+  return midY;
 }
 function applyView(force) {
   if (!force && Math.abs(view.x - view.tx) < .3 && Math.abs(view.y - view.ty) < .3 && view.w === innerWidth && view.h === innerHeight) return;
@@ -632,7 +649,7 @@ function resumeSpin() {
   controls.autoRotate = S.spin && !flight && S.mode !== 'read';
   controls.autoRotateSpeed = S.mode === 'overview' ? .3 : .16;
 }
-controls.addEventListener('start', () => { flight = null; controls.autoRotate = false; clearTimeout(spinTimer); });
+controls.addEventListener('start', () => { midHeld = true; flight = null; controls.autoRotate = false; clearTimeout(spinTimer); });
 controls.addEventListener('end', () => { clearTimeout(spinTimer); spinTimer = setTimeout(resumeSpin, 5000); });
 
 // ------------------------------------------------------------------ frame loop
@@ -774,6 +791,7 @@ function route() {
   if (r.mode === 'overview') {
     select(null);
     measure(); applyView(true);
+    midHeld = false;
     fly(homeCenter, homeDistance, { ms: prevMode === 'boot' ? 3200 : 1900, spin: prevMode === 'boot' ? 1.7 : .9, phi: 1.2 });
     document.title = 'Marcos da IA na Educação';
     return;
@@ -842,7 +860,7 @@ function renderInfo(n) {
     const total = ems.reduce((a, id) => a + edgeIds(byId.get(id), 'contains', 'out').length, 0);
     h += kicker(n) + `<h2>${esc(n.label)}</h2><p class="desc">${esc(n.desc)}</p>` +
       `<div class="meta"><span><b>${total}</b> documentos</span><span><b>${ems.length}</b> emissores</span></div>` +
-      `<div class="acts"><a class="btn t-learn" href="acervo.html#esfera=${esc(n.label.toLowerCase())}">Ver na lista do Acervo <span class="t-learn-chevron">${ICON['arrow-right']}</span></a></div>` +
+      `<div class="acts"><a class="btn t-learn" href="acervo.html#esfera=${esc(byId.get(edgeIds(byId.get(ems[0]), 'contains', 'out')[0]).esfera)}">Ver na lista do Acervo <span class="t-learn-chevron">${ICON['arrow-right']}</span></a></div>` +
       group('Emissores', (() => { const c = ems.map(id => edgeIds(byId.get(id), 'contains', 'out').length), mx = Math.max(1, ...c);
         return ems.map((id, k) => li(id, `<span class="bar" style="width:${Math.round(18 + 70 * c[k] / mx)}px"></span>${c[k]}`)).join(''); })(), ems.length);
   } else if (T === 'tag') {
@@ -971,7 +989,6 @@ $('#stats').innerHTML = [[st.marcos, 'marcos', 'Documentos oficiais no acervo'],
   [st.tags, 'palavras-chave', 'Temas que ligam os marcos'],
   [st.conexoes, 'conexões', 'Ligações desenhadas no mapa']]
   .map(([b, s, d]) => `<div class="stat" tabindex="0" data-dica="${d}" aria-label="${b} ${s}. ${d}"><b>${b}</b><span>${s}</span></div>`).join('');
-$('#gerado').textContent = fmtData(G.gerado_em);
 
 // ------------------------------------------------------------------ layers
 const layersBox = $('#layers');

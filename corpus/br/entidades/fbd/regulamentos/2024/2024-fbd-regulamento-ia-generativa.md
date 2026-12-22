@@ -26,15 +26,15 @@ id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Objeto e data conferidos na cópia local; o link leva ao site da faculdade, falta achar o link direto e a conferência por dois curadores."
+verificacao_nota: "Objeto e data conferidos na cópia local; o link leva ao site da faculdade, falta achar o link direto."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Regulamento para o uso de IA generativa na Faculdade Baiana de Direito em provas, avaliações e trabalhos de conclusão de curso
 
-> [!WARNING]
-> **Verificação: Rascunho.** Objeto e data conferidos na cópia local; o link leva ao site da faculdade, falta achar o link direto e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta achar o link direto.
 
 | | |
 |---|---|

@@ -26,15 +26,15 @@ id_externo: "DGI(2017)09; PREMS 162317"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, data, número DGI(2017)09 e código PREMS conferidos na cópia local do PDF; link oficial do Conselho da Europa localizado, falta abrir o link e conferir por dois curadores."
+verificacao_nota: "Título, órgão, data, número DGI(2017)09 e código PREMS conferidos na cópia local do PDF; link oficial do Conselho da Europa localizado, falta abrir o link."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Information Disorder: Toward an interdisciplinary framework for research and policy making
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data, número DGI(2017)09 e código PREMS conferidos na cópia local do PDF; link oficial do Conselho da Europa localizado, falta abrir o link e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|

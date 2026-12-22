@@ -26,15 +26,15 @@ id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Órgão e conteúdo conferidos na cópia local; link oficial localizado no site do GT IA, falta abrir e conferir por dois curadores."
+verificacao_nota: "Órgão e conteúdo conferidos na cópia local; link oficial localizado no site do GT IA, falta abrir o link."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Plano de trabalho 2025/2026 do GT IA (UFF)
 
-> [!WARNING]
-> **Verificação: Rascunho.** Órgão e conteúdo conferidos na cópia local; link oficial localizado no site do GT IA, falta abrir e conferir por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta abrir o link.
 
 | | |
 |---|---|

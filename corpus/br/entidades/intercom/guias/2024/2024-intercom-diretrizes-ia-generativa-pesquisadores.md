@@ -26,15 +26,15 @@ id_externo: "ISBN 978-85-8208-142-6"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, editora, ano e ISBN conferidos na cópia local; o link é a página da Biblioteca Central da UFRGS que divulga o guia, falta achar a página da Editora Intercom e a conferência por dois curadores."
+verificacao_nota: "Título, editora, ano e ISBN conferidos na cópia local; o link é a página da Biblioteca Central da UFRGS que divulga o guia, falta achar a página da Editora Intercom."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Diretrizes para o uso ético e responsável da Inteligência Artificial Generativa: um guia prático para pesquisadores
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, editora, ano e ISBN conferidos na cópia local; o link é a página da Biblioteca Central da UFRGS que divulga o guia, falta achar a página da Editora Intercom e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta achar a página da Editora Intercom.
 
 | | |
 |---|---|

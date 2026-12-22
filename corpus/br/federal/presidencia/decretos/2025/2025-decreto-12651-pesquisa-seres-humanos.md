@@ -26,15 +26,15 @@ id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Número, data e ementa conferidos no Planalto; falta a conferência por dois curadores."
+verificacao_nota: "Número, data e ementa conferidos no Planalto."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Decreto nº 12.651/2025 — pesquisa com seres humanos
 
-> [!WARNING]
-> **Verificação: Rascunho.** Número, data e ementa conferidos no Planalto; falta a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

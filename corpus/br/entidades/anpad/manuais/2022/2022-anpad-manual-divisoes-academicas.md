@@ -20,21 +20,21 @@ ementa: "Procedimentos e atribuições das coordenações das divisões acadêmi
 status: ""
 situacao: "Versão 2022 (nome do arquivo); o PDF foi criado em outubro de 2021. Data exata não conferida; regra interna da associação."
 natureza: orientador
-fonte: "https://anpad.org.br/"
+fonte: "https://anpad.blob.core.windows.net/files/2022_manual_POIT.pdf"
 fonte_copia: ""
 id_externo: ""
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Conteúdo conferido na cópia local; o link leva ao site da ANPAD, falta achar o link direto e a data exata, e a conferência por dois curadores."
+verificacao_nota: "Conteúdo conferido na cópia local; link direto do PDF registrado em 22/12/2026; falta achar a data exata."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Manual de procedimentos operacionais e instruções de trabalho para as coordenações das divisões acadêmicas (ANPAD)
 
-> [!WARNING]
-> **Verificação: Rascunho.** Conteúdo conferido na cópia local; o link leva ao site da ANPAD, falta achar o link direto e a data exata, e a conferência por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta achar a data exata.
 
 | | |
 |---|---|
@@ -43,7 +43,7 @@ atualizado_em: 2026-12-21
 | **Data** | Versão 2022 (nome do arquivo); o PDF foi criado em outubro de 2021. Data exata não conferida. |
 | **Natureza** | Regra interna da associação |
 | **Referência** | Documento de referência: não é marco (regra interna de associação privada), mas ajuda a entender os marcos. |
-| **Link** | [fonte](https://anpad.org.br/) |
+| **Link** | [PDF oficial (ANPAD)](https://anpad.blob.core.windows.net/files/2022_manual_POIT.pdf) |
 
 > [!IMPORTANT]
 > **Em resumo.** Manual interno da ANPAD sobre como funcionam as coordenações das divisões acadêmicas e a avaliação dos trabalhos nos eventos.

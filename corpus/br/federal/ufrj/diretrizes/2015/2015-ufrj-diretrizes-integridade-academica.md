@@ -20,21 +20,21 @@ ementa: "Estabelece princípios e diretrizes institucionais sobre honestidade in
 status: "em-vigor"
 situacao: "Aprovadas em 29/05/2015 pelo Conselho de Ensino para Graduados (CEPG/UFRJ); edição em folder da CTEP/PR-2 divulgada em 2021. Conferir se a atualização recente conduzida pela PR-2/CTEP/CRIA já foi aprovada."
 natureza: orientador
-fonte: "https://pr2.ufrj.br/"
+fonte: "https://conexao.ufrj.br/wp-content/uploads/2021/09/Folder_Diretrizes-Integridade-Academica_UFRJ_2021-1.pdf"
 fonte_copia: ""
 id_externo: ""
 como_citar: "UNIVERSIDADE FEDERAL DO RIO DE JANEIRO. Conselho de Ensino para Graduados. Câmara Técnica de Ética em Pesquisa. Diretrizes sobre Integridade Acadêmica. Rio de Janeiro: UFRJ/PR-2, 2015."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, data de aprovação pelo CEPG (29/05/2015) e trechos literais conferidos na cópia local do folder oficial (4 páginas); o link leva ao portal da PR-2/UFRJ, falta localizar o link direto do documento e conferir se já saiu versão atualizada com IA, além da validação por dois curadores."
+verificacao_nota: "Título, órgão, data de aprovação pelo CEPG (29/05/2015) e trechos literais conferidos na cópia local do folder oficial (4 páginas); link direto do PDF, no site Conexão UFRJ, registrado em 22/12/2026; falta conferir se já saiu versão atualizada com IA, além da validação por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Diretrizes sobre Integridade Acadêmica (UFRJ)
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, data de aprovação pelo CEPG (29/05/2015) e trechos literais conferidos na cópia local do folder oficial (4 páginas); o link leva ao portal da PR-2/UFRJ, falta localizar o link direto do documento e conferir se já saiu versão atualizada com IA, além da validação por dois curadores.
+> **Verificação: Rascunho.** Título, órgão, data de aprovação pelo CEPG (29/05/2015) e trechos literais conferidos na cópia local do folder oficial (4 páginas); link direto do PDF, no site Conexão UFRJ, registrado em 22/12/2026; falta conferir se já saiu versão atualizada com IA, além da validação por dois curadores.
 
 | | |
 |---|---|
@@ -47,7 +47,7 @@ atualizado_em: 2026-12-21
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #integridade-academica #integridade-cientifica #etica-na-pesquisa #pesquisa #diretrizes |
 | **Correlato** | Documento correlato: não trata diretamente de IA, mas fixa os princípios de autoria intelectual, combate ao plágio e conduta responsável em pesquisa (tema correlato *integridade acadêmica e científica*). |
-| **Link** | [portal PR-2/UFRJ](https://pr2.ufrj.br/) |
+| **Link** | [PDF oficial (Conexão UFRJ)](https://conexao.ufrj.br/wp-content/uploads/2021/09/Folder_Diretrizes-Integridade-Academica_UFRJ_2021-1.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** As Diretrizes sobre Integridade Acadêmica da UFRJ refletem o diálogo da universidade com questões consideradas cruciais nas discussões locais e internacionais sobre honestidade intelectual, autoria, plágio, conduta responsável na pesquisa e conflitos de interesse (Preâmbulo, p. 2).

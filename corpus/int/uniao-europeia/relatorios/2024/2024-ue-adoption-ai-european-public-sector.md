@@ -26,15 +26,15 @@ id_externo: "DOI 10.2799/3438251; ISBN 978-92-68-22046-7; NO-01-24-001-EN-N"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir na cópia local se corresponde exatamente a esta edição e a validação por dois curadores."
+verificacao_nota: "Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir na cópia local se corresponde exatamente a esta edição."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Adoption of AI, Blockchain and other emerging technologies within the European public sector
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, ano, ISBN, DOI e número de catálogo conferidos no Serviço das Publicações da União Europeia; falta conferir na cópia local se corresponde exatamente a esta edição e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos. Pendente: falta conferir na cópia local se corresponde exatamente a esta edição.
 
 | | |
 |---|---|

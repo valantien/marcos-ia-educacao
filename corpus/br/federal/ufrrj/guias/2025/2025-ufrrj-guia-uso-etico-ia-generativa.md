@@ -20,21 +20,21 @@ ementa: "Orienta a comunidade acadêmica da Universidade Federal Rural do Rio de
 status: "em-vigor"
 situacao: "Publicado em formato de e-book institucional pela UFRRJ (ano e mês exatos a conferir na ficha catalográfica); orientador institucional no âmbito da UFRRJ."
 natureza: orientador
-fonte: "https://portal.ufrrj.br/"
+fonte: "https://institutos.ufrrj.br/ice/wp-content/uploads/sites/2/2026/03/Ebook-GUIA-PARA-USO-ETICO-E-RESPONSAVEL-DA-INTELIGENCIA-ARTIFICIAL-GENERATIVA-NA-UNIVERSIDADE-FEDERAL-RURAL-DO-RIO-DE-JANEIRO-2.pdf"
 fonte_copia: ""
 id_externo: ""
 como_citar: "UNIVERSIDADE FEDERAL RURAL DO RIO DE JANEIRO. Guia para uso ético e responsável da Inteligência Artificial Generativa na UFRRJ. Seropédica: UFRRJ, 2025."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título e órgão conferidos no registro de triagem e em busca sobre o portal da UFRRJ; o link leva ao portal institucional, falta confirmar ano/mês exatos na ficha catalográfica, localizar o link direto do e-book, extrair trechos literais e validar por dois curadores."
+verificacao_nota: "Título e órgão conferidos no registro de triagem e em busca sobre o portal da UFRRJ; link direto do e-book registrado em 22/12/2026; falta confirmar ano/mês exatos, extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Guia para uso ético e responsável da Inteligência Artificial Generativa na UFRRJ
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título e órgão conferidos no registro de triagem e em busca sobre o portal da UFRRJ; o link leva ao portal institucional, falta confirmar ano/mês exatos na ficha catalográfica, localizar o link direto do e-book, extrair trechos literais e validar por dois curadores.
+> **Verificação: Rascunho.** Título e órgão conferidos no registro de triagem e em busca sobre o portal da UFRRJ; link direto do e-book registrado em 22/12/2026; falta confirmar ano/mês exatos, extrair trechos literais e validar por dois curadores.
 
 | | |
 |---|---|
@@ -43,10 +43,10 @@ atualizado_em: 2026-12-21
 | **ID** | UFRRJ, 2025 (data exata a conferir) |
 | **Esfera** | Federal |
 | **Natureza** | Orientador (no âmbito da UFRRJ) |
-| **Situação** | Publicado em formato de e-book institucional (conferir data exata e link direto) |
+| **Situação** | Publicado em formato de e-book institucional (conferir data exata) |
 | **Nível de ensino** | Ensino superior e pós-graduação |
 | **Palavras-chave** | #ia-generativa #orientacao #etica #integridade-academica #pesquisa |
-| **Link** | [portal UFRRJ](https://portal.ufrrj.br/) |
+| **Link** | [PDF oficial (UFRRJ)](https://institutos.ufrrj.br/ice/wp-content/uploads/sites/2/2026/03/Ebook-GUIA-PARA-USO-ETICO-E-RESPONSAVEL-DA-INTELIGENCIA-ARTIFICIAL-GENERATIVA-NA-UNIVERSIDADE-FEDERAL-RURAL-DO-RIO-DE-JANEIRO-2.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Guia institucional da UFRRJ com orientações para o uso ético e responsável da inteligência artificial generativa no ensino, na pesquisa, na extensão e nas atividades administrativas [síntese; conferir texto oficial no e-book].
@@ -92,7 +92,7 @@ flowchart LR
 ## Observações
 
 > [!CAUTION]
-> Conferir na ficha catalográfica do PDF local o ano exato de publicação (se 2024 ou 2025), ISBN (se houver) e a URL direta no portal da UFRRJ.
+> Conferir na ficha catalográfica do PDF local o ano exato de publicação (se 2024 ou 2025) e o ISBN (se houver).
 
 ---
 

@@ -20,21 +20,21 @@ ementa: "Apresenta diretrizes e orientações institucionais para o uso respons�
 status: "em-vigor"
 situacao: "Versão de setembro de 2026 (conforme arquivo da triagem); orientador institucional no âmbito do IOC/Fiocruz. Conferir na fonte oficial se houve versão final publicada posteriormente."
 natureza: orientador
-fonte: "https://www.ioc.fiocruz.br/"
+fonte: "https://www.ioc.fiocruz.br/sites/default/files/drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf"
 fonte_copia: ""
 id_externo: ""
 como_citar: "FUNDAÇÃO OSWALDO CRUZ. Instituto Oswaldo Cruz. Guia para o uso responsável da inteligência artificial nas atividades de ensino, pesquisa e extensão do Instituto Oswaldo Cruz. Rio de Janeiro: IOC/Fiocruz, 2026."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; o link leva ao portal do IOC/Fiocruz, falta localizar o link direto da versão aprovada, extrair trechos literais e validar por dois curadores."
+verificacao_nota: "Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; link direto do PDF no site do IOC registrado em 22/12/2026; falta confirmar se é a versão aprovada, extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Guia para o uso responsável da IA nas atividades de ensino, pesquisa e extensão do Instituto Oswaldo Cruz (IOC/Fiocruz)
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; o link leva ao portal do IOC/Fiocruz, falta localizar o link direto da versão aprovada, extrair trechos literais e validar por dois curadores.
+> **Verificação: Rascunho.** Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; link direto do PDF no site do IOC registrado em 22/12/2026; falta confirmar se é a versão aprovada, extrair trechos literais e validar por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Publicado/em validação em setembro de 2026 (conferir versão final aprovada) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
 | **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-cientifica #etica |
-| **Link** | [portal IOC/Fiocruz](https://www.ioc.fiocruz.br/) |
+| **Link** | [PDF oficial (IOC/Fiocruz)](https://www.ioc.fiocruz.br/sites/default/files/drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf) |
 
 > [!NOTE]
 > **Ementa oficial:** Orientações institucionais do Comitê Técnico-Científico em IA e da Câmara Técnica de Ensino do IOC/Fiocruz para o uso responsável da IA no ensino, na pesquisa e na extensão [síntese; conferir redação oficial no PDF aprovado].
@@ -92,7 +92,7 @@ flowchart LR
 ## Observações
 
 > [!CAUTION]
-> O arquivo da pasta de triagem (`drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf`) indica versão de setembro/2026; na conferência, confirmar se existe versão final publicada pelo IOC/Fiocruz e registrar o link direto.
+> O arquivo da pasta de triagem (`drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf`) indica versão de setembro/2026; na conferência, confirmar se é a versão final: o arquivo de mesmo nome está publicado no site do IOC/Fiocruz (link registrado em 22/12/2026).
 
 ---
 

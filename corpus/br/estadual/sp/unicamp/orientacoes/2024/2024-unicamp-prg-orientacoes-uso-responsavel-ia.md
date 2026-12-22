@@ -20,21 +20,21 @@ ementa: "Descreve expectativas institucionais, princípios e orientações prát
 status: "em-vigor"
 situacao: "Publicado pela Pró-Reitoria de Graduação da Unicamp (documento sem data impressa; ano estimado 2024, a confirmar na página oficial da PRG); orientador institucional (explicitamente não normativo)."
 natureza: orientador
-fonte: "https://www.prg.unicamp.br/"
+fonte: "https://prg.unicamp.br/arquivo/uploads/orientacoes-para-uso-responsavel-de-ia"
 fonte_copia: ""
 id_externo: ""
 como_citar: "UNIVERSIDADE ESTADUAL DE CAMPINAS. Pró-Reitoria de Graduação. Orientações para Uso Responsável de IA. Campinas: PRG/Unicamp, [2024?]."
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, órgão, conteúdo integral e trechos literais conferidos na cópia local do PDF oficial (2 páginas); o documento não traz data impressa, o link leva ao portal da PRG/Unicamp — falta localizar o link direto e confirmar a data de publicação, além da validação por dois curadores."
+verificacao_nota: "Título, órgão, conteúdo integral e trechos literais conferidos na cópia local do PDF oficial (2 páginas); o documento não traz data impressa, link direto registrado em 22/12/2026; falta confirmar a data de publicação, além da validação por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Orientações para Uso Responsável de IA (PRG/Unicamp)
 
 > [!WARNING]
-> **Verificação: Rascunho.** Título, órgão, conteúdo integral e trechos literais conferidos na cópia local do PDF oficial (2 páginas); o documento não traz data impressa, o link leva ao portal da PRG/Unicamp — falta localizar o link direto e confirmar a data de publicação, além da validação por dois curadores.
+> **Verificação: Rascunho.** Título, órgão, conteúdo integral e trechos literais conferidos na cópia local do PDF oficial (2 páginas); o documento não traz data impressa, link direto registrado em 22/12/2026; falta confirmar a data de publicação, além da validação por dois curadores.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Publicado pela PRG/Unicamp (verificar relação com a Deliberação CONSU-A-005/2026) |
 | **Nível de ensino** | Ensino superior (graduação) |
 | **Palavras-chave** | #ia-generativa #orientacao #integridade-academica #avaliacao #etica |
-| **Link** | [portal PRG/Unicamp](https://www.prg.unicamp.br/) |
+| **Link** | [documento oficial (PRG/Unicamp)](https://prg.unicamp.br/arquivo/uploads/orientacoes-para-uso-responsavel-de-ia) |
 
 > [!NOTE]
 > **Ementa oficial:** Estas orientações descrevem as expectativas para o uso de ferramentas de IA generativa pela comunidade da UNICAMP. O objetivo deste documento não é ser normativo, mas assegurar que os usuários dessas ferramentas tenham informação clara e institucional sobre os limites do uso responsável e aceitável em nossa comunidade (p. 1).

@@ -65,6 +65,9 @@ Regra: nunca duas cores no mesmo link.
 - **Botão do topo:** nome curto "Marcos IA EDU".
 - **Botão "Documentos"** (ícone de organograma): abre a lista dos marcos por esfera.
 - **Home:** o bloco da esquerda tem a largura do título (`--hero-w`). Os números mostram só o mapa (marcos, emissores, palavras-chave, conexões), cada um com uma dica ao passar o mouse.
+- **Painel da home** (decisão 197): duas visões trocadas por clique, "por ano" (marcos na cor de destaque, referências na cor das palavras-chave) e "por esfera" (cada barra leva à lista do Acervo filtrada). As duas têm a mesma altura. Não aparece no celular nem em telas com até 780 px de altura.
+- **Emojis:** só na frase "Curadoria feita por professores." da página inicial (decisão 205). No resto do site, sempre ícones Lucide.
+- **Capa para links compartilhados** (decisão 204): `site/assets/capa-compartilhar.jpg`, 1200 × 630 px, só na versão escura. Se o nome, o logo ou o mote mudar, refazer a imagem.
 - **Legenda do mapa:** números entre parênteses; no celular vira o botão "Legenda"; fundo semitransparente.
 - **Ajustes finos** de CSS ficam no fim do `app.css`, cada um com um comentário.
 
@@ -72,7 +75,7 @@ Regra: nunca duas cores no mesmo link.
 
 - **Cartão principal** (coral no claro, ocre no escuro): a ação principal da tela. Só um por tela. Nunca para links secundários.
 - **Cartões secundários da home** ("Curadoria", "Use com sua IA"): só no computador. No celular saem, porque já estão no menu.
-- **Cores das esferas:** só no mapa, na legenda e nas marcas de esfera. Nunca como cor de botão ou de destaque.
+- **Cores das esferas:** só no mapa, na legenda, nas marcas de esfera e nas barras "por esfera" do painel da home. Nunca como cor de botão ou de destaque.
 - **Cores dos selos:** só nos selos de verificação. Nunca para outra coisa, para não confundir o leitor.
 
 ## Celular (até 760 px)

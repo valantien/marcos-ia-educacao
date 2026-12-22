@@ -26,15 +26,15 @@ id_externo: "UNESDOC pf0000385877"
 como_citar: ""
 capa: ""
 verificacao: rascunho
-verificacao_nota: "Título, autoria institucional (Stefania Giannini, UNESCO), mês/ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores."
+verificacao_nota: "Título, autoria institucional (Stefania Giannini, UNESCO), mês/ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo."
 conferido_em: ""
 registrado_em: 2026-12-21
 atualizado_em: 2026-12-21
 ---
 # Generative AI and the future of education
 
-> [!WARNING]
-> **Verificação: Rascunho.** Título, autoria institucional (Stefania Giannini, UNESCO), mês/ano e código UNESDOC conferidos no catálogo da UNESCO; falta conferir o texto completo e a validação por dois curadores.
+> [!NOTE]
+> **Documento de referência.** Catalogado pelo(a) maintainer com conferência básica de título, órgão, ano e link oficial. A conferência em dupla pela curadoria aplica-se apenas aos Marcos.
 
 | | |
 |---|---|

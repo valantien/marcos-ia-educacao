@@ -20,7 +20,7 @@ ementa: "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsáve
 status: "em-tramitacao"
 situacao: "Aprovado no Senado em 10/12/2024; em comissão especial na Câmara, sem parecer; última movimentação conhecida em 02/09/2026. Não é lei."
 natureza: nao-vigente
-fonte: "https://www.camara.leg.br/"
+fonte: "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"
 fonte_copia: ""
 id_externo: ""
 como_citar: ""
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Tramitação conferida em fonte secundária (CASRAI, revisada em 25/09/2026). Ementa de conhecimento geral."
 conferido_em: ""
 registrado_em: 2026-10-23
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-22
 ---
 # Projeto de Lei nº 2.338/2023 — Marco legal da inteligência artificial
 
@@ -46,7 +46,7 @@ atualizado_em: 2026-12-21
 | **Situação** | Aprovado no Senado em 10/12/2024; em comissão especial na Câmara. Não é lei. |
 | **Nível de ensino** | Todos |
 | **Palavras-chave** | #regulacao-geral #risco |
-| **Link** | [Câmara dos Deputados (buscar link direto do PL)](https://www.camara.leg.br/) |
+| **Link** | [Câmara dos Deputados, tramitação do PL](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262) |
 
 > [!NOTE]
 > **Ementa oficial:** Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial.
