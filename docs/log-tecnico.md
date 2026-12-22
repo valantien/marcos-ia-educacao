@@ -4,6 +4,12 @@ Histórico das decisões técnicas e de organização do acervo (site, scripts, 
 
 Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui decisão anterior).
 
+## 22/12/2026
+
+| # | Decisão | Tipo | Onde está detalhada |
+|---|---|---|---|
+| 196 | **A cópia do computador do maintainer é a referência do acervo.** O GitHub recebe as mudanças a partir dela, só com pedido do maintainer. Substitui a regra anterior, em que o repositório passaria a ser a referência depois de criado. | MUDOU | `_maintainer/AGENTS-maintainer.md` |
+
 ## 21/12/2026
 
 | # | Decisão | Tipo | Onde está detalhada |

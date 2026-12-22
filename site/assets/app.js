@@ -889,7 +889,7 @@ function fichaHead(n) {
     `<div class="selos">${seloHTML(n)}${n.correlato ? '<span class="tagc">documento correlato</span>' : ''}${n.referencia ? '<span class="tagc">documento de referência</span>' : ''}</div>` +
     `<h1>${esc(n.label)}</h1>` +
     (n.referencia
-      ? '<p class="verif" style="--sc:var(--soft)"><b>Documento de referência:</b> catalogado pelo mantenedor (a conferência em dupla pela curadoria aplica-se apenas aos Marcos).</p>'
+      ? '<p class="verif" style="--sc:var(--soft)"><b>Documento de referência:</b> catalogado pelo maintainer (a conferência em dupla pela curadoria aplica-se apenas aos Marcos).</p>'
       : `<p class="verif" style="--sc:var(--s-${n.selo})"><b>Verificação:</b> ${esc(n.verificacao)}</p>`) +
     `<table class="quadro"><tbody>` +
     row('Ementa', esc(n.desc)) + row('Tipo', esc(n.tipo)) + row('Órgão', esc(n.orgao)) +

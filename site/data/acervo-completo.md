@@ -2,7 +2,7 @@
 
 Arquivo gerado automaticamente a partir das fichas. Não edite aqui.
 
-Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
+Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
 
 ## Instruções para o assistente de IA
 
@@ -16,7 +16,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Protéger sans empêcher : nos vulnérabilités à l'ère de l'IA générative
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Governo da França — Conseil de l'intelligence artificielle et du numérique (CIANum) · **Esfera:** internacional · **Data:** 2026-11-10
 - **Natureza:** orientador · **Situação:** Entregue em 10 de novembro de 2026 ao Presidente da República Francesa pela comissão « IA générative et vulnérabilités » do CIANum; relatório consultivo de governo estrangeiro.
 - **Link oficial:** https://www.conseil-ia-numerique.fr/
@@ -40,7 +40,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Policies supporting responsible and systematic GenAI adoption in higher education
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2026-07-17
 - **Natureza:** orientador · **Situação:** Publicado em 17 de julho de 2026 pela OECD Publishing (OECD Education Spotlights, nº 23); análise temática curta.
 - **Link oficial:** https://doi.org/10.1787/c4e5621f-en
@@ -64,7 +64,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## OECD Due Diligence Guidance for Responsible AI
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2026-02-19
 - **Natureza:** orientador · **Situação:** Publicado em 19 de fevereiro de 2026 pela OECD Publishing; guia internacional geral de devida diligência, sem parte dedicada à educação.
 - **Link oficial:** https://doi.org/10.1787/41671712-en
@@ -88,7 +88,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Exploring possible AI trajectories through 2030
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2026-02-03
 - **Natureza:** orientador · **Situação:** Publicado em 3 de fevereiro de 2026 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 55); estudo prospectivo geral.
 - **Link oficial:** https://doi.org/10.1787/cb41117a-en
@@ -112,7 +112,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2026-01-19
 - **Natureza:** orientador · **Situação:** Publicado em 19 de janeiro de 2026 pela OECD Publishing; relatório analítico internacional (não é norma nem orientação institucional).
 - **Link oficial:** https://doi.org/10.1787/062a7394-en
@@ -136,7 +136,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Artificial Intelligence and Public Policy
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Cambridge University Press (Elements in Public Policy) · **Esfera:** internacional · **Data:** 2025-12-15
 - **Natureza:** orientador · **Situação:** Publicado em 15 de dezembro de 2025 pela Cambridge University Press; livro acadêmico de editora universitária internacional.
 - **Link oficial:** https://doi.org/10.1017/9781009572248
@@ -160,7 +160,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Education for human flourishing: A conceptual framework
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2025-11-07
 - **Natureza:** orientador · **Situação:** Publicado em 7 de novembro de 2025 pela OECD Publishing; quadro conceitual da iniciativa High Performing Systems for Tomorrow.
 - **Link oficial:** https://doi.org/10.1787/73d7cb96-en
@@ -189,7 +189,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Leveraging artificial intelligence to support students with special education needs
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2025-09-25
 - **Natureza:** orientador · **Situação:** Publicado em 25 de setembro de 2025 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 46); estudo analítico.
 - **Link oficial:** https://doi.org/10.1787/1e3dffa9-en
@@ -213,7 +213,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## AI openness: A primer for policymakers
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2025-09-03
 - **Natureza:** orientador · **Situação:** Publicado em 3 de setembro de 2025 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 44); estudo de política geral de IA.
 - **Link oficial:** https://doi.org/10.1787/02f73362-en
@@ -237,7 +237,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Digital and AI skills in health occupations: What do we know about new demand?
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2025-05-28
 - **Natureza:** orientador · **Situação:** Publicado em 28 de maio de 2025 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 36); estudo setorial fora da educação.
 - **Link oficial:** https://doi.org/10.1787/5fbd42ab-en
@@ -261,7 +261,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## What should teachers teach and students learn in a future of powerful AI?
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2025-05-23
 - **Natureza:** orientador · **Situação:** Publicado em 23 de maio de 2025 pela OECD Publishing (OECD Education Spotlights, nº 20); análise temática curta.
 - **Link oficial:** https://doi.org/10.1787/ca56c7d6-en
@@ -341,7 +341,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Artificial Intelligence Playbook for the UK Government
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Governo do Reino Unido — Government Digital Service (GDS / DSIT) · **Esfera:** internacional · **Data:** 2025-02-10
 - **Natureza:** orientador · **Situação:** Publicado em 10 de fevereiro de 2025 no portal GOV.UK (atualiza e substitui o Generative AI Framework for HMG, de janeiro de 2024); guia de governo estrangeiro para o setor público em geral.
 - **Link oficial:** https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government
@@ -370,7 +370,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## AI and the future of education: disruptions, dilemmas and directions
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2025
 - **Natureza:** orientador · **Situação:** Publicado em 2025 pela UNESCO (mês não conferido); coletânea de ensaios de diversos autores.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000395236
@@ -394,7 +394,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Estratégia da UNESCO para o Brasil 2025–2027
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO (Representação no Brasil) · **Esfera:** internacional · **Data:** 2025
 - **Natureza:** orientador · **Situação:** Publicado em 2025 pela UNESCO no Brasil (mês não conferido); documento de planejamento institucional que menciona IA apenas de passagem.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000393636
@@ -418,7 +418,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Brasil: relatório de avaliação de prontidão para ética na inteligência artificial
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO (Representação no Brasil) · **Esfera:** internacional · **Data:** 2025
 - **Natureza:** orientador · **Situação:** Publicado em 2025 pela UNESCO (mês não conferido); relatório de diagnóstico nacional aplicando a metodologia RAM.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000393091
@@ -555,7 +555,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## The potential impact of Artificial Intelligence on equity and inclusion in education
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2024-08-14
 - **Natureza:** orientador · **Situação:** Publicado em 14 de agosto de 2024 pela OECD Publishing (OECD Artificial Intelligence Papers, nº 23); estudo analítico.
 - **Link oficial:** https://doi.org/10.1787/15df715b-en
@@ -636,7 +636,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Competences and governance practices for artificial intelligence in the public sector
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Comissão Europeia — Centro Comum de Investigação (JRC) · **Esfera:** internacional · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Publicado em 2024 pelo Serviço das Publicações da União Europeia (mês não conferido); relatório científico-político do JRC sobre o setor público em geral.
 - **Link oficial:** https://data.europa.eu/doi/10.2760/7895569
@@ -660,7 +660,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Adoption of AI, Blockchain and other emerging technologies within the European public sector
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Comissão Europeia — Public Sector Tech Watch (DG DIGIT e JRC) · **Esfera:** internacional · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Publicado em 2024 pelo Serviço das Publicações da União Europeia (mês não conferido); relatório de observatório sobre o setor público em geral.
 - **Link oficial:** https://data.europa.eu/doi/10.2799/3438251
@@ -684,7 +684,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Reportagens sobre inteligência artificial: um manual para educadores de jornalismo
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO (IPDC e Representação da UNESCO no Brasil) · **Esfera:** internacional · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Edição em português publicada em 2024 pela UNESCO e pela Representação da UNESCO no Brasil (tradução do original em inglês Reporting on artificial intelligence: a handbook for journalism educators, de 2023).
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391216
@@ -708,7 +708,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Educar en la era de la inteligencia artificial: antes que prohibir, enseñar a pensar
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO (Escritório Regional em Montevidéu) · **Esfera:** internacional · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Publicado em 2024 pelo Escritório da UNESCO em Montevidéu (mês não conferido); ensaio assinado por especialista (não é orientação institucional).
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000392040
@@ -732,7 +732,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Construir o futuro: a IA nas políticas educacionais
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** IIPE UNESCO (Escritório para a América Latina e o Caribe) · **Esfera:** internacional · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Publicado em 2024 pelo IIPE UNESCO (edição em português; mês não conferido); relatoria de seminário.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391418
@@ -756,7 +756,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Artificial intelligence and education – A teacher-centred approach to safety and health
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Agência Europeia para a Segurança e Saúde no Trabalho (EU-OSHA) · **Esfera:** internacional · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Publicado em 2024 pela EU-OSHA / Serviço das Publicações da União Europeia (mês não conferido); estudo e documento de discussão.
 - **Link oficial:** https://data.europa.eu/doi/10.2802/80935
@@ -836,7 +836,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Open data for AI: what now?
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023-07
 - **Natureza:** orientador · **Situação:** Publicado em julho de 2023 pela UNESCO; documento de política de dados abertos ligado à Recomendação sobre a Ética da IA, sem foco direto no ensino.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000385841
@@ -860,7 +860,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Generative AI and the future of education
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023-07
 - **Natureza:** orientador · **Situação:** Publicado em julho de 2023 pela UNESCO; ensaio de reflexão assinado, anterior ao Guia para IA generativa na educação e na pesquisa (setembro de 2023).
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000385877
@@ -884,7 +884,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Artificial Intelligence and the Future of Teaching and Learning: Insights and Recommendations
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Departamento de Educação dos Estados Unidos (Office of Educational Technology) · **Esfera:** internacional · **Data:** 2023-05
 - **Natureza:** orientador · **Situação:** Publicado em maio de 2023 pelo Office of Educational Technology do Departamento de Educação dos EUA; documento de governo estrangeiro.
 - **Link oficial:** https://www2.ed.gov/documents/ai-report/ai-report.pdf
@@ -908,7 +908,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Foresight: Use and impact of Artificial Intelligence in the scientific process
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Comissão Europeia — Agência de Execução do Conselho Europeu de Investigação (ERCEA / ERC) · **Esfera:** internacional · **Data:** 2023
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pelo Serviço das Publicações da União Europeia (mês não conferido); estudo prospectivo baseado em pesquisa com bolsistas do ERC.
 - **Link oficial:** https://data.europa.eu/doi/10.2828/10694
@@ -932,7 +932,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## Artificial Intelligence for the Public Sector
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Comissão Europeia — Centro Comum de Investigação (JRC) · **Esfera:** internacional · **Data:** 2023
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pelo Serviço das Publicações da União Europeia (mês não conferido); reúne resultados de eventos realizados em 2022. O registro de triagem indicava 2022: corrigido para 2023 pelo número de catálogo e DOI.
 - **Link oficial:** https://data.europa.eu/doi/10.2760/91814
@@ -961,7 +961,7 @@ Gerado em 2026-12-21 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ## AI Report: by the European Digital Education Hub's Squad on Artificial Intelligence in Education
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Comissão Europeia — Agência de Execução Europeia da Educação e da Cultura (EACEA / European Digital Education Hub) · **Esfera:** internacional · **Data:** 2023
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pelo Serviço das Publicações da União Europeia (mês não informado no colofão); relatório de grupo de trabalho (reflete a visão dos autores, não necessariamente a posição oficial da Comissão Europeia). Licença CC BY 4.0.
 - **Link oficial:** https://data.europa.eu/doi/10.2797/828281
@@ -1058,7 +1058,7 @@ flowchart LR
 
 ## Metodologia de avaliação de prontidão: um recurso da Recomendação sobre a Ética da Inteligência Artificial
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pela UNESCO (edição em português; mês não conferido); guia geral para avaliação de prontidão nacional, sem parte dedicada ao ensino.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000385198
@@ -1082,7 +1082,7 @@ flowchart LR
 
 ## Para aproveitar a era da inteligência artificial na educação superior: um guia às partes interessadas do ensino superior
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO IESALC (Instituto Internacional para a Educação Superior na América Latina e no Caribe) · **Esfera:** internacional · **Data:** 2023
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pelo UNESCO IESALC (tradução em português de Harnessing the era of artificial intelligence in higher education; mês não conferido); documento de trabalho.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000386670
@@ -1106,7 +1106,7 @@ flowchart LR
 
 ## International Forum on AI and Education: Steering AI to Empower Teachers and Transform Teaching (Analytical Report)
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2023
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pela UNESCO (mês não conferido), relatando os debates do Fórum Internacional realizado em dezembro de 2022. O registro de triagem indicava 2022: corrigido para 2023 pelo registro UNESDOC.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000386162
@@ -1135,7 +1135,7 @@ flowchart LR
 
 ## Missing links in AI governance
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO e Mila (Quebec Artificial Intelligence Institute) · **Esfera:** internacional · **Data:** 2023
 - **Natureza:** orientador · **Situação:** Publicado em 2023 pela UNESCO e Mila (mês não conferido); livro coletivo com 18 contribuições de pesquisadores e sociedade civil.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000384787
@@ -1159,7 +1159,7 @@ flowchart LR
 
 ## Artificial Intelligence and Education: A critical view through the lens of human rights, democracy and the rule of law
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Conselho da Europa (Departamento de Educação) · **Esfera:** internacional · **Data:** 2022-11
 - **Natureza:** orientador · **Situação:** Publicado em novembro de 2022 pelo Conselho da Europa; relatório encomendado com autoria de pesquisadores (as opiniões expressas são dos autores e não refletem necessariamente a política oficial do Conselho da Europa).
 - **Link oficial:** https://rm.coe.int/artificial-intelligence-and-education-a-critical-view-through-the-lens/1680a886bd
@@ -1254,7 +1254,7 @@ flowchart LR
 
 ## Orientações para professores e educadores sobre o combate à desinformação e a promoção da literacia digital através da educação e da formação
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Comissão Europeia — Direção-Geral da Educação, da Juventude, do Desporto e da Cultura · **Esfera:** internacional · **Data:** 2022
 - **Natureza:** orientador · **Situação:** Publicado em 2022 pelo Serviço das Publicações da União Europeia (mês não conferido); orientador internacional focado em desinformação e literacia digital.
 - **Link oficial:** https://data.europa.eu/doi/10.2766/218432
@@ -1418,7 +1418,7 @@ flowchart LR
 
 ## Transformar cada escola em uma escola promotora de saúde: guia de implementação
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO e Organização Mundial da Saúde (OMS / OPAS) · **Esfera:** internacional · **Data:** 2022
 - **Natureza:** orientador · **Situação:** Publicado em português em 2022 pela UNESCO e OMS/OPAS (edição original em inglês de 2021; mês não conferido); guia sobre saúde escolar, sem tratar de IA.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000381906
@@ -1442,7 +1442,7 @@ flowchart LR
 
 ## Currículos de IA para a educação básica: um mapeamento de currículos de IA aprovados pelos governos
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2022
 - **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO (edição em português; mês não conferido); estudo de mapeamento comparativo.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000380602
@@ -1466,7 +1466,7 @@ flowchart LR
 
 ## Education and blockchain
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO e Commonwealth of Learning · **Esfera:** internacional · **Data:** 2022
 - **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO e Commonwealth of Learning (mês não conferido); estudo sobre blockchain na educação, sem foco em IA.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000384003
@@ -1490,7 +1490,7 @@ flowchart LR
 
 ## Artificial intelligence and digital transformation: competencies for civil servants
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO e Broadband Commission for Sustainable Development · **Esfera:** internacional · **Data:** 2022
 - **Natureza:** orientador · **Situação:** Publicado em 2022 pela UNESCO e Broadband Commission (mês não conferido); referencial geral voltado a servidores públicos, sem parte dedicada ao ensino.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000383325
@@ -1641,7 +1641,7 @@ flowchart LR
 
 ## Understanding the impact of artificial intelligence on skills development
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO-UNEVOC (Centro Internacional de Educação e Formação Técnica e Profissional) · **Esfera:** internacional · **Data:** 2021
 - **Natureza:** orientador · **Situação:** Publicado em 2021 pelo UNESCO-UNEVOC (mês não conferido); estudo analítico.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000376162
@@ -1665,7 +1665,7 @@ flowchart LR
 
 ## Impactos da difusão da inteligência artificial (IA) na educação técnica de nível médio
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO (Representação no Brasil / MEC) · **Esfera:** internacional · **Data:** 2021
 - **Natureza:** orientador · **Situação:** Publicado em 2021 pela UNESCO no Brasil em parceria com o MEC (mês não conferido); estudo técnico de autoria externa.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000375710
@@ -1689,7 +1689,7 @@ flowchart LR
 
 ## Artificial intelligence: media and information literacy, human rights and freedom of expression
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO IITE (Instituto de Tecnologias de Informação na Educação) · **Esfera:** internacional · **Data:** 2020
 - **Natureza:** orientador · **Situação:** Publicado em 2020 pelo UNESCO IITE (mês não conferido); estudo temático.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000375983
@@ -1713,7 +1713,7 @@ flowchart LR
 
 ## Artificial Intelligence in Society
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Organização para a Cooperação e Desenvolvimento Econômico (OCDE) · **Esfera:** internacional · **Data:** 2019-06-11
 - **Natureza:** orientador · **Situação:** Publicado em 11 de junho de 2019 pela OECD Publishing; relatório analítico geral sobre IA na sociedade.
 - **Link oficial:** https://doi.org/10.1787/eedfee77-en
@@ -1808,7 +1808,7 @@ flowchart LR
 
 ## Orientações éticas para uma IA de confiança
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Comissão Europeia — Grupo de Peritos de Alto Nível sobre a Inteligência Artificial (AI HLEG) · **Esfera:** internacional · **Data:** 2019-04
 - **Natureza:** orientador · **Situação:** Publicado em abril de 2019 (edição em português publicada em 2019 pelo Serviço das Publicações da UE); orientador geral, sem parte dedicada à educação.
 - **Link oficial:** https://data.europa.eu/doi/10.2759/2686
@@ -1832,7 +1832,7 @@ flowchart LR
 
 ## International Conference on Artificial Intelligence and Education, Planning Education in the AI Era: Lead the Leap — Final Report
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2019
 - **Natureza:** orientador · **Situação:** Publicado em 2019 pela UNESCO (mês não conferido); relatório final de conferência internacional.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000370967
@@ -1928,7 +1928,7 @@ flowchart LR
 
 ## Information Disorder: Toward an interdisciplinary framework for research and policy making
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Conselho da Europa · **Esfera:** internacional · **Data:** 2017-09-27
 - **Natureza:** orientador · **Situação:** Publicado em 27 de setembro de 2017 (copyright outubro de 2017) pelo Conselho da Europa; relatório de pesquisa com autoria externa, voltado à desinformação.
 - **Link oficial:** https://rm.coe.int/information-disorder-report-november-2017/1680764666
@@ -1952,7 +1952,7 @@ flowchart LR
 
 ## Educação 2030: Declaração de Incheon e Marco de Ação para a implementação do Objetivo de Desenvolvimento Sustentável 4
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO (com UNICEF, Banco Mundial, UNFPA, PNUD, ONU Mulheres e ACNUR) · **Esfera:** internacional · **Data:** 2016
 - **Natureza:** orientador · **Situação:** Declaração adotada em maio de 2015 e Marco de Ação em novembro de 2015; edição oficial consolidada publicada em 2016 no UNESDOC (pf0000245656). Não trata de IA.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000245656
@@ -1981,7 +1981,7 @@ flowchart LR
 
 ## Overview of information literacy resources worldwide
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2013
 - **Natureza:** orientador · **Situação:** Publicado em 2013 pela UNESCO (mês não conferido); inventário de recursos sobre competência em informação, sem tratar de IA.
 - **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000219667
@@ -2738,7 +2738,7 @@ flowchart LR
 
 ## Inteligência artificial na editoração científica em Ciência Aberta: riscos, integridade científica e governança editorial
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Instituto Brasileiro de Informação em Ciência e Tecnologia (Ibict/MCTI) · **Esfera:** federal · **Data:** 2026
 - **Natureza:** orientador · **Situação:** Publicado em 2026 pela Editora Ibict (mês não conferido); estudo (não regula nem orienta em nome do órgão). DOI 10.22477/9788570132253. Licença CC BY 4.0.
 - **Link oficial:** https://omp-editora.prd.ibict.br/index.php/edibict/catalog/download/385/550/2874?inline=1
@@ -2833,7 +2833,7 @@ flowchart LR
 
 ## Ferramentas IA para otimização do trabalho (UFF)
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Universidade Federal Fluminense (GT IA, Comissão Eficiência na Gestão) · **Esfera:** federal · **Data:** 2025-11-25
 - **Natureza:** orientador · **Situação:** Data aproximada: arquivo criado em 25/11/2025 (metadado do PDF; data de publicação não conferida); catálogo de ferramentas.
 - **Link oficial:** https://gtia.uff.br/
@@ -2857,7 +2857,7 @@ flowchart LR
 
 ## Plano de trabalho 2025/2026 do GT IA (UFF)
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Universidade Federal Fluminense (GT IA) · **Esfera:** federal · **Data:** 2025-11-05
 - **Natureza:** orientador · **Situação:** Data aproximada: arquivo criado em 05/11/2025 (metadado do PDF); plano interno (não regula nem orienta).
 - **Link oficial:** https://gtia.uff.br/wp-content/uploads/sites/112/2025/11/Plano-de-acao-GT-IA-UFF-livro-digital.pdf
@@ -2881,7 +2881,7 @@ flowchart LR
 
 ## Decreto nº 12.651/2025 — pesquisa com seres humanos
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Governo Federal · **Esfera:** federal · **Data:** 2025-10-07
 - **Natureza:** vinculante · **Situação:** Decreto de 7 de outubro de 2025.
 - **Link oficial:** https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Decreto/D12651.htm
@@ -3282,7 +3282,7 @@ flowchart LR
 
 ## Guia de uso responsável de IA (CGU)
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Controladoria-Geral da União (Secretaria-Executiva, Diretoria de Planejamento, Inovação e Sustentabilidade) · **Esfera:** federal · **Data:** 2024-12
 - **Natureza:** orientador · **Situação:** Publicado em dezembro de 2024 (dia não informado no documento); orientador interno (vale para a CGU).
 - **Link oficial:** https://repositorio.cgu.gov.br/bitstream/1/94718/2/Guia_de_uso_respons%c3%a1vel_de_IA_v5_publicacao.pdf
@@ -4266,7 +4266,7 @@ flowchart LR
 
 ## Política Institucional de Inteligência Artificial da PUCRS
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Pontifícia Universidade Católica do Rio Grande do Sul — Conselho Universitário (CONSUN/PUCRS) · **Esfera:** entidade · **Data:** 2026-09-24
 - **Natureza:** orientador · **Situação:** Aprovada pelo Conselho Universitário (CONSUN) em 24 de setembro de 2026 (49 artigos e Anexo I — Glossário), com período de transição de 180 dias (art. 49); norma interna de instituição privada.
 - **Link oficial:** https://www.pucrs.br/
@@ -4363,7 +4363,7 @@ flowchart LR
 
 ## Inteligência artificial na educação: usos, oportunidades e riscos no cenário brasileiro (Estudos Setoriais NIC.br)
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Núcleo de Informação e Coordenação do Ponto BR (NIC.br / Cetic.br) · **Esfera:** entidade · **Data:** 2025-11-24
 - **Natureza:** orientador · **Situação:** Publicado em novembro de 2025 (data tirada do endereço do arquivo no Cetic.br); estudo. Licença CC BY-NC 4.0.
 - **Link oficial:** https://cetic.br/media/docs/publicacoes/7/pt/20251124074142/estudos_setoriais-ia_na_educacao.pdf
@@ -4459,7 +4459,7 @@ flowchart LR
 
 ## Regulamento para o uso de IA generativa na Faculdade Baiana de Direito em provas, avaliações e trabalhos de conclusão de curso
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Faculdade Baiana de Direito (NDE) · **Esfera:** entidade · **Data:** 2024-10-23
 - **Natureza:** orientador · **Situação:** Aprovado pelo Núcleo Docente Estruturante em 23/10/2024 (nome do arquivo); regra interna de instituição privada.
 - **Link oficial:** https://faculdadebaianadedireito.com.br/
@@ -4483,7 +4483,7 @@ flowchart LR
 
 ## Artificial intelligence in healthcare: potential, risks, and perspectives for Brazil (Sectoral Studies NIC.br)
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Núcleo de Informação e Coordenação do Ponto BR (NIC.br / Cetic.br) · **Esfera:** entidade · **Data:** 2024-10-10
 - **Natureza:** orientador · **Situação:** Versão em inglês publicada em outubro de 2024 (data tirada do endereço do arquivo no Cetic.br); estudo. Licença CC BY-NC 4.0.
 - **Link oficial:** https://cetic.br/media/docs/publicacoes/7/20241010191241/sectoral_studies_ai_in_healthcare.pdf
@@ -4581,7 +4581,7 @@ flowchart LR
 
 ## Diretrizes para o uso ético e responsável da Inteligência Artificial Generativa: um guia prático para pesquisadores
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Editora Intercom (Sociedade Brasileira de Estudos Interdisciplinares da Comunicação) · **Esfera:** entidade · **Data:** 2024
 - **Natureza:** orientador · **Situação:** Publicado pela Editora Intercom em 2024 (mês não conferido); guia com autoria individual. O log de triagem dizia 2023: corrigido pela ficha catalográfica.
 - **Link oficial:** https://www.ufrgs.br/bibliotecacentral/diretrizes-para-o-uso-etico-e-responsavel-da-inteligencia-artificial-generativa-um-guia-pratico-para-pesquisadores/
@@ -4605,7 +4605,7 @@ flowchart LR
 
 ## Manual de procedimentos operacionais e instruções de trabalho para as coordenações das divisões acadêmicas (ANPAD)
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Associação Nacional de Pós-Graduação e Pesquisa em Administração (ANPAD) · **Esfera:** entidade · **Data:** 2022
 - **Natureza:** orientador · **Situação:** Versão 2022 (nome do arquivo); o PDF foi criado em outubro de 2021. Data exata não conferida; regra interna da associação.
 - **Link oficial:** https://anpad.org.br/
@@ -4629,7 +4629,7 @@ flowchart LR
 
 ## Código de Ética da ANPAD
 
-- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)
+- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
 - **Órgão:** Associação Nacional de Pós-Graduação e Pesquisa em Administração (ANPAD) · **Esfera:** entidade · **Data:** 2020-12-08
 - **Natureza:** orientador · **Situação:** Aprovado na 113ª Assembleia Geral Ordinária, em 08/12/2020; regra interna da associação.
 - **Link oficial:** https://anpad.org.br/

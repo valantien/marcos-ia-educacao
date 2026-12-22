@@ -17,6 +17,6 @@ Onde estão as regras (não copie para cá):
 - Cores, letras, ícones e componentes: [design-system.md](../docs/design-system.md).
 - O que entra no acervo e o que significa cada selo: [Curadoria](pages/curadoria.md).
 
-**Depois de mexer numa ficha ou numa página:** o maintainer roda `_atualizar-site.command`, na raiz do acervo. Ele refaz o índice e o site e roda o alarme, que diz "Site em dia" ou avisa o que falta. O botão e o alarme só existem no Mac do maintainer e não vão ao GitHub.
+**Depois de mexer numa ficha ou numa página:** o maintainer roda `_atualizar-site.command`, na raiz do acervo. Ele refaz o índice e o site e roda o alarme, que diz "Site em dia" ou avisa o que falta. O botão e o alarme só existem no computador do maintainer e não vão ao GitHub.
 
 As decisões citadas no acervo estão no [registro técnico](../docs/log-tecnico.md).

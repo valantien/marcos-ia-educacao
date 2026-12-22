@@ -16,7 +16,7 @@ O acervo é mantido de forma aberta e voluntária por professores. Por isso, cad
 Para proteger o rigor do recorte sem descartar estudos e relatórios valiosos (de organismos como UNESCO, OCDE, NIC.br e universidades), o acervo distingue duas categorias, com modelos próprios em `docs/`:
 
 - **Marcos** ([`modelo-ficha-marco.md`](modelo-ficha-marco.md)): normas e orientações oficiais sobre IA na educação (mais os temas correlatos aprovados). Recebem ficha completa e conferência em dupla na fonte oficial.
-- **Documentos de referência** ([`modelo-ficha-referencia.md`](modelo-ficha-referencia.md)): estudos, relatórios, livros e guias gerais fora do ensino que ajudam a contextualizar e interpretar os marcos. Recebem ficha curta, etiqueta própria no site e contagem separada, com checagem leve na entrada pelo mantenedor — **sem exigir conferência em dupla pela curadoria** (que fica concentrada nos Marcos).
+- **Documentos de referência** ([`modelo-ficha-referencia.md`](modelo-ficha-referencia.md)): estudos, relatórios, livros e guias gerais fora do ensino que ajudam a contextualizar e interpretar os marcos. Recebem ficha curta, etiqueta própria no site e contagem separada, com checagem leve na entrada pelo maintainer — **sem exigir conferência em dupla pela curadoria** (que fica concentrada nos Marcos).
 
 **Cuidado permanente:** a entrada de referências segue critério seletivo — entram apenas documentos que ajudem diretamente a compreender ou aplicar os marcos —, para que o acervo preserve seu foco normativo e orientador.
 

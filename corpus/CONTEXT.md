@@ -18,6 +18,6 @@ Os caminhos e as regras de nome estão em [estrutura.md](../site/pages/estrutura
 
 **Vigência** (campo `status`). Uma ficha com `status: revogado` ganha a etiqueta "Revogado" no site (decisão 149). Os outros valores estão no [modelo de ficha](../docs/modelo-ficha-marco.md).
 
-**Depois de mexer numa ficha:** o maintainer roda `_atualizar-site.command`, na raiz do acervo, para refazer o índice e o site. Esse botão só existe no Mac do maintainer e não vai ao GitHub.
+**Depois de mexer numa ficha:** o maintainer roda `_atualizar-site.command`, na raiz do acervo, para refazer o índice e o site. Esse botão só existe no computador do maintainer e não vai ao GitHub.
 
 As decisões citadas estão no [registro técnico](../docs/log-tecnico.md). O que aconteceu com cada marco (revogação, link oficial, mudança de selo) fica no [registro de curadoria](../docs/log-curadoria.md).

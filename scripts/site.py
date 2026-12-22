@@ -407,7 +407,7 @@ def arquivo_unico(nodes):
         corpo = tirar_conferencia(corpo)
         corpo = re.sub(r"^(#+) ", lambda m: "#" * (len(m.group(1)) + 1) + " ", corpo, flags=re.M)
         linha_selo = (
-            "- **Categoria:** Documento de referência (catalogado pelo mantenedor; a conferência em dupla aplica-se apenas aos marcos)"
+            "- **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)"
             if n["referencia"]
             else f"- **Selo:** {nome_selo.get(n['selo'], n['selo'])} ({n['verificacao']})"
         )

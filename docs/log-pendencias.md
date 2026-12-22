@@ -1,6 +1,6 @@
 # Pendências de verificação
 
-Gerado por `scripts/indice.py` em 2026-12-21. Não editar à mão.
+Gerado por `scripts/indice.py` em 2026-12-22. Não editar à mão.
 
 Marcos cuja verificação não está completa. Conferir na fonte oficial antes de citar no Documento-Base. Documentos de referência não entram nesta fila: a conferência em dupla pela curadoria aplica-se apenas aos marcos (decisão 190).
 
