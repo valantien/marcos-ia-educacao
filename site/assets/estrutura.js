@@ -21,6 +21,9 @@
   // regras de nome e caminho das fichas (texto de site/pages/estrutura.md, decisão 136)
   const regras = document.getElementById('regras');
   if (regras && window.MIE_ESTRUTURA) regras.innerHTML = window.MIE_ESTRUTURA;
+  // índice numerado, igual ao das páginas longas do projeto (decisão 212): os títulos levam os mesmos números (paginas.css)
+  const titulos = [...document.querySelectorAll('main .sec-h, #regras h2')];
+  document.getElementById('indice').innerHTML = '<b>Nesta página</b><ol>' + titulos.map(t => `<li><a href="#${esc(t.id)}">${esc(t.textContent)}</a></li>`).join('') + '</ol>';
   box.addEventListener('click', e => {
     const head = e.target.closest('.t-acc-head'); if (!head) return;
     const acc = head.parentElement, open = acc.getAttribute('data-open') === 'true';

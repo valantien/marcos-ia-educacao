@@ -6,19 +6,22 @@
 
 ## O que é
 
-Uma coleção de documentos oficiais sobre **inteligência artificial (IA) no ensino**: leis, decretos, resoluções, pareceres, planos, referenciais e guias.
+Uma coleção de documentos sobre **inteligência artificial (IA) no ensino**. Ela tem dois grupos:
+
+- **Marcos:** documentos oficiais que regulam ou orientam, como leis, decretos, resoluções, pareceres, planos, referenciais e guias.
+- **Referências:** documentos que ajudam a entender o tema, mas não são marcos, como estudos, relatórios e livros.
 
 Cada documento ganha uma **ficha**. A ficha diz o que o documento é, quem o publicou, se ele obriga ou só orienta, e traz um resumo, o que ele significa na prática e o link para a fonte oficial.
 
 ## O que entra no acervo
 
-Entram três tipos de documento:
+Um marco pode ser de três tipos:
 
 - **IA com relação direta ao ensino.** Exemplo: o Referencial do MEC para o uso responsável de IA na educação.
 - **IA com relação indireta ao ensino.** São regras de IA que valem também para escolas e universidades, mesmo sem citá-las. Exemplos: o AI Act, da União Europeia, e o Projeto de Lei 2.338/2023.
-- **Documentos correlatos.** Não tratam de IA, mas são base para usá-la no ensino. Exemplos: a LGPD e a Política Nacional de Educação Digital. No site, eles aparecem com a etiqueta "correlato".
+- **Documentos correlatos.** Não tratam de IA, mas são base para usá-la no ensino. Exemplos: a LGPD e a Política Nacional de Educação Digital. No site, eles aparecem com a etiqueta "documento correlato".
 
-Só entram documentos **oficiais**, publicados por órgão público do Brasil (federal, estadual ou municipal) ou por organismo internacional ou bloco de países, como UNESCO, OCDE e União Europeia. Nesta primeira fase, documentos de governos de outros países ficam de fora.
+Todo marco é um documento **oficial**, publicado por órgão público do Brasil (federal, estadual ou municipal) ou por organismo internacional ou bloco de países, como UNESCO, OCDE e União Europeia. Por exceção, entram também documentos de entidades, como a Andifes, a ANPAD e a PUCPR. Nesta primeira fase, documentos de governos de outros países não viram marco.
 
 ![O que entra no acervo: três tipos de documento passam pelo filtro de documento oficial e entram no acervo](../assets/diagrams/o-que-entra.svg)
 

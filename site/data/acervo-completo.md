@@ -2,7 +2,7 @@
 
 Arquivo gerado automaticamente a partir das fichas. Não edite aqui.
 
-Gerado em 2026-12-22 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
+Gerado em 2026-12-23 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
 
 ## Instruções para o assistente de IA
 

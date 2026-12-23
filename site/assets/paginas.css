@@ -1,15 +1,15 @@
 /* Páginas Acervo e Estrutura. Cores e fontes iguais às do mapa. */
 :root{
-  --paper:#E8DFCE; --card:#DFD3BE; --bone:#EFE7D8; --sand-2:#D3C5AC; --ink:#1B1F3B; --soft:#4A4F68; --faint:#665A4A;
-  --rule:#C9BCA3; --rule-solid:#B3A58A; --accent:#FF6B4A; --accent-ink:#FF6B4A; --accent-bg:#D3C5AC; --num:#1B1F3B;
+  --paper:#D1C9B9; --card:#C9BEAB; --bone:#D7D0C2; --sand-2:#BEB19B; --ink:#1B1F3B; --soft:#4A4F68; --faint:#554A3C;
+  --rule:#B5A993; --rule-solid:#A1947C; --accent:#FF6B4A; --accent-ink:#FF6B4A; --accent-bg:#BEB19B; --num:#1B1F3B;
   --on-accent:#1B1F3B;
   /* uma cor por esfera, da paleta de referência (azul, coral, sálvia, sol) */
-  --c-root:#1B1F3B; --c-int:#2B59FF; --c-fed:#D64545; --c-est:#056F88; --c-mun:#6D3FD0; --c-ent:#4F7A21;
-  --c-tag:#978A78; --c-proj:#5B6078;
+  --c-root:#1B1F3B; --c-int:#1A5CFF; --c-fed:#E3173E; --c-est:#008C9E; --c-mun:#8A2BE8; --c-ent:#3F8F00;
+  --c-tag:#8C6A3F; --c-proj:#2F3A6B;
   /* selos de verificação */
   --s-rascunho:#A82577; --s-parcial:#D9A12A; --s-conferido:#2F9E74; --s-em-revisao:#EF5A39;
-  --paper-rgb:232,223,206; --card-rgb:223,211,190; --shadow-rgb:27,31,59;
-  --stage-glow:#EFE7D8; --grid-dot:rgba(115,101,79,.6); --accent-strong:#FF6B4A;
+  --paper-rgb:209,201,185; --card-rgb:201,190,171; --shadow-rgb:27,31,59;
+  --stage-glow:#D7D0C2; --grid-dot:rgba(115,101,79,.6); --accent-strong:#FF6B4A;
   color-scheme:light;
   --serif:"Rubik",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --sans:"Rubik",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -326,3 +326,38 @@ a.ext::after,.prose a.ext::after{content:"";display:inline-block;width:.8em;heig
 .regras pre code{background:none;border:0;padding:0}
 .regras a{color:var(--accent)}
 .regras a code{background:none;border:0;padding:0;color:inherit}
+
+/* Acervo: topo curto e filtros compactos (decisão 210) */
+main>.lede{margin-bottom:14px}
+main>.cura{margin-bottom:20px}
+#limpar.sem{display:none}
+@media (min-width:1100px){
+  /* busca, ordem e palavra-chave na primeira linha; esfera, natureza e selo, um embaixo do outro */
+  .controls{display:flex;flex-wrap:wrap;gap:12px 6px}
+  .controls>.crow:first-child{flex:1}
+  #f-tagrow .lbl{display:none}
+  #f-tag{height:40px;border-radius:10px}
+  #f-esfera,#f-nat,#f-selo{order:1;width:100%}
+  .crow .lbl{width:84px}
+}
+
+/* Estrutura de pastas (decisão 215): índice numerado e nada mais largo que a tela no celular */
+main:has(>.indice)>.lede{font-size:18px;line-height:1.55;margin-bottom:12px}
+.indice{max-width:760px;margin:0 0 28px;padding:16px 0 12px;border-top:var(--edge);border-bottom:var(--edge)}
+.indice b{display:block;font:600 14px/1.4 var(--sans);color:var(--ink);margin-bottom:8px}
+.indice ol{list-style:none;margin:0;padding:0;columns:2;column-gap:28px;counter-reset:item}
+.indice li{break-inside:avoid;counter-increment:item}
+.indice a{display:flex;gap:8px;padding:6px 0;font-size:14px;line-height:1.4;color:var(--accent)}
+.indice a::before{content:counter(item) ".";min-width:16px;flex:none;color:var(--soft);font-variant-numeric:tabular-nums}
+.sec-h{scroll-margin-top:20px}
+.sec-h::before{content:"1. "}
+.regras{counter-reset:secao 1}
+.regras h2{counter-increment:secao;scroll-margin-top:20px}
+.regras h2::before{content:counter(secao) ". "}
+.regras code{overflow-wrap:anywhere}
+.regras pre code{overflow-wrap:normal}
+@media (max-width:760px){.indice ol{columns:1}}
+@media (pointer:coarse){.indice a{padding:12px 0}}
+
+/* modo claro (decisão 217): as cores vivas do mapa são claras demais para texto; os nomes de arquivo usam a versão escura delas */
+html[data-theme="light"] .tree{--c-est:#045B70;--c-int:#1A49C8;--c-mun:#5F32BE;--c-fed:#A8182F}

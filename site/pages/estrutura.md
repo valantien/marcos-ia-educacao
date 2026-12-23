@@ -11,9 +11,9 @@ marcos-ia-educacao/
   CLAUDE.md            aponta para o AGENTS.md
   LICENSE.md           licenças do conteúdo e do código
   CONTRIBUTING.md      como contribuir (resumo)
-  corpus/              as fichas dos marcos (um arquivo .md por documento)
+  corpus/              as fichas dos marcos e das referências (um arquivo .md por documento)
     CONTEXT.md         guia curto da pasta, com links para as regras
-    br/                Brasil: federal, estadual e municipal
+    br/                Brasil: federal, estadual, municipal e entidades
     int/               organismos internacionais e blocos
     fora-do-recorte/   fichas que saíram do acervo, guardadas para registro
   docs/                documentação do repositório e os registros (log-*.md)
@@ -39,6 +39,7 @@ O caminho segue sempre a mesma ordem: **jurisdição → emissor → tipo de doc
 corpus/br/federal/<emissor>/<tipo>/AAAA/
 corpus/br/estadual/<uf>/<emissor>/<tipo>/AAAA/
 corpus/br/municipal/<uf>/<municipio>/<emissor>/<tipo>/AAAA/
+corpus/br/entidades/<sigla>/<tipo>/AAAA/
 corpus/int/<organismo>/<tipo>/AAAA/
 ```
 
@@ -47,9 +48,12 @@ Exemplos:
 - `corpus/br/federal/cne/pareceres/2026/`
 - `corpus/br/estadual/rj/governo/decretos/2026/`
 - `corpus/br/municipal/rj/rio-de-janeiro/prefeitura/guias/2026/`
+- `corpus/br/entidades/pucpr/resolucoes/2024/`
 - `corpus/int/unesco/referenciais/2024/`
 
-Para crescer, basta criar a pasta que falta: um estado novo é `corpus/br/estadual/sp/…`, um município novo é `corpus/br/municipal/mg/belo-horizonte/…`, um organismo novo é `corpus/int/banco-mundial/…`. A lista de tipos aceitos está em [`mapa-tipos.md`](../../docs/mapa-tipos.md).
+As leis e os projetos de lei federais não têm pasta de emissor: ficam em `corpus/br/federal/leis/` e `corpus/br/federal/projetos-de-lei/`.
+
+Para crescer, basta criar a pasta que falta: um estado novo é `corpus/br/estadual/mg/…`, um município novo é `corpus/br/municipal/mg/belo-horizonte/…`, um organismo novo é `corpus/int/banco-mundial/…`. A lista de tipos aceitos está em [`mapa-tipos.md`](../../docs/mapa-tipos.md).
 
 `corpus/fora-do-recorte/` repete a mesma organização. O script não lê essa pasta: as fichas dela não entram no índice nem no site, mas ficam públicas para mostrar o que saiu do acervo e por quê (ver [`curadoria.md`](curadoria.md)).
 

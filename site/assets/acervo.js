@@ -82,6 +82,7 @@
     contar(list.length);
     const nf = F.esfera.size + F.nat.size + F.selo.size + (F.tag ? 1 : 0);
     $('tfil-n').textContent = nf ? `(${nf})` : '';
+    $('limpar').classList.toggle('sem', !nf && !q); // o link só aparece quando há o que limpar
     $('lista').innerHTML = list.length ? list.map(m => {
       const em = byId.get(m.em) || {}, esf = ESF.find(e => e[0] === m.esfera) || [];
       const selo = SEL.find(s => s[0] === m.selo) || [m.selo, m.selo];

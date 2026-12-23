@@ -50,12 +50,12 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
     <a href="https://github.com/valantien/marcos-ia-educacao" class="ext" rel="noopener">Código no GitHub</a>
   </nav>
   <button class="theme" id="theme" aria-label="Trocar entre modo claro e escuro"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
-  <button class="mnu" id="btn-menu" aria-expanded="false" aria-controls="nav-links" aria-label="Menu do site"><span class="lbl">Menu</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/></svg></button>
+  <button class="mnu" id="btn-menu" aria-expanded="false" aria-controls="nav-links" aria-label="Menu do site"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/></svg><span class="lbl">Menu</span></button>
 </div></header>
 <main id="conteudo" tabindex="-1">
-  <p class="eyebrow">estrutura do repositório</p>
+  <p class="eyebrow">Estrutura de pastas</p>
   <h1>Onde está cada coisa</h1>
-  <p class="lede">O acervo mora num repositório público do GitHub: uma pasta na internet que guarda todos os arquivos e o histórico de cada mudança. Esta página mostra as pastas, uma por uma, em linguagem simples.</p>
+  <p class="lede">O acervo mora em um repositório público do GitHub: uma pasta na internet que guarda todos os arquivos e o histórico de cada mudança. Clique em uma pasta para abrir.</p>
   <h2 class="sr-only">Como usar</h2>
   <div class="intro-grid">
     <div class="card"><h3>Para usar com um agente de IA</h3><ol>
@@ -64,7 +64,8 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
       <li>As fichas estão em <code>corpus/</code>; os dados prontos, em <code>site/data/</code>.</li></ol></div>
     <div class="card"><h3>Para usar num chat</h3><p>Cole o endereço do <a href="data/acervo-completo.md">arquivo único</a> na conversa (modo primário). Se o seu assistente não abre endereços da internet, copie o texto do arquivo e cole na conversa (modo secundário). Veja os exemplos em <a href="index.html#/read/doc:usar-com-ia">Use com sua IA</a>.</p></div>
   </div>
-  <h2 class="sec-h">As pastas</h2>
+  <div class="indice" id="indice" role="navigation" aria-label="Nesta página"></div>
+  <h2 class="sec-h" id="as-pastas">As pastas</h2>
   <div class="tree" id="tree"></div>
   <div class="regras" id="regras"></div>
 </main>

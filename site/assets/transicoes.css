@@ -49,13 +49,13 @@
    a lista fica sempre montada no lugar e só a transição a mostra ou esconde */
 .links.t-dropdown{display:flex;flex-direction:column;align-items:stretch;gap:2px;height:auto;padding:8px;min-width:250px;
   position:fixed;top:60px;right:16px;z-index:40;box-shadow:var(--lift);background:var(--card)}
-.links.t-dropdown a{padding:10px 14px;white-space:nowrap}
+.links.t-dropdown a{padding:9px 14px;font-size:14px;letter-spacing:0;white-space:nowrap} /* 14 px (decisão 208) */
 .links.t-dropdown a.on{color:var(--ink);font-weight:600;background:var(--accent-bg)}
 .links.t-dropdown{max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);max-width:calc(100vw - 24px);overflow-y:auto;overscroll-behavior:contain}
 .links .mg{display:block;font:12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);padding:12px 14px 4px;margin-top:4px;border-top:1px solid var(--rule-solid,rgba(0,0,0,.12))}
 body.m-read .links.t-dropdown{display:flex;flex-direction:column;align-items:stretch;gap:2px;height:auto;padding:6px;
   position:fixed;top:60px;right:16px;z-index:40;box-shadow:var(--lift);background:var(--card)}
-body.m-read .links.t-dropdown a{padding:10px 14px;white-space:nowrap}
+body.m-read .links.t-dropdown a{padding:9px 14px;white-space:nowrap}
 /* fechado de vez: fora da tela de leitura e do Tab (só quando é menu suspenso) */
 .links.t-dropdown:not(.is-open):not(.is-closing){visibility:hidden}
 body.m-read .links.t-dropdown:not(.is-open):not(.is-closing){visibility:hidden}
@@ -137,7 +137,7 @@ body.m-read .links.t-dropdown:not(.is-open):not(.is-closing){visibility:hidden}
    usa o mesmo trecho da skill do item 3, acima; aqui só o encaixe */
 .cs.t-acc ol{display:block}
 .cs .k{display:inline-flex;align-items:center}
-.cs .t-acc-chevron{width:14px;height:14px;color:var(--dot)}
+.cs .t-acc-chevron{width:14px;height:14px;color:var(--faint);display:grid;place-items:center} /* seta discreta: a cor da esfera fica no título do grupo (decisão 208) */
 .cs .t-acc-chevron svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 /* fechada aponta para o lado; aberta, para baixo (como as pastas da Estrutura) */
 .cs.t-acc>.t-acc-head .t-acc-chevron{transform:rotate(-90deg)}

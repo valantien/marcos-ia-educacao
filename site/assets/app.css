@@ -1,16 +1,16 @@
 /* Marcos da IA na Educação: o mapa. Layout baseado em Second Brain OS (MIT); visual próprio. */
 
 :root{
-  --paper:#E8DFCE; --card:#DFD3BE; --bone:#DFD3BE; --sand-2:#D3C5AC; --ink:#1B1F3B; --soft:#4A4F68; --faint:#665A4A;
-  --rule:#C9BCA3; --rule-solid:#B3A58A; --accent:#FF6B4A; --accent-ink:#FF6B4A; --accent-bg:#D3C5AC; --num:#1B1F3B;
+  --paper:#D1C9B9; --card:#C9BEAB; --bone:#C9BEAB; --sand-2:#BEB19B; --ink:#1B1F3B; --soft:#4A4F68; --faint:#554A3C;
+  --rule:#B5A993; --rule-solid:#A1947C; --accent:#FF6B4A; --accent-ink:#FF6B4A; --accent-bg:#BEB19B; --num:#1B1F3B;
   --on-accent:#1B1F3B;
   /* uma cor por esfera, da paleta de referência (azul, coral, sálvia, sol) */
-  --c-root:#FF6B4A; --c-int:#2B59FF; --c-fed:#D64545; --c-est:#056F88; --c-mun:#6D3FD0; --c-ent:#4F7A21;
-  --c-tag:#978A78; --c-proj:#5B6078;
+  --c-root:#FF6B4A; --c-int:#1A5CFF; --c-fed:#E3173E; --c-est:#008C9E; --c-mun:#8A2BE8; --c-ent:#3F8F00;
+  --c-tag:#8C6A3F; --c-proj:#2F3A6B;
   /* selos de verificação */
   --s-rascunho:#A82577; --s-parcial:#D9A12A; --s-conferido:#2F9E74; --s-em-revisao:#EF5A39;
-  --paper-rgb:232,223,206; --card-rgb:223,211,190; --shadow-rgb:27,31,59;
-  --stage-glow:#EFE7D8; --grid-dot:rgba(115,101,79,.6); --accent-strong:#FF6B4A;
+  --paper-rgb:209,201,185; --card-rgb:201,190,171; --shadow-rgb:27,31,59;
+  --stage-glow:#D7D0C2; --grid-dot:rgba(115,101,79,.6); --accent-strong:#FF6B4A;
   color-scheme:light;
   --serif:"Rubik",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --sans:"Rubik",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -175,7 +175,7 @@ body:not(.m-overview) #veil{opacity:0}
 .path .pn{font:12px/1 var(--mono);color:var(--faint);white-space:nowrap}
 .path p{grid-column:2/4;font-size:14px;line-height:1.45;color:var(--soft)}
 .stats{display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:16px;border-top:var(--edge);margin-bottom:16px}
-.stat b{display:block;font:700 30px/1 var(--serif);color:var(--num);letter-spacing:-.02em}
+.stat b{display:block;font:700 30px/1 var(--serif);color:var(--ink);letter-spacing:-.02em}
 .stat span{font:12px/1.8 var(--mono);color:var(--soft);text-transform:uppercase;letter-spacing:.08em}
 .hint{font:12px/1.8 var(--mono);color:var(--faint)}
 .hint span{color:var(--soft);border:var(--edge);border-radius:3px;padding:1px 5px;margin-right:3px;background:var(--card)}
@@ -302,14 +302,14 @@ body.c-open #contents{transform:none}
 .cg>h4{display:flex;align-items:center;gap:8px;font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;
   color:var(--dot);padding:14px 6px 8px}
 .cg>h4 .d{width:7px;height:7px;border-radius:50%;background:var(--dot)}
-.cs>button{display:flex;gap:8px;align-items:baseline;width:100%;text-align:left;padding:6px;border-radius:5px;
-  font:500 12px/1.4 var(--sans)}
+.cs>button{display:flex;gap:8px;align-items:center;width:100%;text-align:left;padding:6px;border-radius:5px;
+  font:500 14px/1.4 var(--sans)}
 .cs>button:hover{background:var(--accent-bg)}
 .cs>button .k{font:12px/1 var(--mono);color:var(--dot);min-width:22px}
 .cs>button .n{margin-left:auto;font:400 12px/1 var(--mono);color:var(--faint)}
 .cs ol{list-style:none;margin:0 0 6px 34px;display:none}
 .cs.open ol{display:block}
-.cs ol button{display:block;width:100%;text-align:left;font-size:12px;line-height:1.4;color:var(--soft);
+.cs ol button{display:block;width:100%;text-align:left;font-size:14px;line-height:1.4;color:var(--soft);
   padding:4px 8px;border-left:1px solid var(--rule)}
 .cs ol button:hover{color:var(--ink);border-color:var(--dot)}
 .cs ol button.cur{color:var(--ink);font-weight:600;border-left:2px solid var(--dot);background:var(--accent-bg)}
@@ -657,9 +657,6 @@ body.m-read .tbtn.tico.mnu{display:inline-flex}
 /* "o acervo inteiro, como um mapa" em coral no modo claro (maintainer, 17/11/2026) */
 :root:not([data-theme="dark"]) #hero .kick{color:#FF6B4A}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #hero .kick{color:var(--kick-ink)}}
-/* números da home (16 marcos...) em coral no modo claro (maintainer, 17/11/2026) */
-:root:not([data-theme="dark"]) #hero .stat b{color:#FF6B4A}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #hero .stat b{color:var(--num)}}
 /* consistência entre modos (maintainer, 17/11/2026): "sobre o projeto" no topo do leitor usa o cinza secundário, uma das 4 cores de texto */
 .rcrumb b[style*="c-proj"]{color:var(--soft)!important}
 
@@ -866,3 +863,67 @@ a.ext::after,.prose a.ext::after{content:"";display:inline-block;width:.8em;heig
 .tagr{display:inline-flex;align-items:center;gap:6px;font:12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:4px 10px 4px 7px;background:transparent}
 .tagr .i{width:13px;height:13px}
 .li .rev{text-decoration:line-through;text-decoration-thickness:1px;color:var(--soft)}
+/* Bloco da home em três grupos (decisão 207): 12 px dentro de cada grupo e 24 px entre apresentação, botões e números.
+   Abaixo de 821 px de altura não sobra espaço, e valem as distâncias menores de antes. Os números (.stat b) usam a cor do texto, para o destaque ficar no botão principal. */
+@media (min-width:761px) and (min-height:821px){
+  #hero .inst{margin-bottom:24px}
+  #hero .kick,#hero .lede,#hero .stats{margin-bottom:12px}
+  #hero .cura,#hero .paths{margin-bottom:24px}
+}
+/* Menu "Documentos" por esfera (decisão 209): abre com cinco linhas e não cresce com o acervo */
+#contents{bottom:auto;max-height:calc(100dvh - 82px);padding:12px}
+#c-filtro{width:100%;height:38px;margin-bottom:8px;padding:0 12px;font:14px/1 var(--mono);color:var(--ink);background:transparent;border:var(--edge);border-radius:8px;outline:none}
+#c-filtro::placeholder{color:var(--faint)}
+#c-filtro:focus{border-color:var(--ink)}
+#c-filtro::-webkit-search-cancel-button{display:none}
+.cg{margin-bottom:0}
+.cgh{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:0 8px;border-radius:8px;text-align:left;font:600 14px/1.4 var(--sans);color:var(--ink)}
+.cgh:hover{background:var(--accent-bg)}
+.cgh .d{width:9px;height:9px;border-radius:50%;background:var(--dot);flex:none}
+.cgh .n{margin-left:auto;font:400 12px/1 var(--mono);color:var(--faint)}
+.cgh .t-acc-chevron{width:14px;height:14px;color:var(--faint);transform:rotate(-90deg)}
+.cgh .t-acc-chevron svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cg[data-open="true"]>.cgh .t-acc-chevron{transform:rotate(0deg)}
+.cgp{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows 250ms cubic-bezier(.22,1,.36,1),visibility 0s 250ms}
+.cg[data-open="true"]>.cgp{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows 250ms cubic-bezier(.22,1,.36,1),visibility 0s}
+.cgp>div{overflow:hidden;padding-left:12px}
+.cg[data-open="true"]>.cgp>div{padding-bottom:12px}
+.cs.t-acc[data-open="false"]>.t-acc-panel{visibility:hidden}
+.cga{display:inline-block;margin:6px 0 0 6px;padding:6px 0;font:12px/1.4 var(--mono)}
+.cvazio{margin:0;padding:8px;font-size:14px;line-height:1.5;color:var(--soft)}
+@media (pointer:coarse){#c-filtro,.cgh{min-height:44px}#c-filtro{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.cgp{transition:none!important}}
+
+/* Painel do grafo e ficha (decisão 211): o painel resume, a ficha é para ler, e os dois começam igual */
+#info .desc{font-size:14px;line-height:1.55;margin-bottom:12px}
+#info .meta{font-size:12px;margin-bottom:16px}
+#info .grp{margin-top:24px}
+#r-body .quadro,#r-body .verif{font-size:16px;line-height:1.55}
+#r-body .quadro td{overflow-wrap:anywhere}
+#r-body{overflow-wrap:break-word}
+.ik{letter-spacing:.1em}
+.rcrumb .ik{margin:0}
+.rcrumb .ikt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ik button,.rcrumb .ik button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--soft);min-height:0;min-width:0;display:inline}
+.ik button:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:760px){
+  #r-body .quadro,#r-body .quadro tbody,#r-body .quadro tr,#r-body .quadro th,#r-body .quadro td{display:block!important;width:auto!important}
+  #r-body .quadro th{border:0!important;padding:12px 0 0!important}
+  #r-body .quadro td{padding:4px 0 12px!important}
+}
+
+/* Páginas do projeto (decisão 212): abertura igual em todas e índice numerado nas longas */
+#r-body .lede,#r-body[data-doc="doc:glossario"] .lede{font-size:18px;line-height:1.55;color:var(--soft);max-width:60ch;margin-bottom:12px}
+#r-body .lede strong{font-weight:inherit;color:inherit}
+.indice{margin:20px 0;padding:16px 0 12px;border-top:var(--edge);border-bottom:var(--edge)}
+.prose .indice+h2{margin-top:0;border-top:0}
+.indice b{display:block;font:600 14px/1.4 var(--sans);color:var(--ink);margin-bottom:8px}
+.indice ol{list-style:none;margin:0;padding:0;columns:2;column-gap:28px;counter-reset:item}
+.indice li{margin:0;padding:0;break-inside:avoid;counter-increment:item}
+.indice a{display:flex;gap:8px;padding:6px 0;font-size:14px;line-height:1.4}
+.indice a::before{content:counter(item) ".";min-width:16px;flex:none;color:var(--soft);font-variant-numeric:tabular-nums}
+.numerada{counter-reset:secao}
+.numerada>h2{counter-increment:secao}
+.numerada>h2::before{content:counter(secao) ". "}
+@media (max-width:760px){.indice ol{columns:1}}
+@media (pointer:coarse){.indice a{padding:12px 0}}

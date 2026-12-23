@@ -24,22 +24,24 @@ O site tem modo escuro (padrão; decisão 195) e modo claro, trocados pelo botã
 |---|---|---|
 | Texto principal (`--ink`) | marinho `#1B1F3B` | creme `#FFFDF8` |
 | Texto secundário (`--soft`) | cinza `#4A4F68` | rosado `#E6D8DF` |
-| Texto discreto (`--faint`) | cinza-taupe `#665A4A` | lilás `#B49FAB` |
-| Destaque (`--accent`): links, chamadas, números | coral `#FF6B4A` | ocre `#F0B13B` |
+| Texto discreto (`--faint`) | cinza-taupe `#554A3C` | lilás `#B49FAB` |
+| Destaque (`--accent`): links, chamadas, botão principal | coral `#FF6B4A` | ocre `#F0B13B` |
 
-**Fundos.** Claro: fundo `#E8DFCE`, cartões `#DFD3BE`, ativo `#D3C5AC`, bordas `#C9BCA3`. Escuro: fundo `#2A1121`, cartões `#230E1C`, ativo `#61374F`.
+**Fundos.** Claro (decisão 216): fundo `#D1C9B9`, cartões `#C9BEAB`, ativo `#BEB19B`, bordas `#B5A993`. Escuro: fundo `#2A1121`, cartões `#230E1C`, ativo `#61374F`.
 
 **Esferas do mapa** (variáveis `--c-*`):
 
 | Esfera | Claro | Escuro |
 |---|---|---|
 | Acervo (centro) | `#FF6B4A` | `#F0B13B` |
-| Internacional | `#2B59FF` | `#5FA2FF` |
-| Federal | `#D64545` | `#F0647A` |
-| Estadual | `#056F88` | `#3CC8D8` |
-| Municipal | `#6D3FD0` | `#B48CFF` |
-| Entidades (associações e instituições privadas; decisão 172) | `#4F7A21` | `#9BD46A` |
-| Palavra-chave | `#978A78` | `#9A8492` |
+| Internacional | `#1A5CFF` | `#5FA2FF` |
+| Federal | `#E3173E` | `#F0647A` |
+| Estadual | `#008C9E` | `#3CC8D8` |
+| Municipal | `#8A2BE8` | `#B48CFF` |
+| Entidades (associações e instituições privadas; decisão 172) | `#3F8F00` | `#9BD46A` |
+| Palavra-chave | `#8C6A3F` | `#9A8492` |
+
+**Mapa (decisões 217 e 218):** linhas fortes nos dois modos. No claro, bolhas mais cheias (referências com 86% de opacidade, contra 68% no escuro) e menos névoa; sobre o creme, a transparência acinzenta as cores.
 
 **Selos de verificação:** Rascunho (magenta), Parcial (amarelo; no escuro, palha), Conferido (verde), Em revisão (laranja). Os valores ficam em `--s-*` no `app.css`.
 
@@ -61,10 +63,14 @@ Regra: nunca duas cores no mesmo link.
 
 ## Componentes
 
-- **Menu do topo:** um só, em sanduíche ("Menu ☰"), com todas as páginas em grupos. O HTML do menu é escrito à mão em `index.html`, `acervo.html`, `estrutura.html` e `404.html`: página nova entra nas quatro.
+- **Menu do topo:** um só, em sanduíche ("☰ Menu", ícone antes da palavra), com todas as páginas em grupos. Letra de 14 px; grupos separados por linha (decisão 208). O HTML do menu é escrito à mão em `index.html`, `acervo.html`, `estrutura.html` e `404.html`: página nova entra nas quatro.
 - **Botão do topo:** nome curto "Marcos IA EDU".
-- **Botão "Documentos"** (ícone de organograma): abre a lista dos marcos por esfera.
-- **Home:** o bloco da esquerda tem a largura do título (`--hero-w`). Os números mostram só o mapa (marcos, emissores, palavras-chave, conexões), cada um com uma dica ao passar o mouse.
+- **Botão "Documentos"** (ícone de organograma): abre os documentos em três níveis, esfera, emissor e documento, em 14 px. No começo só as cinco esferas aparecem, com a quantidade de cada uma. O campo do alto filtra por emissor ou título; "ver no Acervo" abre a lista já filtrada por esfera. As setas são discretas; a cor da esfera fica só na bolinha (decisões 208 e 209).
+- **Home:** o bloco da esquerda tem a largura do título (`--hero-w`). Os números mostram só o mapa (marcos, emissores, palavras-chave, conexões), cada um com uma dica ao passar o mouse, na cor do texto (decisão 207). Espaços: 12 px dentro de cada grupo e 24 px entre apresentação, botões e números.
+- **Páginas do projeto** (decisões 212 e 214): a abertura é um parágrafo em 18 px, sem negrito. As páginas com quatro seções ou mais têm o índice "Nesta página" logo depois da abertura; o índice e os títulos das seções levam os mesmos números, postos pelo site (não escrever o número no texto).
+- **Página Estrutura de pastas** (decisão 215): abertura, as duas caixas "Para usar…", índice numerado e a árvore com as pastas do primeiro nível abertas. O maintainer testou e recusou trocar as caixas por uma linha e abrir só `corpus/`.
+- **Painel do grafo e ficha** (decisão 211): o painel resume (14 px, um resumo só, marcos relacionados logo abaixo dos botões) e a ficha é para ler (16 px). Os dois começam igual: tipo · esfera · emissor, selo, título. No celular, o quadro da ficha empilha o nome do campo e o texto.
+- **Página Acervo** (decisão 210): topo curto; busca, ordem e palavra-chave na primeira linha; esfera, natureza e selo um embaixo do outro. "Limpar filtros" só aparece com busca ou filtro em uso.
 - **Painel da home** (decisão 197): duas visões trocadas por clique, "por ano" (marcos na cor de destaque, referências na cor das palavras-chave) e "por esfera" (cada barra leva à lista do Acervo filtrada). As duas têm a mesma altura. Não aparece no celular nem em telas com até 780 px de altura.
 - **Emojis:** só na frase "Curadoria feita por professores." da página inicial (decisão 205). No resto do site, sempre ícones Lucide.
 - **Capa para links compartilhados** (decisão 204): `site/assets/capa-compartilhar.jpg`, 1200 × 630 px, só na versão escura. Se o nome, o logo ou o mote mudar, refazer a imagem.
@@ -104,6 +110,9 @@ Não refazer sem o maintainer pedir.
 - **Visual geral:** painéis de vidro com neon; versões "v7 moderno" e "v8 acadêmico" (só trocavam as cores).
 - **Ícones:** Phosphor e Solar (voltou o Lucide).
 - **Animação:** a da legenda do mapa.
+- **Título da home:** peso 600 (continua 800, decisão 207).
+- **Menu do topo:** grupos sem linha, só com espaço (decisão 208).
+- **Página Acervo:** etiquetas (selo, esfera, natureza) sem maiúsculas (decisão 210).
 
 ## Regras técnicas
 

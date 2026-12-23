@@ -130,7 +130,11 @@ const SHELLED = new Set(['root', 'esfera', 'colecao']);
 const SHELL_K = { root: 1.9, marco: 1.38 };
 const shellK = n => SHELL_K[n.type] || 1.7;
 const coreK = n => n.type === 'root' ? 1.15 : n.type === 'tag' ? .9 : n.type === 'doc' ? 1.1 : 1;
-const maxO = n => n.type === 'tag' ? .72 : n.type === 'doc' ? .8 : (n.type === 'marco' && n.referencia) ? .68 : 1;
+// no modo claro, bolha translúcida sobre o creme fica acinzentada: lá elas são mais cheias, com mais cor própria e menos névoa
+const LIGHT = () => document.documentElement.dataset.theme === 'light';
+let cheia = false;
+const maxO = n => n.type === 'tag' ? (cheia ? .9 : .72) : n.type === 'doc' ? (cheia ? .95 : .8) : (n.type === 'marco' && n.referencia) ? (cheia ? .86 : .68) : 1;
+const brilho = n => n.status === 'revogado' ? .05 : cheia ? .42 : n.type === 'root' ? .22 : .14;
 // Escada de tamanhos (teste 21/12/2026): Centro > Esferas > Coleções > Emissores > Marcos > Referências e Palavras-chave
 function nodeRadius(n) {
   if (n.type === 'root') return 14.5;
@@ -318,7 +322,7 @@ const MIDA = new Float32Array(SEG + 1).map((_, s) => 1 - .45 * Math.sin(Math.PI 
 const lgeo = new THREE.BufferGeometry();
 lgeo.setAttribute('position', new THREE.BufferAttribute(lpos, 3).setUsage(THREE.DynamicDrawUsage));
 lgeo.setAttribute('color', new THREE.BufferAttribute(lcol, 4).setUsage(THREE.DynamicDrawUsage));
-const lineMesh = new THREE.LineSegments(lgeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false, fog: true }));
+const lineMesh = new THREE.LineSegments(lgeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 1.7, depthWrite: false, fog: true })); // 1.7 = linhas fortes nos dois modos (decisões 217 e 218)
 lineMesh.frustumCulled = false;
 lineMesh.renderOrder = -1;
 scene.add(lineMesh);
@@ -716,7 +720,7 @@ function frame(now) {
   if (particles.length) updateParticles(now);
   updateRipples(now);
   const dist = camera.position.distanceTo(controls.target);
-  scene.fog.near = dist * .95; scene.fog.far = dist * 3.4;
+  scene.fog.near = dist * .95; scene.fog.far = dist * (cheia ? 6 : 3.4);
   const to = targetOffset(); view.tx = to.x; view.ty = to.y;
   applyView(false);
 }
@@ -825,24 +829,27 @@ const edgeIds = (n, kind, dir) => linksOf.get(n.id).filter(l => l.kind === kind 
 const kicker = (n, ctx) => `<div class="ik" style="--dot:${cssDot(n)}"><span class="sw"></span><span class="ikt">${(n.type === 'marco' && n.referencia) ? 'Referência' : TYPE[n.type]}${ctx ? ` <i>· ${ctx}</i>` : ''}</span></div>`;
 const ghBtn = (url, label = 'GitHub') => url ? `<a class="btn t-learn" href="${esc(url)}" target="_blank" rel="noopener">${label} <span class="t-learn-chevron diag">${ICON['arrow-up-right']}</span></a>` : '';
 
-function marcoMeta(n) {
-  const em = byId.get(n.em);
-  return `<div class="meta"><span>${esc(em ? em.label : n.orgao)}</span><span><b>${esc(fmtData(n.data))}</b></span><span>${esc(NAT[n.nat] || n.natureza)}</span></div>`;
+// selos e etiquetas; numa referência sem outra marca não sobra nada, porque a linha de cima já diz "Referência"
+const selosDe = n => { const h = seloHTML(n) + (n.correlato ? '<span class="tagc">documento correlato</span>' : ''); return h ? `<div class="selos">${h}</div>` : ''; };
+// linha de cima igual no painel do grafo e na ficha: tipo · esfera · emissor (o emissor leva ao grupo dele no mapa)
+function linhaMarco(n) {
+  const em = byId.get(n.em), esf = em && byId.get(edgeIds(em, 'contains', 'in')[0]);
+  return kicker(n, `${esc(esf ? esf.label : '')} · <button data-go="${esc(n.em)}">${esc(em ? em.label : '')}</button>`);
 }
 function renderInfo(n) {
   let h = `<button class="x" data-close aria-label="Voltar ao mapa inteiro">${ICON.x}</button>`;
   const T = n.type;
   if (T === 'marco') {
-    const em = byId.get(n.em), esf = byId.get(edgeIds(em, 'contains', 'in')[0]);
+    const em = byId.get(n.em);
     const rel = edgeIds(n, 'related'), tags = edgeIds(n, 'tag', 'out');
-    h += kicker(n, `${esc(esf ? esf.label : '')} · ${esc(em ? em.label : '')}`) +
-      `<div class="selos">${seloHTML(n)}${n.correlato ? '<span class="tagc">documento correlato</span>' : ''}${n.referencia ? '<span class="tagc">documento de referência</span>' : ''}</div>` +
-      `<h2>${esc(n.label)}</h2><p class="desc">${esc(n.desc)}</p>` + marcoMeta(n) +
+    // painel curto: um resumo só, para os marcos relacionados aparecerem logo; a ementa fica na ficha
+    h += linhaMarco(n) + selosDe(n) +
+      `<h2>${esc(n.label)}</h2><p class="desc">${esc(clip(n.resumo || n.desc, 220))}</p>` +
+      `<div class="meta"><span><b>${esc(fmtData(n.data))}</b></span><span>${esc(NAT[n.nat] || n.natureza)}</span></div>` +
       `<div class="acts"><button class="btn primary t-learn" data-read="${esc(n.id)}">Ler a ficha <span class="t-learn-chevron">${ICON['arrow-right']}</span></button><a class="btn t-learn" href="${esc(n.fonte)}" target="_blank" rel="noopener">Link oficial <span class="t-learn-chevron diag">${ICON['arrow-up-right']}</span></a></div>` +
-      (n.resumo ? group('Em poucas palavras', `<p class="desc" style="margin:8px 0 0">${esc(clip(n.resumo, 320))}</p>`) : '') +
-      group('Marcos relacionados', listOf(rel, id => esc(byId.get(id).ano || '')), rel.length) +
+      group('Marcos relacionados', listOf(rel, id => esc(byId.get(id).ano || ''), 5), rel.length) +
       group('Palavras-chave', tags.length ? `<div class="chips">${tags.map(chip).join('')}</div>` : '', tags.length) +
-      group('Mesmo emissor', listOf(edgeIds(em, 'contains', 'out').filter(id => id !== n.id), id => esc(byId.get(id).ano || '')), null);
+      group('Mesmo emissor', listOf(edgeIds(em, 'contains', 'out').filter(id => id !== n.id), id => esc(byId.get(id).ano || ''), 5), null);
   } else if (T === 'doc') {
     const P = PAGES[n.id];
     const out = edgeIds(n, 'link', 'out');
@@ -899,12 +906,17 @@ for (const box of [info, $('#hero'), $('#contents'), $('#reader')]) {
 // ------------------------------------------------------------------ reader
 const reader = $('#reader'), rBody = $('#r-body'), rScroll = $('#r-scroll'), rCrumb = $('#r-crumb');
 let pendingAnchor = null;
+// nomes por extenso dos códigos que a ficha guarda sem acento
+const NIVEL = { todos: 'todos os níveis', basica: 'educação básica', 'educacao-infantil': 'educação infantil', 'fundamental-anos-iniciais': 'ensino fundamental (anos iniciais)', 'fundamental-anos-finais': 'ensino fundamental (anos finais)', medio: 'ensino médio', tecnico: 'ensino técnico', 'educacao-profissional': 'educação profissional', superior: 'ensino superior', 'pos-graduacao': 'pós-graduação' };
+const LUGAR = { BR: 'Brasil', UE: 'União Europeia', FR: 'França', UK: 'Reino Unido', US: 'Estados Unidos', SP: 'São Paulo', RJ: 'Rio de Janeiro', BA: 'Bahia', PR: 'Paraná', INT: '' };
+const maiuscula = t => t ? t[0].toUpperCase() + t.slice(1) : t;
+const ondeVale = n => { const [uf, cid] = (n.jurisdicao || '').split('/'); return [maiuscula(n.esfera), cid ? `${cid} (${uf})` : LUGAR[uf] ?? uf].filter(Boolean).join(' · '); };
 function fichaHead(n) {
   const em = byId.get(n.em);
   const row = (k, v) => v ? `<tr><th>${k}</th><td>${v}</td></tr>` : '';
   const tags = (n.temas || []).map(t => `<button class="chip tag" data-go="tag:${esc(t)}" style="--dot:var(--c-tag)">#${esc(byId.get('tag:' + t)?.label || t)}</button>`).join(' ');
   return (n.capa ? `<img class="ficha-capa" src="${esc(n.capa)}" alt="Capa do documento: ${esc(n.label)}">` : '') +
-    `<div class="selos">${seloHTML(n)}${n.correlato ? '<span class="tagc">documento correlato</span>' : ''}${n.referencia ? '<span class="tagc">documento de referência</span>' : ''}</div>` +
+    selosDe(n) +
     `<h1>${esc(n.label)}</h1>` +
     (n.referencia
       ? '<p class="verif" style="--sc:var(--soft)"><b>Documento de referência:</b> catalogado pelo maintainer (a conferência em dupla pela curadoria aplica-se apenas aos Marcos).</p>'
@@ -912,9 +924,9 @@ function fichaHead(n) {
     `<table class="quadro"><tbody>` +
     row('Ementa', esc(n.desc)) + row('Tipo', esc(n.tipo)) + row('Órgão', esc(n.orgao)) +
     row('ID', esc([n.numero && n.numero !== '—' ? n.numero : '', fmtData(n.data)].filter(Boolean).join(' · '))) +
-    row('Esfera', `<button class="chip" data-go="${esc(n.em)}" style="--dot:${cssDot(n)}"><span class="d"></span>${esc(em ? em.label : '')}</button> ${esc(n.esfera)}${n.jurisdicao ? ' · ' + esc(n.jurisdicao) : ''}`) +
-    row('Natureza', esc(n.natureza)) + row('Situação', esc(n.situacao)) +
-    row('Nível de ensino', esc((n.niveis || []).join(', '))) +
+    row('Esfera', `<button class="chip" data-go="${esc(n.em)}" style="--dot:${cssDot(n)}"><span class="d"></span>${esc(em ? em.label : '')}</button> ${esc(ondeVale(n))}`) +
+    row('Natureza', esc(NAT[n.nat] || n.natureza)) + row('Situação', esc(n.situacao)) +
+    row('Nível de ensino', esc(maiuscula((n.niveis || []).map(v => NIVEL[v] || v).join(', ')))) +
     row('Palavras-chave', tags) +
     row('Link', `<a class="ext" href="${esc(n.fonte)}" target="_blank" rel="noopener">${esc(n.fonte.replace(/^https?:\/\/(www\.)?/, '').slice(0, 60))}${n.fonte.length > 70 ? '…' : ''}</a>`) +
     `</tbody></table>`;
@@ -931,14 +943,24 @@ function glossify(root) {
     const dd = document.createElement('dd'); while (el.firstChild) dd.appendChild(el.firstChild);
     const row = document.createElement('div'); row.className = 'verbete'; row.append(dt, dd); dl.appendChild(row); el.remove();
   });
-  const first = root.querySelector('h1 + p'); if (first) first.classList.add('lede');
+}
+// páginas do projeto: a abertura é sempre igual, e as que têm quatro seções ou mais ganham o índice "Nesta página", numerado
+function abrirPagina(root, P) {
+  const abre = root.querySelector('h1 + p:not(.frase-cor), h1 + .frase-cor + p');
+  if (abre) abre.classList.add('lede');
+  const numera = P.heads.length >= 4; // o Glossário, com duas partes, fica sem índice
+  root.classList.toggle('numerada', numera); // o índice e os títulos das seções levam os mesmos números
+  if (!numera) return;
+  const nav = document.createElement('nav');
+  nav.className = 'indice'; nav.setAttribute('aria-label', 'Nesta página');
+  nav.innerHTML = '<b>Nesta página</b><ol>' + P.heads.map(x => `<li><a href="#" data-anchor="${esc(x.id)}">${esc(x.t)}</a></li>`).join('') + '</ol>';
+  (abre || root.querySelector('h1')).after(nav); // logo depois da abertura, para aparecer sem rolar
 }
 function renderReader(n) {
   const P = PAGES[n.id];
   const i = FLAT.indexOf(n.id), prev = FLAT[i - 1], next = FLAT[i + 1];
   if (n.type === 'marco') {
-    const em = byId.get(n.em);
-    rCrumb.innerHTML = `<b style="color:${cssDot(n)}">${esc(n.esfera)}</b><button data-go="${esc(n.em)}">${esc(em ? em.label : '')}</button> · ${esc(n.ano)}`;
+    rCrumb.innerHTML = linhaMarco(n);
   } else {
     rCrumb.innerHTML = `<b style="color:${cssDot(n)}">sobre o projeto</b><button class="rpages" data-go="col:proj" aria-label="Ver no mapa: Sobre o projeto, com todas as páginas" title="Ver no mapa: Sobre o projeto"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="2" x2="5" y1="12" y2="12"/><line x1="19" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="5"/><line x1="12" x2="12" y1="19" y2="22"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/></svg></button>`;
   }
@@ -951,6 +973,8 @@ function renderReader(n) {
     `<div class="src">arquivo: <a class="ext" href="${esc(REPO)}/blob/main/${esc(n.arquivo || n.src)}" target="_blank" rel="noopener">${esc(n.arquivo || n.src)}</a></div>`;
   rBody.dataset.doc = n.id;
   if (n.id === 'doc:glossario') glossify(rBody);
+  rBody.classList.remove('numerada');
+  if (P && n.type === 'doc') abrirPagina(rBody, P);
   rScroll.style.scrollBehavior = 'auto';
   rScroll.scrollTop = 0;
   if (pendingAnchor) { const el = rBody.querySelector('#' + CSS.escape(pendingAnchor)); if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth' }), 450); pendingAnchor = null; }
@@ -1024,31 +1048,55 @@ document.querySelector('.top .brand')?.addEventListener('click', e => { e.preven
 
 // ------------------------------------------------------------------ contents
 const contents = $('#contents'), cBtn = $('#btn-contents');
-function renderContents() {
-  const cur = S.sel?.id;
-  const sec = (id, title, items, col) => {
-    const open = cur && (cur === id || items.includes(cur));
-    // transição 4, "accordion" (transitions.dev): a seção cresce para baixo e a setinha vira
-    return `<div class="cs t-acc" data-open="${!!open}" style="--dot:var(--c-${col})"><button class="t-acc-head" data-sec="${esc(id)}" aria-expanded="${!!open}">` +
-      `<span class="k"><span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span></span>${esc(title)}<span class="n">${items.length}</span></button>` +
-      `<div class="t-acc-panel"><div class="t-acc-panel-inner"><ol>` +
-      items.map(pid => `<li><button data-page="${esc(pid)}" data-node="${esc(pid)}" class="${pid === cur ? 'cur' : ''}">${esc(byId.get(pid).label)}</button></li>`).join('') + '</ol></div></div></div>';
-  };
+// tira acentos e maiúsculas, para "educacao" achar "Educação"
+const semAcento = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const SETA = '<span class="t-acc-chevron" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 6.5L8 10.5L12 6.5"/></svg></span>';
+// Menu "Documentos": abre só com as esferas; dentro de cada uma, os emissores em ordem alfabética; dentro do emissor, os documentos.
+// Com o filtro preenchido, mostra só o que combina com o nome do emissor ou com o título.
+function renderContents(filtro = '') {
+  const cur = S.sel?.id, f = semAcento(filtro.trim());
+  const nome = id => byId.get(id).label, bate = id => semAcento(nome(id)).includes(f);
   let h = '';
-  for (const L of LAYERS.slice(0, 4)) {
+  for (const L of LAYERS.slice(0, 5)) {
     const esf = byId.get('esf:' + L.key); if (!esf) continue;
-    h += `<div class="cg" style="--dot:var(--c-${L.key})"><h4><span class="d"></span>${L.label}</h4>` +
-      edgeIds(esf, 'contains', 'out').map(eid => sec(eid, byId.get(eid).label, edgeIds(byId.get(eid), 'contains', 'out'), L.key)).join('') + '</div>';
+    let total = 0, dentro = '', temAtual = cur === esf.id, chave = '';
+    const ems = edgeIds(esf, 'contains', 'out').sort((x, y) => nome(x).localeCompare(nome(y), 'pt-BR'));
+    for (const eid of ems) {
+      const todos = edgeIds(byId.get(eid), 'contains', 'out');
+      chave ||= byId.get(todos[0])?.esfera || '';
+      const docs = f && !bate(eid) ? todos.filter(bate) : todos;
+      if (!docs.length) continue;
+      total += docs.length;
+      const atual = cur === eid || docs.includes(cur), open = f ? !bate(eid) : atual;
+      temAtual ||= atual;
+      // transição 4, "accordion" (transitions.dev): a seção cresce para baixo e a setinha vira
+      dentro += `<div class="cs t-acc" data-open="${!!open}"><button class="t-acc-head" data-sec="${esc(eid)}" aria-expanded="${!!open}">` +
+        `<span class="k">${SETA}</span>${esc(nome(eid))}<span class="n">${docs.length}</span></button>` +
+        `<div class="t-acc-panel"><div class="t-acc-panel-inner"><ol>` +
+        docs.map(pid => `<li><button data-page="${esc(pid)}" data-node="${esc(pid)}" class="${pid === cur ? 'cur' : ''}">${esc(nome(pid))}</button></li>`).join('') + '</ol></div></div></div>';
+    }
+    if (!total) continue;
+    const aberta = !!f || temAtual;
+    h += `<div class="cg" data-open="${aberta}" style="--dot:var(--c-${L.key})"><button class="cgh" data-esf="${esc(esf.id)}" aria-expanded="${aberta}">` +
+      `<span class="d"></span>${L.label}<span class="n">${total}</span>${SETA}</button>` +
+      `<div class="cgp"><div>${dentro}` +
+      (f || !chave ? '' : `<a class="cga" href="acervo.html#esfera=${encodeURIComponent(chave)}">ver no Acervo</a>`) + '</div></div></div>';
   }
-  // o grupo "Sobre o projeto" saiu do Sumário (maintainer, 19/11/2026): as páginas do projeto estão no Menu do topo
-  $('#c-body').innerHTML = h;
+  $('#c-lista').innerHTML = h || '<p class="cvazio">Nenhum emissor ou título com esse nome. A busca do topo também lê o texto das fichas.</p>';
 }
-function openContents() { renderContents(); document.body.classList.add('c-open'); cBtn.setAttribute('aria-expanded', 'true'); }
+$('#c-body').innerHTML = '<input id="c-filtro" type="search" placeholder="filtrar por nome" autocomplete="off" spellcheck="false" aria-label="Filtrar documentos por emissor ou título"><div id="c-lista"></div>';
+$('#c-filtro').addEventListener('input', e => renderContents(e.target.value));
+function openContents() { $('#c-filtro').value = ''; renderContents(); document.body.classList.add('c-open'); cBtn.setAttribute('aria-expanded', 'true'); }
 function closeContents() { document.body.classList.remove('c-open'); cBtn.setAttribute('aria-expanded', 'false'); }
 cBtn.onclick = () => document.body.classList.contains('c-open') ? closeContents() : openContents();
 contents.addEventListener('click', e => {
-  const s = e.target.closest('[data-sec]'), p = e.target.closest('[data-page]');
+  const s = e.target.closest('[data-sec]'), p = e.target.closest('[data-page]'), g = e.target.closest('[data-esf]');
   if (p) return read(p.dataset.page);
+  if (g) {
+    const box = g.parentElement, open = box.getAttribute('data-open') === 'true';
+    box.setAttribute('data-open', String(!open)); g.setAttribute('aria-expanded', String(!open));
+    setPreview(open ? null : byId.get(g.dataset.esf), 'list');
+  }
   if (s) {
     const box = s.parentElement, open = box.getAttribute('data-open') === 'true';
     box.setAttribute('data-open', String(!open)); s.setAttribute('aria-expanded', String(!open));
@@ -1148,6 +1196,11 @@ function paintThemeBtn() {
   themeBtn.title = d ? 'Modo claro' : 'Modo escuro';
   themeBtn.setAttribute('aria-pressed', String(d));
 }
+function ajustaClaro() {
+  cheia = LIGHT();
+  for (const n of nodes) if (n._core) n._core.material.emissiveIntensity = brilho(n);
+}
+ajustaClaro();
 function recolor() {
   readColors();
   scene.fog.color.copy(PAPER);
@@ -1157,6 +1210,7 @@ function recolor() {
     if (n._halo) n._halo.material.color.set(dotOf(n));
     if (n._shell) n._shell.material.uniforms.color.value.set(dotOf(n));
   }
+  ajustaClaro();
   VL.forEach(paintEdge);
   lgeo.attributes.color.needsUpdate = true;
   if (hl.list.length) buildHL(hl.list);
