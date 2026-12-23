@@ -927,3 +927,14 @@ a.ext::after,.prose a.ext::after{content:"";display:inline-block;width:.8em;heig
 .numerada>h2::before{content:counter(secao) ". "}
 @media (max-width:760px){.indice ol{columns:1}}
 @media (pointer:coarse){.indice a{padding:12px 0}}
+
+/* mapa em tela cheia (decisão 219): ficam o título, o mapa, os botões e os painéis; somem a barra de cima e o resto do texto da home */
+#btn-full .fecha,.mapa-cheio #btn-full .abre{display:none}
+.mapa-cheio #btn-full .fecha{display:block}
+.mapa-cheio .top{visibility:hidden}
+.mapa-cheio .top>*{pointer-events:none}
+.mapa-cheio #veil{opacity:0}
+.mapa-cheio #hero>:not(.hero-title){display:none}
+body.mapa-cheio #hero{top:24px;bottom:auto;opacity:1;transform:none;pointer-events:none;transition:none}
+.mapa-cheio #hero h1.hero-title{margin:0;font-size:30px}
+@media (max-width:760px){body.mapa-cheio #hero{top:16px} .mapa-cheio #hero h1.hero-title{font-size:20px}}

@@ -559,7 +559,9 @@ function measure() {
   }
 }
 const MOBILE_TOP = 58; // altura da barra de cima no celular
+let cheio = false; // mapa em tela cheia: sem o texto da home e sem a barra de cima (decisão 219)
 function targetOffset() {
+  if (cheio && S.mode === 'overview') return { x: 0, y: isMobile() ? 0 : overviewY() };
   if (isMobile()) return { x: 0, y: S.mode === 'focus' ? innerHeight * .25 : S.mode === 'overview' ? innerHeight / 2 - (MOBILE_TOP + panel.heroTop) / 2 : 0 };
   if (S.mode === 'read') return { x: panel.reader / 2, y: 0 };
   if (S.mode === 'focus') return { x: (panel.info + 16) / 2, y: 0 };
@@ -624,7 +626,8 @@ function stepFlight(now) {
 // distance at which a sphere of radius r fits the part of the screen the panels leave free
 function fitDistance(r) {
   let w = innerWidth, h = innerHeight;
-  if (isMobile()) h = S.mode === 'focus' ? h * .46 : S.mode === 'overview' ? (panel.heroTop - MOBILE_TOP) : h;
+  if (cheio && S.mode === 'overview') h -= 60; // só a faixa dos botões
+  else if (isMobile()) h = S.mode === 'focus' ? h * .46 : S.mode === 'overview' ? (panel.heroTop - MOBILE_TOP) : h;
   // the hero veil is translucent, so the overview may run a little behind it
   else w -= S.mode === 'focus' ? panel.info + 32 : S.mode === 'read' ? panel.reader : (panel.hero + 40) * .6;
   return r * innerHeight / (Math.tan(camera.fov * Math.PI / 360) * Math.max(160, Math.min(w, h)));
@@ -639,7 +642,7 @@ function homeCenter() {
 function homeDistance() {
   const c = homeCenter();
   const d = nodes.filter(n => visible(n) && n.x !== undefined).map(n => Math.hypot(n.x - c.x, n.y - c.y, n.z - c.z)).sort((a, b) => a - b);
-  return clamp(fitDistance(d[Math.floor(d.length * .97)] || 300) * 1.0, 300, 2400);
+  return clamp(fitDistance(d[Math.floor(d.length * .97)] || 300) * (cheio && !isMobile() ? .82 : 1), 300, 2400); // em tela cheia o mapa chega mais perto das bordas
 }
 function focusDistance(n) {
   const d = [...(S.focus || [])].filter(id => id !== n.id).map(id => { const m = byId.get(id); return Math.hypot(m.x - n.x, m.y - n.y, m.z - n.z); }).sort((a, b) => a - b);
@@ -1043,6 +1046,21 @@ const paintSpin = () => { spinBtn.setAttribute('aria-pressed', S.spin); spinBtn.
 paintSpin();
 spinBtn.onclick = () => { S.spin = !S.spin; store.set('spin', S.spin); paintSpin(); resumeSpin(); };
 $('#btn-home').onclick = () => go('root');
+// tela cheia: o mapa ocupa a página toda e, onde o navegador deixa, o monitor inteiro. Sai pelo mesmo botão ou com Esc
+const fullBtn = $('#btn-full');
+function telaCheia(liga) {
+  if (cheio === liga) return;
+  cheio = liga;
+  document.body.classList.toggle('mapa-cheio', liga);
+  fullBtn.title = liga ? 'Sair da tela cheia' : 'Tela cheia';
+  fullBtn.setAttribute('aria-label', fullBtn.title);
+  const doc = document.documentElement;
+  if (liga) doc.requestFullscreen?.().catch(() => { });
+  else if (document.fullscreenElement) document.exitFullscreen().catch(() => { });
+  if (S.mode === 'overview') { midHeld = false; fly(homeCenter, homeDistance, { ms: 1200, spin: .3, phi: 1.2 }); }
+}
+fullBtn.onclick = () => telaCheia(!cheio);
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) telaCheia(false); });
 // o logo do topo também recentraliza quando o mapa inteiro já está aberto (o link "#/" sozinho não faz nada nesse caso)
 document.querySelector('.top .brand')?.addEventListener('click', e => { e.preventDefault(); go('root'); });
 
@@ -1169,6 +1187,7 @@ document.addEventListener('keydown', e => {
     if (document.body.classList.contains('c-open')) return closeContents();
     if (S.mode === 'read') return go(S.sel.id);
     if (S.mode === 'focus') return go('root');
+    if (cheio) return telaCheia(false);
   }
   if (S.mode === 'read' && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
     const i = FLAT.indexOf(S.sel.id), t = FLAT[i + (e.key === 'ArrowRight' ? 1 : -1)];
