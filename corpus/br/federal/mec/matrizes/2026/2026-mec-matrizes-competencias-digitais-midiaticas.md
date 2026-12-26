@@ -8,7 +8,7 @@ temas: [educacao-digital, computacao, avaliacao, competencias, curriculo]
 correlato: sim
 referencia: nao
 niveis: [fundamental-anos-iniciais, fundamental-anos-finais, medio]
-relacionados: [2022-resolucao-cne-ceb-1-computacao-bncc, 2023-lei-14533-politica-nacional-educacao-digital, 2026-mec-ia-na-educacao-basica]
+relacionados: [2025-resolucao-cne-ceb-2-educacao-digital-midiatica, 2022-resolucao-cne-ceb-1-computacao-bncc, 2023-lei-14533-politica-nacional-educacao-digital, 2026-mec-ia-na-educacao-basica]
 titulo: "Marco Teórico e Matrizes de Referência para Avaliação de Competências Digitais e Midiáticas"
 titulo_pt: ""
 idioma: pt-br
@@ -92,7 +92,7 @@ atualizado_em: 2026-12-26
 > [!CAUTION]
 > A notícia da Undime (23/12/2026) diz que o grupo de trabalho foi criado pela Portaria MEC nº 570/2026. O documento cita a Portaria SEB/MEC nº 56, de 24 de julho de 2026 (p. 2). Conferir as duas na fonte oficial.
 >
-> A Resolução CNE/CEB nº 2/2025, base das matrizes, ainda não tem ficha no acervo.
+> A Resolução CNE/CEB nº 2/2025, base das matrizes, tem ficha no acervo desde 26/12/2026.
 
 ---
 

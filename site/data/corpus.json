@@ -1,7 +1,7 @@
 {
  "$schema": "../../docs/corpus.schema.json",
  "gerado_em": "2026-12-26",
- "total": 105,
+ "total": 106,
  "marcos": [
   {
    "id": "2026-portaria-capes-494-ia-pos-graduacao",
@@ -76,6 +76,7 @@
     "curriculo"
    ],
    "relacionados": [
+    "2025-resolucao-cne-ceb-2-educacao-digital-midiatica",
     "2022-resolucao-cne-ceb-1-computacao-bncc",
     "2023-lei-14533-politica-nacional-educacao-digital",
     "2026-mec-ia-na-educacao-basica"
@@ -90,7 +91,7 @@
    "resumo": "- Apresenta três matrizes, com descritores: Anos Iniciais e Anos Finais do Ensino Fundamental e Ensino Médio (p. 36 a 85).\n- Organiza os conhecimentos em três eixos da BNCC Computação: pensamento computacional, mundo digital e cultura digital. A cidadania digital atravessa os três (p. 27 a 30).\n- Baseia-se na BNCC Computação e na Resolução CNE/CEB nº 2/2025 e responde à Meta 7.b do Plano Nacional de Educação 2026-2036 (p. 4 e 35).\n- Nos Anos Finais, inclui habilidades sobre dados de treinamento e vieses em sistemas de IA (AF-DP01 a AF-DP04, p. 64 e 65).\n- No Ensino Médio, pede que o estudante conheça os fundamentos da IA e a compare com a inteligência humana (p. 42, 43 e 75), e que analise vieses e exclusões (p. 42 e 74).\n- Ainda não traz questões de prova. Os descritores precisam de testes e calibração (p. 12 e 35).",
    "na_pratica": "> [!IMPORTANT]\n> **Em resumo:** O MEC propõe o que avaliar em educação digital e midiática no Ensino Fundamental e no Ensino Médio. Entender como a IA funciona, seus vieses e seus limites faz parte da proposta.\n\n> [!TIP]\n> **No ensino:** Os descritores ajudam a planejar atividades sobre IA, como comparar a seleção de conteúdos feita por uma pessoa e por um sistema de IA (p. 75).\n\n> [!TIP]\n> **Na gestão:** As matrizes servem para rever o currículo de educação digital e midiática da rede. Ainda não são uma prova pronta.",
    "nota_gt": "",
-   "observacoes": "> [!CAUTION]\n> A notícia da Undime (23/12/2026) diz que o grupo de trabalho foi criado pela Portaria MEC nº 570/2026. O documento cita a Portaria SEB/MEC nº 56, de 24 de julho de 2026 (p. 2). Conferir as duas na fonte oficial.\n>\n> A Resolução CNE/CEB nº 2/2025, base das matrizes, ainda não tem ficha no acervo."
+   "observacoes": "> [!CAUTION]\n> A notícia da Undime (23/12/2026) diz que o grupo de trabalho foi criado pela Portaria MEC nº 570/2026. O documento cita a Portaria SEB/MEC nº 56, de 24 de julho de 2026 (p. 2). Conferir as duas na fonte oficial.\n>\n> A Resolução CNE/CEB nº 2/2025, base das matrizes, tem ficha no acervo desde 26/12/2026."
   },
   {
    "id": "2026-portaria-cnpq-3004-ia-pesquisa",
@@ -1644,6 +1645,51 @@
    "na_pratica": "> [!IMPORTANT]\n> **Em resumo:** Guia multidisciplinar oficial da UFBA que combina introdução técnica acessível, defesa da autoria humana, declaração transparente do uso de IA e cuidados de segurança da informação e LGPD.\n\n> [!TIP]\n> **No ensino:** Utilizar o guia para nivelar conceitos de IA generativa com estudantes e orientar o registro transparente dos usos e comandos empregados em atividades acadêmicas.\n\n> [!TIP]\n> **Na gestão:** Alinhar governança universitária de ferramentas de IA às normas de segurança cibernética, proteção de dados (LGPD) e políticas nacionais (PBIA).\n\n> [!TIP]\n> **Na pesquisa:** Declarar explicitamente quando e como ferramentas generativas foram usadas e manter validação humana rigorosa sobre dados, fontes e interpretações.",
    "nota_gt": "",
    "observacoes": "> [!CAUTION]\n> Na triagem de 16/12/2026, registrou-se que o cabeçalho *\"Pesquisa-Ação\"* visível no arquivo faz parte do modelo gráfico usado, não descaracterizando o caráter de guia institucional oficial (GT nomeado pela Portaria da Reitoria nº 345)."
+  },
+  {
+   "id": "2025-resolucao-cne-ceb-2-educacao-digital-midiatica",
+   "modelo": "2",
+   "titulo": "Resolução CNE/CEB nº 2, de 21 de março de 2025 — Dispositivos digitais na escola e educação digital e midiática",
+   "idioma": "pt-br",
+   "tipo": "Resolução",
+   "esfera": "federal",
+   "jurisdicao": "BR",
+   "emissor": "cne",
+   "orgao": "Conselho Nacional de Educação / Câmara de Educação Básica",
+   "numero": "2/2025",
+   "data": "2025-03-21",
+   "ano": "2025",
+   "ementa": "Institui as Diretrizes Operacionais Nacionais sobre o uso de dispositivos digitais em espaços escolares e integração curricular de educação digital e midiática.",
+   "situacao": "Em vigor desde a publicação no DOU de 24/03/2025 (Edição 56, Seção 1, p. 34), art. 42. Implementação dos currículos obrigatória a partir de 2026 (art. 36). Fundamentada no Parecer CNE/CEB nº 4/2025.",
+   "status": "em-vigor",
+   "natureza": "vinculante",
+   "natureza_grupo": "vinculante",
+   "correlato": true,
+   "referencia": false,
+   "temas": [
+    "educacao-digital",
+    "curriculo",
+    "computacao",
+    "bncc",
+    "formacao-docente"
+   ],
+   "relacionados": [
+    "2026-mec-matrizes-competencias-digitais-midiaticas",
+    "2022-resolucao-cne-ceb-1-computacao-bncc",
+    "2023-lei-14533-politica-nacional-educacao-digital",
+    "2026-resolucao-cne-cp-1-diretrizes-ia"
+   ],
+   "fonte": "https://www.in.gov.br/web/dou/-/resolucao-cne/ceb-n-2-de-21-de-marco-de-2025-619301726",
+   "id_externo": "",
+   "verificacao": "rascunho",
+   "verificacao_nota": "Número, data, ementa, publicação e trechos lidos no texto do Diário Oficial da União na internet; falta conferir com a versão certificada e a conferência por dois curadores.",
+   "status_verificacao": "nao-conferido",
+   "registrado_em": "2026-12-26",
+   "arquivo": "corpus/br/federal/cne/resolucoes/2025/2025-resolucao-cne-ceb-2-educacao-digital-midiatica.md",
+   "resumo": "- Vale para escolas públicas e privadas, em todas as etapas e modalidades da Educação Básica (art. 1º, § 1º).\n- Inclui a compreensão de algoritmos, do uso de dados para treinar máquinas e das formas de IA, com suas implicações éticas e sociais, entre as diretrizes da educação digital e midiática (art. 29, II).\n- Cada rede escolhe se a educação digital e midiática será disciplina própria ou tema transversal (arts. 29, I, 30 e 31).\n- Os novos currículos deviam ser elaborados em 2025, com implementação obrigatória a partir de 2026 (art. 36).\n- Permite dispositivos digitais para fins pedagógicos, com mediação de profissionais da educação (art. 7º), e veda o uso pessoal para outros fins, inclusive no recreio, com exceções como acessibilidade e saúde (art. 8º).\n- Na Educação Infantil, o uso de telas só cabe em caráter excepcional (art. 10).\n- As redes devem ter um plano de formação dos profissionais da educação (arts. 37 a 41).",
+   "na_pratica": "> [!IMPORTANT]\n> **Em resumo:** Celular na escola, só para aprender e com orientação. E toda rede precisa ensinar educação digital e midiática, o que inclui entender como a IA funciona e seus efeitos.\n\n> [!TIP]\n> **No ensino:** Dá base para atividades sobre algoritmos, dados e IA em diferentes disciplinas. Na Educação Infantil, o caminho é a computação desplugada, sem telas (arts. 10 e 32).\n\n> [!TIP]\n> **Na gestão:** A rede decide entre disciplina própria e tema transversal, revê o currículo e monta o plano de formação. A escola leva as regras de uso de dispositivos para o regimento e o Projeto Político-Pedagógico (art. 6º).",
+   "nota_gt": "",
+   "observacoes": "> [!CAUTION]\n> Esta norma trata do ensino **sobre** IA. As regras para o **uso** da IA na educação estão na Resolução CNE/CP nº 1/2026.\n>\n> O Parecer CNE/CEB nº 4/2025, que fundamenta esta Resolução, ainda não tem ficha no acervo."
   },
   {
    "id": "2025-uk-ai-playbook-government",

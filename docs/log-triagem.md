@@ -39,6 +39,7 @@ Documentos que passam na definição de marco (decisão 169 do `docs/log-tecnico
 | Portaria CNPq nº 3.004/2026: diretrizes para o uso de IA generativa e preditiva na pesquisa científica apoiada pelo CNPq | CNPq, DOU 18/11/2026 | Oficial e vinculante; regulamenta o uso de IAG e IAP na pesquisa apoiada pelo CNPq, detalhando a Portaria CNPq nº 2.664/2026 (maintainer, 21/12/2026). **Já virou ficha (21/12/2026)** |
 | Diretrizes para a Integração da Inteligência Artificial na Rede Estadual da Bahia | Secretaria da Educação do Estado da Bahia (SEC-BA) e IAT, 2026 | Órgão público estadual; marco orientador específico para IA na educação básica da rede estadual baiana (maintainer, 21/12/2026). **Já virou ficha (21/12/2026)** |
 | Marco Teórico e Matrizes de Referência para Avaliação de Competências Digitais e Midiáticas | MEC, dezembro de 2026 | Correlato, temas educação digital e ensino de computação. Oficial e orientador; a IA não tem capítulo próprio, mas entra nas habilidades a avaliar no Ensino Fundamental (Anos Finais) e no Ensino Médio (maintainer, 26/12/2026). **Já virou ficha (26/12/2026)** |
+| Resolução CNE/CEB nº 2/2025: uso de dispositivos digitais e educação digital e midiática | CNE, DOU 24/03/2025 | Correlato, tema educação digital. Oficial e vinculante; o tema central não é a IA, mas o art. 29, II manda incluir a compreensão da IA (maintainer, 26/12/2026). **Já virou ficha (26/12/2026)** |
 
 Já virou ficha (ficha-piloto): Referencial para Desenvolvimento e Uso Responsáveis de IA na Educação (MEC, 2026).
 
