@@ -103,6 +103,7 @@ Regra: nunca duas cores no mesmo link.
 - **Mouse sobre um nó:** os vizinhos diretos deslizam 32% do caminho até ele (1,2 s para ir, 1,8 s para voltar), os fios dele acendem e o resto recua.
 - **Movimento:** o mapa abre florescendo do centro; os nós flutuam de leve, dão um pulinho com o mouse e soltam uma onda no clique.
 - **Painel** (decisão 222): Anterior e Próximo no rodapé, em duas metades com setas, sem contagem (fixos embaixo no computador). Resumo de até 220 letras, com "Ler mais" que abre no lugar. Listas de documentos em 14 px, número da norma em negrito, no máximo duas linhas. "Copiar citação" e "Copiar link" (no celular, "Compartilhar") são botões discretos, abaixo de "Ler a ficha".
+- **Ficha** (decisão 224): mesmos botões de copiar e mesmo Anterior e Próximo do painel, mas o rodapé fica no fim do texto, não fixo. Nomes do quadro com ":". No fim, só "Ver esta ficha no GitHub", sem o caminho do arquivo.
 - **Palavras-chave** (decisão 223): só contorno em repouso, sem "#" nem bolinha; com o mouse, preenchem com a cor de destaque.
 
 ## Já testado e recusado
