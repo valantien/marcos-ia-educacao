@@ -4,11 +4,11 @@
 <meta name="description" content="A página procurada não existe neste site.">
 <script>
 /* tema: a escolha da pessoa vale em todas as páginas (guardada no navegador, no nome da janela e no link) e não é trocada por fora */
-(function(){try{var K='mie:theme',R=document.documentElement,t=null;
+(function(){try{var K='mie:tema',R=document.documentElement,t=null;
 try{t=JSON.parse(localStorage.getItem(K))}catch(e){}
-var n=/mie-theme:(light|dark)/.exec(window.name||'');if(n)t=n[1];
-var m=/[?&]tema=(light|dark)/.exec(location.search);if(m)t=m[1];
-window.mieSaveTheme=function(v){window.mieTheme=v;try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}try{window.name='mie-theme:'+v}catch(e){}};
+var n=/mie-tema:(light|dark)/.exec(window.name||'');if(n)t=n[1];
+var m=location.protocol==='file:'&&/[?&]tema=(light|dark)/.exec(location.search);if(m)t=m[1]; /* no site publicado, o link não impõe o tema */
+window.mieSaveTheme=function(v){window.mieTheme=v;try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}try{window.name='mie-tema:'+v}catch(e){}};
 if(t==='dark'||t==='light'){R.dataset.theme=t;window.mieSaveTheme(t)}else{R.dataset.theme='dark';window.mieTheme='dark'}
 new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)R.dataset.theme=w}).observe(R,{attributes:true,attributeFilter:['data-theme']});
 }catch(e){}})();
@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded',function(){var a=document.querySele
 /* ao trocar de página, leva o tema que está na tela (claro/escuro) junto */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(index|acervo|estrutura)\.html/.test(h))return;
 var d=document.documentElement.dataset.theme||'dark';
-if(window.mieSaveTheme)window.mieSaveTheme(d);else{try{localStorage.setItem('mie:theme',JSON.stringify(d))}catch(_){}}
+if(window.mieSaveTheme)window.mieSaveTheme(d);else{try{localStorage.setItem('mie:tema',JSON.stringify(d))}catch(_){}}
 var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b.replace(/\?.*$/,'')+'?tema='+d+x)},true);
 </script>
 </body></html>

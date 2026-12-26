@@ -8,6 +8,7 @@ Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui dec
 
 | # | Decisão | Tipo | Onde está detalhada |
 |---|---|---|---|
+| 221 | **Modo escuro para todos, inclusive visitantes antigos:** até a decisão 195, o site guardava o tema do aparelho ao trocar de página, mesmo sem a pessoa escolher; quem visitou naquela época continuava no claro. A escolha passa a ser guardada com outro nome (`mie:tema`) e a antiga é ignorada. Quem prefere o claro toca no botão uma vez, e a escolha fica. No site publicado, um link com `?tema=` não impõe mais o tema. | MUDOU | `site/index.html`, `site/acervo.html`, `site/estrutura.html`, `site/404.html`, `site/assets/app.js`, `site/assets/paginas.js` |
 | 220 | **Grafo novo da home, no meio-termo entre 2D e 3D:** nuvem redonda, com as 5 esferas em destaque e separadas; formas 3D com cor quase chapada, sombra suave e textura de papel, sem ponto de brilho; fios finos e sempre curvos (50% de opacidade entre marcos relacionados, 25% entre esfera, emissor e marco, 15% nas palavras-chave); ao passar o mouse, os vizinhos deslizam até o nó (1,2 s para ir, 1,8 s para voltar) e o resto recua; nomes acima dos nós, em maiúsculas; botões Anterior e Próximo no painel. A dica flutuante do mouse saiu. Substitui as linhas retas, as linhas fortes (217 e 218) e a transparência das referências (194 e 217). Testados e recusados: bolinhas chapadas, bolinhas com brilho e o destaque de "pais e filhos" (muito ruído). | MUDOU | `site/assets/app.js`, `site/assets/app.css`, `docs/design-system.md` |
 
 ## 23/12/2026

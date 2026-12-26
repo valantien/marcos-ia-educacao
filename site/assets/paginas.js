@@ -7,7 +7,7 @@
   // transição 5, "icon swap" (transitions.dev): lua e sol ficam no mesmo lugar e um se dissolve no outro
   btn.innerHTML = `<span class="t-icon-swap"><span class="t-icon" data-icon="a">${MOON}</span><span class="t-icon" data-icon="b">${SUN}</span></span>`;
   const paint = () => { btn.querySelector('.t-icon-swap').dataset.state = dark() ? 'b' : 'a'; btn.title = dark() ? 'Modo claro' : 'Modo escuro'; };
-  btn.onclick = () => { const t = dark() ? 'light' : 'dark'; if (window.mieSaveTheme) window.mieSaveTheme(t); document.documentElement.dataset.theme = t; try { localStorage.setItem('mie:theme', JSON.stringify(t)); } catch (e) { } paint(); };
+  btn.onclick = () => { const t = dark() ? 'light' : 'dark'; if (window.mieSaveTheme) window.mieSaveTheme(t); document.documentElement.dataset.theme = t; try { localStorage.setItem('mie:tema', JSON.stringify(t)); } catch (e) { } paint(); };
   paint();
   const g = document.getElementById('gerado');
   const d = (window.MIE_GRAPH && window.MIE_GRAPH.gerado_em || '').split('-');

@@ -1351,7 +1351,7 @@ if (themeBtn) themeBtn.onclick = () => {
   const next = isDark() ? 'light' : 'dark';
   if (window.mieSaveTheme) window.mieSaveTheme(next);
   document.documentElement.dataset.theme = next;
-  store.set('theme', next);
+  store.set('tema', next);
   paintThemeBtn(); recolor();
 };
 sysDark.addEventListener('change', () => { if (!document.documentElement.dataset.theme) { paintThemeBtn(); recolor(); } });
