@@ -915,19 +915,56 @@ function route() {
   document.title = n.label + ' · Marcos da IA na Educação';
 }
 addEventListener('hashchange', route);
-// anterior e próximo no painel, com a contagem
+// painel do documento (decisão 222): resumo que abre no lugar, copiar citação, compartilhar, anterior e próximo
+const svg = d => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const IC = {
+  esq: svg('<path d="m15 18-6-6 6-6"/>'), dir: svg('<path d="m9 18 6-6-6-6"/>'), baixo: svg('<path d="m6 9 6 6 6-6"/>'), ok: svg('<path d="M20 6 9 17l-5-5"/>'),
+  copia: svg('<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>'),
+  link: svg('<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>'),
+  envia: svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/>'),
+};
+const partes = t => { const i = t.indexOf(' — '); return i < 0 ? [t, ''] : [t.slice(0, i), t.slice(i + 3)]; };
+const resumoDe = n => {
+  const t = n.resumo || n.desc || '';
+  return t.length <= 220 ? `<p class="desc">${esc(t)}</p>`
+    : `<div class="desc desc-mais"><p>${esc(clip(t, 220))}</p><p hidden>${esc(t)}</p><button data-mais aria-expanded="false"><span>Ler mais</span>${IC.baixo}</button></div>`;
+};
+// no celular abre o menu de compartilhar do aparelho; no computador só copia o link, e o nome do botão diz isso
+const podeEnviar = () => !!navigator.share && isMobile();
+const extras = n => `<div class="acts2">${n.citar ? `<button data-copia="${esc(n.id)}">${IC.copia}<span>Copiar citação</span></button>` : ''}<button data-envia="${esc(n.id)}">${podeEnviar() ? IC.envia + '<span>Compartilhar</span>' : IC.link + '<span>Copiar link</span>'}</button></div>`;
+async function copiar(t) {
+  try { await navigator.clipboard.writeText(t); return true; } catch { }
+  const a = document.createElement('textarea'); a.value = t; a.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(a); a.select();
+  let ok = false; try { ok = document.execCommand('copy'); } catch { } a.remove(); return ok;
+}
+function aviso(b, ok, t) {
+  const antes = b._antes || (b._antes = b.innerHTML);
+  b.innerHTML = (ok ? IC.ok : '') + `<span>${ok ? t : 'Não deu para copiar'}</span>`; b.classList.toggle('ok', ok);
+  clearTimeout(b._t); b._t = setTimeout(() => { b.innerHTML = antes; b.classList.remove('ok'); }, 1800);
+}
+async function acaoPainel(t) {
+  if (t.dataset.mais !== undefined) {
+    const [a, b] = t.parentElement.querySelectorAll('p'), abre = b.hidden;
+    a.hidden = abre; b.hidden = !abre; t.setAttribute('aria-expanded', abre); t.firstElementChild.textContent = abre ? 'Ler menos' : 'Ler mais'; return;
+  }
+  if (t.dataset.copia) return aviso(t, await copiar(byId.get(t.dataset.copia).citar), 'Citação copiada');
+  const n = byId.get(t.dataset.envia), base = location.protocol.startsWith('http') ? location.origin + location.pathname : 'https://valantien.github.io/marcos-ia-educacao/';
+  const url = base + '#/n/' + n.id;
+  if (podeEnviar()) { try { await navigator.share({ title: n.label, url }); } catch { } return; }
+  aviso(t, await copiar(url), 'Link copiado');
+}
 function passos(n) {
   const L = FLAT.map(id => byId.get(id)).filter(m => m && m.type === 'marco'), i = L.indexOf(n);
   if (i < 0) return '';
-  const a = L[(i - 1 + L.length) % L.length], b = L[(i + 1) % L.length];
-  return `<div class="passos"><button data-go="${esc(a.id)}"><small>Anterior</small><span>${esc(clip(a.label, 34))}</span></button><b>${i + 1}<i> / ${L.length}</i></b><button data-go="${esc(b.id)}"><small>Próximo</small><span>${esc(clip(b.label, 34))}</span></button></div>`;
+  const bt = (m, nome, k) => `<button data-go="${esc(m.id)}" title="${esc(m.label)}">${k ? '' : `<span class="seta">${IC.esq}</span>`}<span class="pt"><small>${nome}</small><span>${esc(clip(partes(m.label)[0].replace(/, de \d.*\d{4}$/, ''), 34))}</span></span>${k ? `<span class="seta">${IC.dir}</span>` : ''}</button>`;
+  return `<nav class="passos" aria-label="Outros documentos">${bt(L[(i - 1 + L.length) % L.length], 'Anterior', 0)}${bt(L[(i + 1) % L.length], 'Próximo', 1)}</nav>`;
 }
 
 // ------------------------------------------------------------------ info panel
 const info = $('#info');
 const li = (id, meta = '', extra = '') => {
   const n = byId.get(id); if (!n) return '';
-  return `<button class="li${extra}" data-go="${esc(id)}" style="--dot:${cssDot(n)}"><span class="d"></span><span>${n.type === 'command' || n.type === 'skill' || n.type === 'script' ? `<code>${esc(n.label)}</code>` : esc(n.label)}</span>${meta ? `<span class="m">${meta}</span>` : ''}</button>`;
+  return `<button class="li${extra}" data-go="${esc(id)}" style="--dot:${cssDot(n)}"><span class="d"></span><span>${n.type === 'command' || n.type === 'skill' || n.type === 'script' ? `<code>${esc(n.label)}</code>` : partes(n.label)[1] ? `<b>${esc(partes(n.label)[0])}</b> ${esc(partes(n.label)[1])}` : esc(n.label)}</span>${meta ? `<span class="m">${meta}</span>` : ''}</button>`;
 };
 const chip = id => { const n = byId.get(id); return n ? `<button class="chip${n.type === 'tag' ? ' tag' : ''}" data-go="${esc(id)}" style="--dot:${cssDot(n)}"><span class="d"></span>${n.type === 'tag' ? '#' : ''}${esc(n.label)}</button>` : ''; };
 const group = (title, body, count) => body ? `<div class="grp"><h3>${title}${count != null ? `<span>${count}</span>` : ''}</h3>${body}</div>` : '';
@@ -958,9 +995,9 @@ function renderInfo(n) {
     const rel = edgeIds(n, 'related'), tags = edgeIds(n, 'tag', 'out');
     // painel curto: um resumo só, para os marcos relacionados aparecerem logo; a ementa fica na ficha
     h += linhaMarco(n) + selosDe(n) +
-      `<h2>${esc(n.label)}</h2><p class="desc">${esc(clip(n.resumo || n.desc, 220))}</p>` +
+      `<h2>${esc(n.label)}</h2>` + resumoDe(n) +
       `<div class="meta"><span><b>${esc(fmtData(n.data))}</b></span><span>${esc(NAT[n.nat] || n.natureza)}</span></div>` +
-      `<div class="acts"><button class="btn primary t-learn" data-read="${esc(n.id)}">Ler a ficha <span class="t-learn-chevron">${ICON['arrow-right']}</span></button><a class="btn t-learn" href="${esc(n.fonte)}" target="_blank" rel="noopener">Link oficial <span class="t-learn-chevron diag">${ICON['arrow-up-right']}</span></a></div>` +
+      `<div class="acts"><button class="btn primary t-learn" data-read="${esc(n.id)}">Ler a ficha <span class="t-learn-chevron">${ICON['arrow-right']}</span></button><a class="btn t-learn" href="${esc(n.fonte)}" target="_blank" rel="noopener">Link oficial <span class="t-learn-chevron diag">${ICON['arrow-up-right']}</span></a></div>` + extras(n) +
       group('Marcos relacionados', listOf(rel, id => esc(byId.get(id).ano || ''), 5), rel.length) +
       group('Palavras-chave', tags.length ? `<div class="chips">${tags.map(chip).join('')}</div>` : '', tags.length) +
       group('Mesmo emissor', listOf(edgeIds(em, 'contains', 'out').filter(id => id !== n.id), id => esc(byId.get(id).ano || ''), 5), null);
@@ -1005,8 +1042,9 @@ function renderInfo(n) {
   info.scrollTop = 0;
 }
 info.addEventListener('click', e => {
-  const t = e.target.closest('[data-go],[data-read],[data-close],[data-more]');
+  const t = e.target.closest('[data-go],[data-read],[data-close],[data-more],[data-mais],[data-copia],[data-envia]');
   if (!t) return;
+  if (t.dataset.mais !== undefined || t.dataset.copia || t.dataset.envia) return void acaoPainel(t);
   if (t.dataset.more !== undefined) { const r = t.previousElementSibling; r.hidden = false; t.remove(); return; }
   if (t.dataset.close !== undefined) return go('root');
   if (t.dataset.read) { pendingAnchor = t.dataset.anchor || null; return read(t.dataset.read); }

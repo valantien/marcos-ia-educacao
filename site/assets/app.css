@@ -939,15 +939,39 @@ body.mapa-cheio #hero{top:24px;bottom:auto;opacity:1;transform:none;pointer-even
 .mapa-cheio #hero h1.hero-title{margin:0;font-size:30px}
 @media (max-width:760px){body.mapa-cheio #hero{top:16px} .mapa-cheio #hero h1.hero-title{font-size:20px}}
 
-/* grafo meio-termo entre 2D e 3D (decisão 220): nomes acima dos nós, em maiúsculas; Anterior e Próximo no painel */
+/* grafo meio-termo entre 2D e 3D (decisão 220): nomes acima dos nós, em maiúsculas */
 :root .lb{-webkit-user-select:none;user-select:none;font-family:"JetBrains Mono",monospace!important;text-transform:uppercase;letter-spacing:.04em}
 :root .lb.t-root,:root .lb.t-esfera,:root .lb.t-colecao{font-size:13px}
 :root .m-overview .lb.t-marco,:root .m-overview .lb.t-tag,:root .m-overview .lb.t-doc{font-size:10px;font-weight:500}
 :root .lb.t-emissor{font-size:11px;font-weight:500}
-.passos{position:sticky;bottom:0;display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin-top:18px;padding:12px 0;border-top:1px solid currentColor;background:var(--card);box-shadow:0 40px 0 var(--card)}
-.passos button{background:none;border:0;color:inherit;font:inherit;font-size:13px;text-align:left;cursor:pointer;min-width:0}
-.passos button:last-child{text-align:right}
-.passos small{display:block;opacity:.65;font-size:11px}
-.passos b{font-weight:500;font-size:13px}
-.passos i{font-style:normal;opacity:.6}
-@media (max-width:760px){.passos{position:static;box-shadow:none}} /* no celular, o texto da ficha tem prioridade */
+
+/* painel do documento (decisão 222): ler mais, copiar citação, compartilhar, lista menor e rodapé Anterior e Próximo */
+#info .desc-mais p{margin:0}
+#info .desc-mais button,.acts2 button{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:6px 0;color:var(--soft);font:500 13px/1.2 var(--sans);cursor:pointer}
+#info .desc-mais button:hover,.acts2 button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+#info .desc-mais .i,.acts2 .i{width:15px;height:15px}
+#info .desc-mais button .i{transition:transform .2s var(--ease)}
+#info .desc-mais button[aria-expanded=true] .i{transform:rotate(180deg)}
+#info .acts:has(+.acts2){margin-bottom:10px}
+.acts2{display:flex;flex-wrap:wrap;gap:4px 20px}
+.acts2 button.ok{color:var(--accent);text-decoration:none}
+#info .li{font-size:14px;line-height:1.4;padding:7px 8px;gap:12px;color:var(--soft)}
+#info .li b{font-weight:600;color:var(--ink)}
+#info .li>span:nth-child(2){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#info .li:hover{color:var(--ink)}
+#info .li .d{width:8px;height:8px}
+#info:has(.passos){display:flex;flex-direction:column}
+#info:has(.passos)>*{flex:none}
+#info:has(.passos)>.passos{margin-top:auto}
+#info:has(.passos)>:nth-last-child(2){margin-bottom:26px}
+.passos{position:sticky;bottom:-34px;z-index:2;display:grid;grid-template-columns:1fr 1fr;margin:0 -30px -34px;border-top:var(--edge);background:var(--card)}
+.passos button{display:flex;align-items:center;gap:12px;min-width:0;padding:14px 18px;background:none;border:0;color:var(--ink);text-align:left;cursor:pointer}
+.passos button+button{justify-content:flex-end;text-align:right;border-left:var(--edge)}
+.passos button:hover{background:var(--accent-bg)}
+.passos .seta{flex:none;display:grid;place-items:center;width:34px;height:34px;border:var(--edge);border-radius:50%;color:var(--soft)}
+.passos button:hover .seta{border-color:var(--ink);color:var(--ink)}
+.passos .seta .i{width:17px;height:17px}
+.passos .pt{min-width:0}
+.passos small{display:block;margin-bottom:3px;font:500 11px/1.2 var(--mono);color:var(--soft)}
+.passos .pt>span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font:500 13px/1.3 var(--sans)}
+@media (max-width:760px){.passos{position:static}}
