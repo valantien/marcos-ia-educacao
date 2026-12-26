@@ -519,6 +519,9 @@ function focusSetOf(n) {
   for (const id of nbr.get(n.id)) if (visible(byId.get(id))) s.add(id);
   return s;
 }
+// seletor de esferas da home (decisão 226): acende uma esfera e apaga o resto do mapa
+let esferaSel = null;
+const naEsfera = n => !esferaSel || n.group === esferaSel;
 function retarget() {
   const now = performance.now() - S.t0;
   const F = S.focus, P = S.preview && S.preview !== S.sel ? S.preview : null;
@@ -527,6 +530,7 @@ function retarget() {
     let o = visible(n) && now >= n._appear ? 1 : 0;
     if (o && F && !F.has(n.id)) o = P && (n === P || PN.has(n.id)) ? .55 : .12;
     if (o && !F && P && n !== P && !PN.has(n.id)) o = .26; // o resto recua
+    if (o && !F && esferaSel && !naEsfera(n) && !(P && (n === P || PN.has(n.id)))) o = n.type === 'root' ? .35 : .07;
     n._ot = o;
     n._st = n === S.sel ? 1.45 : n === P ? 1.3 : 1;
   }
@@ -537,6 +541,7 @@ function retarget() {
       a = l._S === S.sel || l._T === S.sel ? .55 : F.has(l.s) && F.has(l.t) ? .16 : .025;
     }
     if (on && P && (l._S === P || l._T === P)) a = Math.max(a, .7);
+    if (on && !F && esferaSel) a = naEsfera(l._S) && naEsfera(l._T) ? Math.min(.8, KIND_A[l.kind] * 1.5) : .012;
     if (on && !F && P) a = l._S === P || l._T === P ? .5 : .03;
     l._at = a;
   }
@@ -619,6 +624,7 @@ scene.onBeforeRender = () => {
     const depth = clamp(1 - (d - scene.fog.near) / (scene.fog.far - scene.fog.near), .12, 1);
     let o = n._o * (p.front ? 1 : 0) * (n === S.sel || n === S.preview || n.type === 'esfera' ? 1 : depth) * (S.preview && n._o < .6 ? .55 : 1);
     if (S.focus && !S.focus.has(n.id) && n !== S.preview) o = 0;
+    if (!S.focus && esferaSel && n._o < .2) o = 0; // fora da esfera escolhida, sem nome
     if (n.type === 'marco' || n.type === 'tag' || TOOLISH.has(n.type)) o *= S.focus ? 1 : .9;
     const mi = !S.focus && miudo(n) && n !== S.preview && !(S.preview && nbr.get(S.preview.id).has(n.id));
     const perto = mi ? clamp(1 - (d - dn) / (df - dn || 1), 0, 1) : 1; // 1 na frente, 0 no fundo
@@ -1188,6 +1194,18 @@ $('#stats').innerHTML = [[st.marcos, 'marcos', 'Documentos oficiais no acervo'],
   .map(([b, s, d]) => `<div class="stat" tabindex="0" data-dica="${d}" aria-label="${b} ${s}. ${d}"><b>${b}</b><span>${s}</span></div>`).join('');
 
 // ------------------------------------------------------------------ layers
+const esfBox = $('#esferas');
+function pintaEsferas() { esfBox.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.esf === esferaSel)); }
+function escolheEsfera(k) {
+  esferaSel = k && k !== esferaSel ? k : null;
+  if (esferaSel && !layerOn[esferaSel]) { layerOn[esferaSel] = true; store.set('layers', layerOn); renderLayers(); }
+  pintaEsferas(); retarget(); refreshLabels();
+}
+esfBox.innerHTML = LAYERS.filter(l => l.key !== 'tag' && l.key !== 'proj').map(l =>
+  `<button data-esf="${l.key}" style="--dot:var(--c-${l.key})"><i></i>${l.label}</button>`).join('');
+esfBox.addEventListener('click', e => { const b = e.target.closest('button'); if (b) escolheEsfera(b.dataset.esf); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && esferaSel && S.mode === 'overview') escolheEsfera(null); });
+pintaEsferas();
 const layersBox = $('#layers');
 function renderLayers() {
   layersBox.innerHTML = LAYERS.map(L => {

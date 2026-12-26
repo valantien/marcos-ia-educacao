@@ -988,3 +988,14 @@ body.mapa-cheio #hero{top:24px;bottom:auto;opacity:1;transform:none;pointer-even
 .passos.na-ficha a:hover .seta{border-color:var(--ink);color:var(--ink)}
 .passos.na-ficha .pt>span{font-size:14px}
 @media (max-width:760px){.passos.na-ficha a{padding:14px 12px;gap:10px}}
+
+/* seletor de esferas da home (decisão 226): legenda em uma linha; clicar acende a esfera no mapa */
+.selesf{display:flex;justify-content:space-between;padding:4px;margin:14px 0 0;border-radius:99px;background:rgba(var(--card-rgb),.75);border:var(--edge)}
+.selesf button{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:99px;background:none;color:var(--soft);font:500 12px/1 var(--sans);padding:9px 5px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.selesf i{width:7px;height:7px;border-radius:50%;background:var(--dot);flex:none}
+.selesf button:hover{color:var(--ink)}
+.selesf button[aria-pressed=true]{background:var(--dot);color:#1a0a14}
+.selesf button[aria-pressed=true] i{background:#1a0a14}
+:root[data-theme=light] .selesf button[aria-pressed=true]{color:#fff}
+:root[data-theme=light] .selesf button[aria-pressed=true] i{background:#fff}
+@media(max-width:760px){.selesf{overflow-x:auto;scrollbar-width:none;margin:10px 0 0}.selesf button{flex:none;padding:11px 12px;font-size:13px}}
