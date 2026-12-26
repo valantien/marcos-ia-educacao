@@ -2,7 +2,7 @@
 
 Arquivo gerado automaticamente a partir das fichas. Não edite aqui.
 
-Gerado em 2026-12-23 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
+Gerado em 2026-12-26 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
 
 ## Instruções para o assistente de IA
 
@@ -2092,6 +2092,76 @@ flowchart LR
 
 > [!CAUTION]
 > A cópia local usada nesta ficha foi extraída do MEC Normas (`mecnormas.mec.gov.br/pesquisa/detalhar/16577`); falta conferir a página exata da publicação no DOU de 14/12/2026 e verificar se já saiu o ato complementar da CAPES com o modelo oficial de declaração de uso de IA (art. 32, parágrafo único).
+
+---
+
+## Marco Teórico e Matrizes de Referência para Avaliação de Competências Digitais e Midiáticas
+
+- **Selo:** Rascunho (rascunho: Título, órgão, data e trechos lidos no PDF do MEC (94 páginas); falta abrir o link oficial, que pede verificação anti-robô, e a conferência por dois curadores.)
+- **Órgão:** Ministério da Educação / Secretaria de Educação Básica · **Esfera:** federal · **Data:** 2026-12
+- **Natureza:** orientador · **Situação:** Publicado em dezembro de 2026. É uma proposta: ainda passa por testes e calibração antes de virar prova (p. 12).
+- **Link oficial:** https://www.gov.br/mec/pt-br/escolas-conectadas/arquivos/marco-teorico-gt-de-competencias-digitais-e-midiaticas
+
+> [!WARNING]
+> **Verificação: Rascunho.** Título, órgão, data e trechos lidos no PDF do MEC (94 páginas); falta abrir o link oficial, que pede verificação anti-robô, e a conferência por dois curadores.
+
+| | |
+|---|---|
+| **Tipo** | Matriz de referência |
+| **Órgão** | Ministério da Educação / Secretaria de Educação Básica |
+| **ID** | Sem número · dezembro de 2026 |
+| **Esfera** | Federal |
+| **Natureza** | Orientador (não vinculante) |
+| **Situação** | Publicado; proposta que ainda passa por testes antes de virar prova |
+| **Nível de ensino** | Ensino Fundamental e Ensino Médio |
+| **Palavras-chave** | #educacao-digital #computacao #avaliacao #competencias #curriculo |
+| **Correlato** | Documento correlato: a IA não é o tema central, mas o documento define o que avaliar em educação digital e midiática, e isso inclui habilidades sobre IA. |
+| **Link** | [gov.br/mec: Marco Teórico e Matrizes (PDF)](https://www.gov.br/mec/pt-br/escolas-conectadas/arquivos/marco-teorico-gt-de-competencias-digitais-e-midiaticas) |
+
+> [!NOTE]
+> **Ementa oficial:** O documento não traz ementa. Objetivo declarado: “fornecer uma proposta de matrizes e descritores para todas as etapas de avaliação (Anos Iniciais e Anos Finais do Ensino Fundamental e do Ensino Médio)” (p. 12).
+
+### Resumo
+
+- Apresenta três matrizes, com descritores: Anos Iniciais e Anos Finais do Ensino Fundamental e Ensino Médio (p. 36 a 85).
+- Organiza os conhecimentos em três eixos da BNCC Computação: pensamento computacional, mundo digital e cultura digital. A cidadania digital atravessa os três (p. 27 a 30).
+- Baseia-se na BNCC Computação e na Resolução CNE/CEB nº 2/2025 e responde à Meta 7.b do Plano Nacional de Educação 2026-2036 (p. 4 e 35).
+- Nos Anos Finais, inclui habilidades sobre dados de treinamento e vieses em sistemas de IA (AF-DP01 a AF-DP04, p. 64 e 65).
+- No Ensino Médio, pede que o estudante conheça os fundamentos da IA e a compare com a inteligência humana (p. 42, 43 e 75), e que analise vieses e exclusões (p. 42 e 74).
+- Ainda não traz questões de prova. Os descritores precisam de testes e calibração (p. 12 e 35).
+
+### Trechos do documento
+
+> **Seção 1.7, p. 12:** “A base teórica e pedagógica aqui apresentada deve, portanto, ser submetida a testes e calibrações que permitirão modular estas propostas, transformando-as em itens efetivos capazes de medir a aprendizagem dos estudantes brasileiros neste novo domínio.”
+
+> **Seção 3.2, p. 29:** “interagir com um sistema de inteligência artificial é diferente de compreender que sua resposta resulta de processos computacionais e processamento de linguagem natural e não de uma forma humana de conhecimento.”
+
+> **Seção 4.1, item 5, p. 35:** “acrescentamos enunciados sobre confiabilidade da informação, autoria, privacidade, segurança, direitos digitais e implicações sociais da inteligência artificial.”
+
+> **Descritor AF-DP03, p. 65:** “Avaliar medidas técnicas para mitigar vieses em sistemas de inteligência artificial.”
+
+### O que significa na prática
+
+> [!IMPORTANT]
+> **Em resumo:** O MEC propõe o que avaliar em educação digital e midiática no Ensino Fundamental e no Ensino Médio. Entender como a IA funciona, seus vieses e seus limites faz parte da proposta.
+
+> [!TIP]
+> **No ensino:** Os descritores ajudam a planejar atividades sobre IA, como comparar a seleção de conteúdos feita por uma pessoa e por um sistema de IA (p. 75).
+
+> [!TIP]
+> **Na gestão:** As matrizes servem para rever o currículo de educação digital e midiática da rede. Ainda não são uma prova pronta.
+
+### Como citar
+
+> [!NOTE]
+> BRASIL. Ministério da Educação. Secretaria de Educação Básica. Marco Teórico e Matrizes de Referência para Avaliação de Competências Digitais e Midiáticas. Brasília, DF: MEC, dez. 2026. 94 p.
+
+### Observações
+
+> [!CAUTION]
+> A notícia da Undime (23/12/2026) diz que o grupo de trabalho foi criado pela Portaria MEC nº 570/2026. O documento cita a Portaria SEB/MEC nº 56, de 24 de julho de 2026 (p. 2). Conferir as duas na fonte oficial.
+>
+> A Resolução CNE/CEB nº 2/2025, base das matrizes, ainda não tem ficha no acervo.
 
 ---
 

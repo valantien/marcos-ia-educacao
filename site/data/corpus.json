@@ -1,7 +1,7 @@
 {
  "$schema": "../../docs/corpus.schema.json",
- "gerado_em": "2026-12-23",
- "total": 104,
+ "gerado_em": "2026-12-26",
+ "total": 105,
  "marcos": [
   {
    "id": "2026-portaria-capes-494-ia-pos-graduacao",
@@ -47,6 +47,50 @@
    "na_pratica": "> [!IMPORTANT]\n> **Em resumo:** É a regra nacional vinculante da CAPES para o uso de IA na pós-graduação stricto sensu, na avaliação de programas e nos projetos financiados. A IA pode apoiar o trabalho, mas o pesquisador continua integralmente responsável, precisa declarar o uso e não pode usá-la para responder em defesas orais nem para redigir pareceres de avaliação.\n\n> [!TIP]\n> **No ensino:** Programas de pós-graduação precisam oferecer formação mínima em literacia em IA (disciplina, módulo ou curso) aos estudantes e formação continuada aos docentes. Na defesa oral, é proibido usar IA para formular ou completar respostas (salvo tecnologia assistiva justificada para pessoas com deficiência).\n\n> [!TIP]\n> **Na gestão:** Universidades e PPGs têm 180 dias (a partir de 14/12/2026) para revisar regimentos, registrar as ações na Avaliação de Permanência e assinar termo de responsabilidade para não enviar dados restritos ou pessoais a ferramentas de IA externas no preenchimento de informações à CAPES.\n\n> [!TIP]\n> **Na pesquisa:** Declarar sempre quais sistemas de IA foram usados e com qual finalidade em dissertações, teses, propostas e relatórios; conferir citações e resultados; nunca enviar projetos ou textos de terceiros sob avaliação para IAs externas; e nunca instaurar processo disciplinar com base apenas em detector de IA.",
    "nota_gt": "",
    "observacoes": "> [!CAUTION]\n> A cópia local usada nesta ficha foi extraída do MEC Normas (`mecnormas.mec.gov.br/pesquisa/detalhar/16577`); falta conferir a página exata da publicação no DOU de 14/12/2026 e verificar se já saiu o ato complementar da CAPES com o modelo oficial de declaração de uso de IA (art. 32, parágrafo único)."
+  },
+  {
+   "id": "2026-mec-matrizes-competencias-digitais-midiaticas",
+   "modelo": "2",
+   "titulo": "Marco Teórico e Matrizes de Referência para Avaliação de Competências Digitais e Midiáticas",
+   "idioma": "pt-br",
+   "tipo": "Matriz de referência",
+   "esfera": "federal",
+   "jurisdicao": "BR",
+   "emissor": "mec",
+   "orgao": "Ministério da Educação / Secretaria de Educação Básica",
+   "numero": "—",
+   "data": "2026-12",
+   "ano": "2026",
+   "ementa": "O documento não traz ementa. Objetivo declarado: “fornecer uma proposta de matrizes e descritores para todas as etapas de avaliação (Anos Iniciais e Anos Finais do Ensino Fundamental e do Ensino Médio)” (p. 12).",
+   "situacao": "Publicado em dezembro de 2026. É uma proposta: ainda passa por testes e calibração antes de virar prova (p. 12).",
+   "status": "em-vigor",
+   "natureza": "orientador",
+   "natureza_grupo": "orientador",
+   "correlato": true,
+   "referencia": false,
+   "temas": [
+    "educacao-digital",
+    "computacao",
+    "avaliacao",
+    "competencias",
+    "curriculo"
+   ],
+   "relacionados": [
+    "2022-resolucao-cne-ceb-1-computacao-bncc",
+    "2023-lei-14533-politica-nacional-educacao-digital",
+    "2026-mec-ia-na-educacao-basica"
+   ],
+   "fonte": "https://www.gov.br/mec/pt-br/escolas-conectadas/arquivos/marco-teorico-gt-de-competencias-digitais-e-midiaticas",
+   "id_externo": "",
+   "verificacao": "rascunho",
+   "verificacao_nota": "Título, órgão, data e trechos lidos no PDF do MEC (94 páginas); falta abrir o link oficial, que pede verificação anti-robô, e a conferência por dois curadores.",
+   "status_verificacao": "nao-conferido",
+   "registrado_em": "2026-12-26",
+   "arquivo": "corpus/br/federal/mec/matrizes/2026/2026-mec-matrizes-competencias-digitais-midiaticas.md",
+   "resumo": "- Apresenta três matrizes, com descritores: Anos Iniciais e Anos Finais do Ensino Fundamental e Ensino Médio (p. 36 a 85).\n- Organiza os conhecimentos em três eixos da BNCC Computação: pensamento computacional, mundo digital e cultura digital. A cidadania digital atravessa os três (p. 27 a 30).\n- Baseia-se na BNCC Computação e na Resolução CNE/CEB nº 2/2025 e responde à Meta 7.b do Plano Nacional de Educação 2026-2036 (p. 4 e 35).\n- Nos Anos Finais, inclui habilidades sobre dados de treinamento e vieses em sistemas de IA (AF-DP01 a AF-DP04, p. 64 e 65).\n- No Ensino Médio, pede que o estudante conheça os fundamentos da IA e a compare com a inteligência humana (p. 42, 43 e 75), e que analise vieses e exclusões (p. 42 e 74).\n- Ainda não traz questões de prova. Os descritores precisam de testes e calibração (p. 12 e 35).",
+   "na_pratica": "> [!IMPORTANT]\n> **Em resumo:** O MEC propõe o que avaliar em educação digital e midiática no Ensino Fundamental e no Ensino Médio. Entender como a IA funciona, seus vieses e seus limites faz parte da proposta.\n\n> [!TIP]\n> **No ensino:** Os descritores ajudam a planejar atividades sobre IA, como comparar a seleção de conteúdos feita por uma pessoa e por um sistema de IA (p. 75).\n\n> [!TIP]\n> **Na gestão:** As matrizes servem para rever o currículo de educação digital e midiática da rede. Ainda não são uma prova pronta.",
+   "nota_gt": "",
+   "observacoes": "> [!CAUTION]\n> A notícia da Undime (23/12/2026) diz que o grupo de trabalho foi criado pela Portaria MEC nº 570/2026. O documento cita a Portaria SEB/MEC nº 56, de 24 de julho de 2026 (p. 2). Conferir as duas na fonte oficial.\n>\n> A Resolução CNE/CEB nº 2/2025, base das matrizes, ainda não tem ficha no acervo."
   },
   {
    "id": "2026-portaria-cnpq-3004-ia-pesquisa",

@@ -1,10 +1,11 @@
 # Pendências de verificação
 
-Gerado por `scripts/indice.py` em 2026-12-23. Não editar à mão.
+Gerado por `scripts/indice.py` em 2026-12-26. Não editar à mão.
 
 Marcos cuja verificação não está completa. Conferir na fonte oficial antes de citar no Documento-Base. Documentos de referência não entram nesta fila: a conferência em dupla pela curadoria aplica-se apenas aos marcos (decisão 190).
 
 - [Portaria CAPES nº 494/2026 — Diretrizes para o uso de IA na pós-graduação stricto sensu](../corpus/br/federal/capes/portarias/2026/2026-portaria-capes-494-ia-pos-graduacao.md): rascunho: Número, data, ementa e trechos literais conferidos na cópia local extraída do MEC Normas; falta abrir o link oficial e conferir a página do DOU e os dados por dois curadores.
+- [Marco Teórico e Matrizes de Referência para Avaliação de Competências Digitais e Midiáticas](../corpus/br/federal/mec/matrizes/2026/2026-mec-matrizes-competencias-digitais-midiaticas.md): rascunho: Título, órgão, data e trechos lidos no PDF do MEC (94 páginas); falta abrir o link oficial, que pede verificação anti-robô, e a conferência por dois curadores.
 - [Portaria CNPq nº 3.004/2026 — Diretrizes para o uso de IA generativa e preditiva na pesquisa científica apoiada pelo CNPq](../corpus/br/federal/cnpq/portarias/2026/2026-portaria-cnpq-3004-ia-pesquisa.md): rascunho: Número, data, edição do DOU (18/11/2026, Ed. 217-A, Seção 1 - Extra A, p. 1), ementa e trechos literais dos 12 artigos conferidos na cópia integral extraída do DOU; falta abrir o link oficial da Imprensa Nacional e concluir a conferência por dois curadores.
 - [Resolução CNE/CP nº 1/2026 — Diretrizes para a Utilização da IA na Educação Brasileira](../corpus/br/federal/cne/resolucoes/2026/2026-resolucao-cne-cp-1-diretrizes-ia.md): rascunho: Número, data, ementa, publicação no DOU e trechos literais conferidos no PDF do DOU e no texto do MEC Normas (cópias locais); falta abrir o link oficial e a conferência por dois curadores.
 - [Decreto estadual nº 50.523/2026 — Política de Inteligência Artificial Fluminense (PIAF)](../corpus/br/estadual/rj/governo/decretos/2026/2026-decreto-50523-politica-ia-fluminense.md): parcial: Só fonte secundária (Atlas Público). Texto no DOERJ não conferido.
