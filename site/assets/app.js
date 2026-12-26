@@ -545,11 +545,15 @@ function retarget() {
 // ------------------------------------------------------------------ labels
 const labelBox = $('#labels');
 const labels = new Map();
+// mapa inteiro: toda bolha tem nome (decisão 225). Documentos, palavras-chave e páginas usam nome curto e pequeno,
+// forte na frente e quase apagado no fundo; com um documento aberto, vale a regra do foco
+const miudo = n => n.type === 'marco' || n.type === 'tag' || TOOLISH.has(n.type);
+const nomeCurto = t => clip(t.split(' — ')[0].split(': ')[0].replace(/(\d[\d.]*), de .* de (\d{4})$/, '$1/$2').replace(/nº /g, ''), 25);
 function labelSet() {
   const want = new Set();
   for (const n of nodes) {
     if (!visible(n)) continue;
-    if (n.type === 'root' || n.type === 'esfera' || n.type === 'colecao' || n.type === 'emissor') want.add(n);
+    if (!S.focus || n.type === 'root' || n.type === 'esfera' || n.type === 'colecao' || n.type === 'emissor') want.add(n);
   }
   if (S.focus) {
     [...S.focus].map(id => byId.get(id)).sort((a, b) => b.val - a.val).slice(0, 70).forEach(n => want.add(n));
@@ -560,6 +564,7 @@ function labelSet() {
 }
 function labelHTML(n) {
   if (n.type === 'root') return 'Marcos da IA na Educação';
+  if (!S.focus && miudo(n) && n !== S.preview && n !== S.sel) return esc(nomeCurto(n.label));
   if (n.type === 'marco') return esc(clip(n.label.split(' — ')[0], n === S.sel ? 64 : 40));
   return esc(clip(n.label, n === S.sel ? 64 : 40));
 }
@@ -604,6 +609,8 @@ function prio(n) { return n === S.sel ? 9 : n === S.preview ? 8 : (PRIO[n.type] 
 scene.onBeforeRender = () => {
   const cam = camera.position;
   placed.length = 0;
+  let dn = 1e9, df = 0; // distância da bolha mais próxima e da mais distante
+  if (!S.focus) for (const n of nodes) if (n._o > .05) { const d = cam.distanceTo(V.set(n.x, n.y, n.z)); if (d < dn) dn = d; if (d > df) df = d; }
   const order = [...labels.values()].sort((a, b) => b._p - a._p);
   for (const el of order) {
     const n = el._n;
@@ -613,15 +620,19 @@ scene.onBeforeRender = () => {
     let o = n._o * (p.front ? 1 : 0) * (n === S.sel || n === S.preview || n.type === 'esfera' ? 1 : depth) * (S.preview && n._o < .6 ? .55 : 1);
     if (S.focus && !S.focus.has(n.id) && n !== S.preview) o = 0;
     if (n.type === 'marco' || n.type === 'tag' || TOOLISH.has(n.type)) o *= S.focus ? 1 : .9;
-    const esc3 = clamp((S.focus ? 640 : 1500) / d, .7, 1.35);
+    const mi = !S.focus && miudo(n) && n !== S.preview && !(S.preview && nbr.get(S.preview.id).has(n.id));
+    const perto = mi ? clamp(1 - (d - dn) / (df - dn || 1), 0, 1) : 1; // 1 na frente, 0 no fundo
+    if (mi) o *= .05 + .8 * perto ** 3;
+    const esc3 = clamp((S.focus ? 640 : 1500) / d, .7, 1.35) * (mi ? .58 + .24 * perto : 1);
     const off = -pxRadius(n, d) - 7 - el._h * (1 + esc3) / 2; // nome acima do nó
     const x0 = p.x - el._w / 2, y0 = p.y + off;
-    if (o > .05) {
+    if (o > .05 && !mi) { // os nomes pequenos podem se sobrepor
       const hit = placed.some(r => x0 < r[2] && x0 + el._w > r[0] && y0 < r[3] && y0 + el._h > r[1]);
       if (hit) o *= el._p >= 8 ? 1 : 0;
       else placed.push([x0 - 4, y0 - 1, x0 + el._w + 4, y0 + el._h + 1]);
     }
     el.style.opacity = o.toFixed(3);
+    el.style.pointerEvents = mi ? 'none' : ''; // nome pequeno não atrapalha o clique nem o arrasto; a bolha dele continua clicável
     el.style.visibility = o < .03 ? 'hidden' : 'visible';
     el.style.transform = `translate3d(${p.x.toFixed(1)}px,${(p.y + off).toFixed(1)}px,0) translateX(-50%) scale(${esc3.toFixed(3)})`;
     el.style.zIndex = n === S.sel ? 5 : n.type === 'esfera' || n.type === 'colecao' ? 3 : 1;
