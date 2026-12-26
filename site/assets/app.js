@@ -1065,14 +1065,14 @@ const maiuscula = t => t ? t[0].toUpperCase() + t.slice(1) : t;
 const ondeVale = n => { const [uf, cid] = (n.jurisdicao || '').split('/'); return [maiuscula(n.esfera), cid ? `${cid} (${uf})` : LUGAR[uf] ?? uf].filter(Boolean).join(' · '); };
 function fichaHead(n) {
   const em = byId.get(n.em);
-  const row = (k, v) => v ? `<tr><th>${k}</th><td>${v}</td></tr>` : '';
+  const row = (k, v) => v ? `<tr><th>${k}:</th><td>${v}</td></tr>` : '';
   const tags = (n.temas || []).map(t => `<button class="chip tag" data-go="tag:${esc(t)}" style="--dot:var(--c-tag)">${esc(byId.get('tag:' + t)?.label || t)}</button>`).join(' ');
   return (n.capa ? `<img class="ficha-capa" src="${esc(n.capa)}" alt="Capa do documento: ${esc(n.label)}">` : '') +
     selosDe(n) +
     `<h1>${esc(n.label)}</h1>` +
     (n.referencia
       ? '<p class="verif" style="--sc:var(--soft)"><b>Documento de referência:</b> catalogado pelo maintainer (a conferência em dupla pela curadoria aplica-se apenas aos Marcos).</p>'
-      : `<p class="verif" style="--sc:var(--s-${n.selo})"><b>Verificação:</b> ${esc(n.verificacao)}</p>`) +
+      : `<p class="verif" style="--sc:var(--s-${n.selo})"><b>Verificação:</b> ${esc(n.verificacao)}</p>`) + extras(n) +
     `<table class="quadro"><tbody>` +
     row('Ementa', esc(n.desc)) + row('Tipo', esc(n.tipo)) + row('Órgão', esc(n.orgao)) +
     row('ID', esc([n.numero && n.numero !== '—' ? n.numero : '', fmtData(n.data)].filter(Boolean).join(' · '))) +
@@ -1108,6 +1108,11 @@ function abrirPagina(root, P) {
   nav.innerHTML = '<b>Nesta página</b><ol>' + P.heads.map(x => `<li><a href="#" data-anchor="${esc(x.id)}">${esc(x.t)}</a></li>`).join('') + '</ol>';
   (abre || root.querySelector('h1')).after(nav); // logo depois da abertura, para aparecer sem rolar
 }
+// anterior e próximo no fim da ficha, com o mesmo desenho do painel (decisão 224)
+const passosFicha = (a, b) => {
+  const bt = (id, nome, k) => id ? `<a href="#/read/${esc(id)}" data-node="${esc(id)}" title="${esc(byId.get(id).label)}">${k ? '' : `<span class="seta">${IC.esq}</span>`}<span class="pt"><small>${nome}</small><span>${esc(partes(byId.get(id).label)[0].replace(/, de \d.*\d{4}$/, ''))}</span></span>${k ? `<span class="seta">${IC.dir}</span>` : ''}</a>` : '<span></span>';
+  return `<nav class="passos na-ficha" aria-label="Outros documentos">${bt(a, 'Anterior', 0)}${bt(b, 'Próximo', 1)}</nav>`;
+};
 function renderReader(n) {
   const P = PAGES[n.id];
   const i = FLAT.indexOf(n.id), prev = FLAT[i - 1], next = FLAT[i + 1];
@@ -1120,10 +1125,13 @@ function renderReader(n) {
   rBody.innerHTML = !P ? '<p>Esta página não carregou. Tente recarregar.</p>' :
     (n.type === 'marco' ? fichaHead(n) : `<h1>${esc(n.label)}</h1>`) + P.html +
     (rel.length ? `<div class="rel"><h4>marcos relacionados</h4>${rel.map(id => li(id, esc(byId.get(id).ano || ''))).join('')}</div>` : '') +
-    `<nav class="pager">${prev ? `<a class="t-learn" href="#/read/${esc(prev)}" data-node="${esc(prev)}"><span class="lbl"><span class="t-learn-chevron" style="--learn-shift:calc(var(--learn-shift-base) * -1)">${ICON['arrow-left']}</span> anterior</span>${esc(byId.get(prev).label)}</a>` : '<span></span>'}` +
-    `${next ? `<a class="t-learn" href="#/read/${esc(next)}" data-node="${esc(next)}" style="text-align:right"><span class="lbl">próxima <span class="t-learn-chevron">${ICON['arrow-right']}</span></span>${esc(byId.get(next).label)}</a>` : '<span></span>'}</nav>` +
-    `<div class="src">arquivo: <a class="ext" href="${esc(REPO)}/blob/main/${esc(n.arquivo || n.src)}" target="_blank" rel="noopener">${esc(n.arquivo || n.src)}</a></div>`;
+    passosFicha(prev, next) +
+    `<div class="src"><a class="ext" href="${esc(REPO)}/blob/main/${esc(n.arquivo || n.src)}" target="_blank" rel="noopener">${n.type === 'marco' ? 'Ver esta ficha no GitHub' : 'Ver esta página no GitHub'}</a></div>`;
   rBody.dataset.doc = n.id;
+  if (n.citar) {
+    const h = [...rBody.querySelectorAll('h2')].find(x => x.textContent.trim() === 'Como citar'), c = h && h.nextElementSibling;
+    if (c) c.insertAdjacentHTML('afterend', `<div class="acts2 cita"><button data-copia="${esc(n.id)}">${IC.copia}<span>Copiar citação</span></button></div>`);
+  }
   if (n.id === 'doc:glossario') glossify(rBody);
   rBody.classList.remove('numerada');
   if (P && n.type === 'doc') abrirPagina(rBody, P);
@@ -1133,6 +1141,8 @@ function renderReader(n) {
   rScroll.style.scrollBehavior = '';
 }
 reader.addEventListener('click', e => {
+  const c = e.target.closest('[data-copia],[data-envia]');
+  if (c) return void acaoPainel(c);
   const a = e.target.closest('a[data-anchor]');
   if (a) { e.preventDefault(); const el = rBody.querySelector('#' + CSS.escape(a.dataset.anchor)); if (el) el.scrollIntoView({ behavior: 'smooth' }); return; }
   const g = e.target.closest('[data-go]');

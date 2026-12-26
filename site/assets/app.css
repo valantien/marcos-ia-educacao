@@ -286,9 +286,6 @@ body.m-read .search{width:auto;flex:1;max-width:300px;min-width:110px}
 .prose a.wikiX:hover{background:var(--accent-bg);text-decoration:none}
 .prose a.ext::after{content:"\2197";font-size:.75em;margin-left:1px;color:var(--faint)}
 
-.pager{display:flex;gap:16px;justify-content:space-between;margin-top:46px;padding-top:18px;border-top:var(--edge);font-size:14px;line-height:1.35}
-.pager a{max-width:46%}
-.pager .lbl{display:block;font:12px var(--mono);color:var(--faint);margin-bottom:3px}
 .src{margin-top:34px;font:12px var(--mono);color:var(--faint)}
 .rterms{margin-top:26px;padding-top:14px;border-top:var(--edge)}
 .rterms h4{font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
@@ -980,3 +977,14 @@ body.mapa-cheio #hero{top:24px;bottom:auto;opacity:1;transform:none;pointer-even
 .chip.tag{font:500 14px/1 var(--sans);padding:8px 14px;background:none;border:1px solid var(--rule-solid);color:var(--ink);transition:background-color .15s,border-color .15s,color .15s}
 .chip.tag.hot,.chip.tag:focus-visible{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 @media (hover:hover){.chip.tag:hover{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}}
+
+/* ficha com o desenho do painel (decisão 224): copiar citação e link; Anterior e Próximo em duas metades, no fim do texto */
+#r-body .acts2{margin:0 0 16px}
+#r-body .acts2.cita{margin:-6px 0 22px}
+.passos.na-ficha{position:static;margin:36px 0 0;border:var(--edge);border-radius:12px;overflow:hidden}
+.passos.na-ficha a{display:flex;align-items:center;gap:14px;min-width:0;padding:16px 18px;color:var(--ink);text-decoration:none}
+.passos.na-ficha a:last-child{justify-content:flex-end;text-align:right;border-left:var(--edge)}
+.passos.na-ficha a:hover{background:var(--accent-bg)}
+.passos.na-ficha a:hover .seta{border-color:var(--ink);color:var(--ink)}
+.passos.na-ficha .pt>span{font-size:14px}
+@media (max-width:760px){.passos.na-ficha a{padding:14px 12px;gap:10px}}
