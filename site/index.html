@@ -104,7 +104,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 </aside>
 <aside id="contents" aria-label="Documentos"><div class="cin" id="c-body"></div></aside>
 <div class="dock">
-  <button class="tbtn legbtn" id="btn-leg" aria-expanded="false" aria-controls="layers"><span>Legenda</span><span class="ds" aria-hidden="true"><i style="--dot:var(--c-int)"></i><i style="--dot:var(--c-fed)"></i><i style="--dot:var(--c-est)"></i><i style="--dot:var(--c-mun)"></i><i style="--dot:var(--c-ent)"></i><i style="--dot:var(--c-tag)"></i><i style="--dot:var(--c-proj)"></i></span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></button>
+  <button class="tbtn legbtn" id="btn-leg" aria-expanded="false" aria-controls="layers"><span>Legenda</span><span class="ds" aria-hidden="true"><i style="--dot:var(--c-int)"></i><i style="--dot:var(--c-fed)"></i><i style="--dot:var(--c-est)"></i><i style="--dot:var(--c-mun)"></i><i style="--dot:var(--c-ent)"></i><i style="--dot:var(--c-tag)"></i></span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></button>
   <div class="layers" id="layers" role="group" aria-label="Mostrar ou esconder grupos"></div>
   <div class="ctl t-tt-group">
     <button class="tbtn legico" id="btn-leg-pc" title="Legenda" aria-label="Legenda do mapa" aria-expanded="false" aria-controls="layers"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></button>
@@ -139,11 +139,11 @@ for(y=a;y<=b;y++){o=anos[y]||{m:0,r:0};if(o.m+o.r)desc.push(y+': '+pl(o.m,'marco
   (o.r?'<i class="r" style="--h:'+(o.r/mx)+'"></i>':'')+(o.m?'<i class="m" style="--h:'+(o.m/mx)+'"></i>':'')+'</span><span class="y">'+String(y).slice(2)+'</span></div>'}
 var es=G.nodes.filter(function(n){return n.type==='esfera'&&esf[n.group]}).map(function(n){return{l:n.label,g:n.group,v:esf[n.group].v,n:esf[n.group].n}}).sort(function(p,q){return q.n-p.n});
 box.innerHTML='<div class="ptopo"><div class="ptabs" role="tablist" aria-label="Ver documentos">'+
-  '<button type="button" role="tab" id="pt-ano" aria-controls="pv-ano" aria-selected="true">por ano</button>'+
-  '<button type="button" role="tab" id="pt-esf" aria-controls="pv-esf" aria-selected="false" tabindex="-1">por esfera</button></div>'+
-  '<p class="pleg" id="pleg" aria-hidden="true"><span><i class="m"></i><b></b></span><span><i class="r"></i><b></b></span></p></div>'+
-  '<div class="pv barras" role="tabpanel" id="pv-ano" aria-labelledby="pt-ano"><p class="so-leitor">Documentos por ano de publicação. '+desc.join('; ')+'.</p><div class="grade" aria-hidden="true">'+h+'</div></div>'+
-  '<div class="pv esferas" role="tabpanel" id="pv-esf" aria-labelledby="pt-esf" hidden>'+es.map(function(e){
+  '<button type="button" role="tab" id="pt-esf" aria-controls="pv-esf" aria-selected="true">por esfera</button>'+
+  '<button type="button" role="tab" id="pt-ano" aria-controls="pv-ano" aria-selected="false" tabindex="-1">por ano</button></div>'+
+  '<p class="pleg" id="pleg" aria-hidden="true" hidden><span><i class="m"></i><b></b></span><span><i class="r"></i><b></b></span></p></div>'+
+  '<div class="pv barras" role="tabpanel" id="pv-ano" aria-labelledby="pt-ano" hidden><p class="so-leitor">Documentos por ano de publicação. '+desc.join('; ')+'.</p><div class="grade" aria-hidden="true">'+h+'</div></div>'+
+  '<div class="pv esferas" role="tabpanel" id="pv-esf" aria-labelledby="pt-esf">'+es.map(function(e){
     return '<a href="acervo.html#esfera='+e.v+'" aria-label="'+e.l+': '+pl(e.n,'documento')+'. Ver na lista do Acervo"><span>'+e.l+'</span><em><i style="--w:'+(e.n/es[0].n)+';--dot:var(--c-'+e.g+')"></i></em><b>'+e.n+'</b></a>'}).join('')+'</div>';
 var leg=document.getElementById('pleg'),bs=leg.querySelectorAll('b');
 function conta(m,r){bs[0].textContent=pl(m,'marco');bs[1].textContent=pl(r,'referência')}

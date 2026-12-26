@@ -43,8 +43,7 @@ const LAYERS = [
   { key: 'est', label: 'Estadual' },
   { key: 'mun', label: 'Municipal' },
   { key: 'ent', label: 'Entidades' },
-  { key: 'tag', label: 'Palavras-chave' },
-  { key: 'proj', label: 'Sobre o projeto' },
+  { key: 'tag', label: 'Palavras-chave', off: true }, // desligadas ao abrir (decisão 227): puxam 63% dos fios
 ];
 const TYPE = { root: 'acervo', esfera: 'esfera', emissor: 'emissor', marco: 'marco', tag: 'palavra-chave', doc: 'página', colecao: 'coleção' };
 const SELO = { rascunho: 'Rascunho', parcial: 'Parcial', conferido: 'Conferido', 'em-revisao': 'Em revisão' };
@@ -54,11 +53,13 @@ const fmtData = d => { const m = String(d || '').match(/^(\d{4})(?:-(\d{2}))?(?:
 const isRead = n => !!(n && n.read);
 
 // ------------------------------------------------------------------ data
-const nodes = G.nodes;
-const byId = new Map(nodes.map(n => [n.id, n]));
+// "Sobre o projeto" não entra no mapa (decisão 227): as páginas ficam em byId, para o menu, a busca e a leitura
+const noMapa = n => n.group !== 'proj';
+const nodes = G.nodes.filter(noMapa);
+const byId = new Map(G.nodes.map(n => [n.id, n]));
 const links = G.edges.map(e => ({ source: e.s, target: e.t, s: e.s, t: e.t, kind: e.k, w: e.w || 1, hidden: !!e.h }));
-const nbr = new Map(nodes.map(n => [n.id, new Set()]));
-const linksOf = new Map(nodes.map(n => [n.id, []]));
+const nbr = new Map(G.nodes.map(n => [n.id, new Set()]));
+const linksOf = new Map(G.nodes.map(n => [n.id, []]));
 for (const l of links) {
   nbr.get(l.s).add(l.t); nbr.get(l.t).add(l.s);
   linksOf.get(l.s).push(l); linksOf.get(l.t).push(l);
@@ -69,8 +70,9 @@ const dotOf = n => COLOR[n.group] || COLOR.root;
 // for HTML: a CSS variable, so labels and panels follow a theme switch on their own
 const cssDot = n => `var(--c-${COLOR[n.group] ? n.group : 'root'})`;
 
-const layerOn = Object.assign(Object.fromEntries(LAYERS.map(l => [l.key, !l.off])), store.get('layers', {}));
-const visible = n => n.group === 'root' || !!layerOn[n.group];
+const layerOn = Object.assign(Object.fromEntries(LAYERS.map(l => [l.key, !l.off])), store.get('camadas', {}));
+// uma palavra-chave desligada aparece sozinha enquanto está aberta ou sob o mouse
+const visible = n => n.group === 'root' || !!layerOn[n.group] || (n.type === 'tag' && (n === S.sel || n === S.preview));
 const BAN = '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>';
 // selo de vigência (decisão 149), separado do selo de verificação e sem cor de selo
 const vigHTML = n => n.status === 'revogado' ? `<span class="tagr" title="Documento revogado: ${esc(n.situacao || '')}">${BAN}revogado</span>` : '';
@@ -81,6 +83,7 @@ const S = {
   mode: 'boot',       // overview | focus | read
   sel: null,          // selected node
   preview: null,      // node hovered in a list, a label or the graph
+  lido: null,         // página do projeto aberta na leitura: não tem lugar no mapa
   focus: null,        // Set of ids around the selection
   spin: store.get('spin', !REDUCED),
   t0: performance.now(),
@@ -285,7 +288,7 @@ graph
   .onNodeClick(n => onPick(n))
   .onBackgroundClick(() => { if (S.mode === 'focus') go('root'); })
   .onEngineTick(() => updateLinkPositions())
-  .graphData({ nodes, links });
+  .graphData({ nodes, links: links.filter(l => noMapa(byId.get(l.s)) && noMapa(byId.get(l.t))) });
 
 // tira a tooltip de dentro do #stage (z-index 0) para ficar sempre acima dos rótulos do grafo
 const ttEl = stage.querySelector('.float-tooltip-kap');
@@ -335,7 +338,7 @@ controls.autoRotateSpeed = .3;
 // ------------------------------------------------------------------ edges
 // One draw call for every edge, with per-vertex colour and alpha so each edge
 // can fade on its own; a second, thicker layer for the edges of the selection.
-const VL = links.filter(l => !l.hidden);
+const VL = links.filter(l => !l.hidden && noMapa(byId.get(l.s)) && noMapa(byId.get(l.t)));
 const REPOUSO = .18; // curva de todos os fios em repouso; o mouse não muda a curva, só acende e puxa
 for (const l of VL) { l._S = byId.get(l.s); l._T = byId.get(l.t); l._a = 0; l._at = 0; l._bv = 0; l._var = .75 + Math.random() * .5; l._b = REPOUSO * l._var; l._lado = Math.random() < .5 ? -1 : 1; }
 const KIND_A = { contains: .3125, link: .3125, related: .625, tag: .1875 }; // fios em repouso: vezes .8 do material = 25%, 50% e 15% (decisão 220)
@@ -849,6 +852,7 @@ requestAnimationFrame(frame);
 
 // ------------------------------------------------------------------ selection
 function setPreview(n, src) {
+  if (n && !noMapa(n)) n = null;
   if (S.preview === n) return;
   if (!n && S.previewSrc && S.previewSrc !== src) return;
   S.preview = n; S.previewSrc = n ? src : null;
@@ -910,7 +914,9 @@ function route() {
   let n = r.id ? byId.get(r.id) : null;
   if (r.id && (!n || n.type === 'root')) { r.mode = 'overview'; n = null; }
   if (r.mode === 'read' && !isRead(n)) r.mode = 'focus';
-  if (n && !visible(n)) { layerOn[n.group] = true; store.set('layers', layerOn); renderLayers(); }
+  if (n && !noMapa(n)) { if (isRead(n)) r.mode = 'read'; else { r.mode = 'overview'; n = null; } }
+  S.lido = n && !noMapa(n) ? n : null;
+  if (n && !S.lido && n.type !== 'tag' && !visible(n)) { layerOn[n.group] = true; store.set('camadas', layerOn); renderLayers(); }
   const prev = S.sel, prevMode = S.mode;
   S.mode = r.mode;
   document.body.classList.remove('m-overview', 'm-focus', 'm-read', 'booting');
@@ -922,6 +928,12 @@ function route() {
     midHeld = false;
     fly(homeCenter, homeDistance, { ms: prevMode === 'boot' ? 3200 : 1900, spin: prevMode === 'boot' ? 1.7 : .9, phi: 1.2 });
     document.title = 'Marcos da IA na Educação';
+    return;
+  }
+  if (S.lido) {
+    if (prev || prevMode === 'boot') { select(null); fly(homeCenter, homeDistance, { ms: 1900, spin: .9, phi: 1.2 }); } else resumeSpin();
+    renderReader(n);
+    document.title = n.label + ' · Marcos da IA na Educação';
     return;
   }
   if (n !== prev) select(n);
@@ -1136,7 +1148,7 @@ function renderReader(n) {
   if (n.type === 'marco') {
     rCrumb.innerHTML = linhaMarco(n);
   } else {
-    rCrumb.innerHTML = `<b style="color:${cssDot(n)}">sobre o projeto</b><button class="rpages" data-go="col:proj" aria-label="Ver no mapa: Sobre o projeto, com todas as páginas" title="Ver no mapa: Sobre o projeto"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="2" x2="5" y1="12" y2="12"/><line x1="19" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="5"/><line x1="12" x2="12" y1="19" y2="22"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/></svg></button>`;
+    rCrumb.innerHTML = `<b style="color:${cssDot(n)}">sobre o projeto</b>`;
   }
   const rel = n.type === 'marco' ? edgeIds(n, 'related') : [];
   rBody.innerHTML = !P ? '<p>Esta página não carregou. Tente recarregar.</p>' :
@@ -1186,11 +1198,11 @@ $('#paths').innerHTML = PATHS.map(([ic, label, p, href], n) =>
   `<a class="via${n === 0 ? ' via-main' : ''}" href="${href}"><span class="via-ic">${viaSvg(ic)}</span>` +
   `<span class="via-tx"><b>${label}</b><span class="via-d">${p}</span></span>${n === 0 ? `<span class="via-seta">${viaSvg('seta')}</span>` : ''}</a>`).join('');
 const st = G.stats;
-// números da home medem só o mapa: marcos, emissores, palavras-chave e conexões (maintainer, 19/11/2026); dica ao passar o mouse
+// números da home medem o mapa como ele abre: marcos, emissores e conexões, sem palavras-chave (decisão 227); dica ao passar o mouse
+const fios = VL.filter(l => l._S.group !== 'tag' && l._T.group !== 'tag').length;
 $('#stats').innerHTML = [[st.marcos, 'marcos', 'Documentos oficiais no acervo'],
   [st.emissores, 'emissores', 'Instituições que publicaram os marcos'],
-  [st.tags, 'palavras-chave', 'Temas que ligam os marcos'],
-  [st.conexoes, 'conexões', 'Ligações desenhadas no mapa']]
+  [fios, 'conexões', 'Ligações desenhadas no mapa']]
   .map(([b, s, d]) => `<div class="stat" tabindex="0" data-dica="${d}" aria-label="${b} ${s}. ${d}"><b>${b}</b><span>${s}</span></div>`).join('');
 
 // ------------------------------------------------------------------ layers
@@ -1198,10 +1210,10 @@ const esfBox = $('#esferas');
 function pintaEsferas() { esfBox.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.esf === esferaSel)); }
 function escolheEsfera(k) {
   esferaSel = k && k !== esferaSel ? k : null;
-  if (esferaSel && !layerOn[esferaSel]) { layerOn[esferaSel] = true; store.set('layers', layerOn); renderLayers(); }
+  if (esferaSel && !layerOn[esferaSel]) { layerOn[esferaSel] = true; store.set('camadas', layerOn); renderLayers(); }
   pintaEsferas(); retarget(); refreshLabels();
 }
-esfBox.innerHTML = LAYERS.filter(l => l.key !== 'tag' && l.key !== 'proj').map(l =>
+esfBox.innerHTML = LAYERS.filter(l => l.key !== 'tag').map(l =>
   `<button data-esf="${l.key}" style="--dot:var(--c-${l.key})"><i></i>${l.label}</button>`).join('');
 esfBox.addEventListener('click', e => { const b = e.target.closest('button'); if (b) escolheEsfera(b.dataset.esf); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && esferaSel && S.mode === 'overview') escolheEsfera(null); });
@@ -1218,14 +1230,14 @@ layersBox.addEventListener('click', e => {
   const b = e.target.closest('[data-layer]'); if (!b) return;
   const k = b.dataset.layer;
   layerOn[k] = !layerOn[k];
-  if (S.sel && !visible(S.sel)) { layerOn[k] = true; return; }
-  store.set('layers', layerOn);
+  if (S.sel && S.sel.type !== 'tag' && !visible(S.sel)) { layerOn[k] = true; return; }
+  store.set('camadas', layerOn);
   renderLayers();
   if (S.sel) { S.focus = focusSetOf(S.sel); buildHL(VL.filter(l => (l._S === S.sel || l._T === S.sel) && visible(l._S) && visible(l._T))); if (S.mode === 'focus') renderInfo(S.sel); }
   retarget(); refreshLabels();
 });
 layersBox.addEventListener('mouseover', e => {
-  const b = e.target.closest('[data-layer]'); if (b) setPreview(byId.get({ tag: 'col:tag', proj: 'col:proj' }[b.dataset.layer] || 'esf:' + b.dataset.layer), 'list');
+  const b = e.target.closest('[data-layer]'); if (b) setPreview(byId.get({ tag: 'col:tag' }[b.dataset.layer] || 'esf:' + b.dataset.layer), 'list');
 });
 layersBox.addEventListener('mouseout', () => setPreview(null, 'list'));
 
@@ -1316,8 +1328,8 @@ let hitIdx = 0, hitList = [];
 function search(v) {
   v = v.trim().toLowerCase(); if (v.length < 2) return [];
   const out = [];
-  for (const n of nodes) {
-    if (n.type === 'root') continue;
+  for (const n of G.nodes) {
+    if (n.type === 'root' || n.id === 'col:proj') continue;
     const l = n.label.toLowerCase();
     let sc = l === v ? 120 : l.startsWith(v) ? 70 : l.includes(v) ? 45 : 0;
     let snip = '';
@@ -1373,12 +1385,12 @@ document.addEventListener('keydown', e => {
   if (e.key === '/' && document.body.classList.contains('m-overview')) { e.preventDefault(); q.focus(); return; }  // a busca só existe na visão geral do mapa
   if (e.key === 'Escape') {
     if (document.body.classList.contains('c-open')) return closeContents();
-    if (S.mode === 'read') return go(S.sel.id);
+    if (S.mode === 'read') return go(S.sel ? S.sel.id : 'root');
     if (S.mode === 'focus') return go('root');
     if (cheio) return telaCheia(false);
   }
   if (S.mode === 'read' && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
-    const i = FLAT.indexOf(S.sel.id), t = FLAT[i + (e.key === 'ArrowRight' ? 1 : -1)];
+    const i = FLAT.indexOf((S.sel || S.lido).id), t = FLAT[i + (e.key === 'ArrowRight' ? 1 : -1)];
     if (t) read(t);
   }
 });
