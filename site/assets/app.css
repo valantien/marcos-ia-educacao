@@ -975,3 +975,8 @@ body.mapa-cheio #hero{top:24px;bottom:auto;opacity:1;transform:none;pointer-even
 .passos small{display:block;margin-bottom:3px;font:500 11px/1.2 var(--mono);color:var(--soft)}
 .passos .pt>span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font:500 13px/1.3 var(--sans)}
 @media (max-width:760px){.passos{position:static}}
+
+/* palavras-chave (decisão 223): só contorno em repouso; preenchem com a cor de destaque no mouse, no foco e quando o nó está aceso no mapa */
+.chip.tag{font:500 14px/1 var(--sans);padding:8px 14px;background:none;border:1px solid var(--rule-solid);color:var(--ink);transition:background-color .15s,border-color .15s,color .15s}
+.chip.tag.hot,.chip.tag:focus-visible{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+@media (hover:hover){.chip.tag:hover{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}}

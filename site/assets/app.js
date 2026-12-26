@@ -966,7 +966,7 @@ const li = (id, meta = '', extra = '') => {
   const n = byId.get(id); if (!n) return '';
   return `<button class="li${extra}" data-go="${esc(id)}" style="--dot:${cssDot(n)}"><span class="d"></span><span>${n.type === 'command' || n.type === 'skill' || n.type === 'script' ? `<code>${esc(n.label)}</code>` : partes(n.label)[1] ? `<b>${esc(partes(n.label)[0])}</b> ${esc(partes(n.label)[1])}` : esc(n.label)}</span>${meta ? `<span class="m">${meta}</span>` : ''}</button>`;
 };
-const chip = id => { const n = byId.get(id); return n ? `<button class="chip${n.type === 'tag' ? ' tag' : ''}" data-go="${esc(id)}" style="--dot:${cssDot(n)}"><span class="d"></span>${n.type === 'tag' ? '#' : ''}${esc(n.label)}</button>` : ''; };
+const chip = id => { const n = byId.get(id); return n ? `<button class="chip${n.type === 'tag' ? ' tag' : ''}" data-go="${esc(id)}" style="--dot:${cssDot(n)}">${n.type === 'tag' ? '' : '<span class="d"></span>'}${esc(n.label)}</button>` : ''; };
 const group = (title, body, count) => body ? `<div class="grp"><h3>${title}${count != null ? `<span>${count}</span>` : ''}</h3>${body}</div>` : '';
 const listOf = (ids, meta, max = 14) => {
   if (!ids.length) return '';
@@ -1066,7 +1066,7 @@ const ondeVale = n => { const [uf, cid] = (n.jurisdicao || '').split('/'); retur
 function fichaHead(n) {
   const em = byId.get(n.em);
   const row = (k, v) => v ? `<tr><th>${k}</th><td>${v}</td></tr>` : '';
-  const tags = (n.temas || []).map(t => `<button class="chip tag" data-go="tag:${esc(t)}" style="--dot:var(--c-tag)">#${esc(byId.get('tag:' + t)?.label || t)}</button>`).join(' ');
+  const tags = (n.temas || []).map(t => `<button class="chip tag" data-go="tag:${esc(t)}" style="--dot:var(--c-tag)">${esc(byId.get('tag:' + t)?.label || t)}</button>`).join(' ');
   return (n.capa ? `<img class="ficha-capa" src="${esc(n.capa)}" alt="Capa do documento: ${esc(n.label)}">` : '') +
     selosDe(n) +
     `<h1>${esc(n.label)}</h1>` +
