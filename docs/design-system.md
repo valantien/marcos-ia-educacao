@@ -102,7 +102,8 @@ Regra: nunca duas cores no mesmo link.
 - **Linhas:** finas e sempre curvas, com degradê. Opacidade em repouso: 50% entre marcos relacionados, 25% entre esfera, emissor e marco, 15% nas palavras-chave.
 - **Mouse sobre um nó:** os vizinhos diretos deslizam 32% do caminho até ele (1,2 s para ir, 1,8 s para voltar), os fios dele acendem e o resto recua.
 - **Movimento:** o mapa abre florescendo do centro; os nós flutuam de leve, dão um pulinho com o mouse e soltam uma onda no clique.
-- **Painel:** Anterior e Próximo, com a contagem, no fim do painel (fixos embaixo no computador).
+- **Painel** (decisão 222): Anterior e Próximo no rodapé, em duas metades com setas, sem contagem (fixos embaixo no computador). Resumo de até 220 letras, com "Ler mais" que abre no lugar. Listas de documentos em 14 px, número da norma em negrito, no máximo duas linhas. "Copiar citação" e "Copiar link" (no celular, "Compartilhar") são botões discretos, abaixo de "Ler a ficha".
+- **Palavras-chave** (decisão 223): só contorno em repouso, sem "#" nem bolinha; com o mouse, preenchem com a cor de destaque.
 
 ## Já testado e recusado
 
