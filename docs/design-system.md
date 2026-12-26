@@ -94,19 +94,21 @@ Regra: nunca duas cores no mesmo link.
 ## Mapa 3D
 
 - **Centro (o acervo):** icosaedro facetado girando devagar, com aura e brilho que respira.
-- **Palavras-chave:** tetraedros pequenos girando.
-- **Esferas:** em constelação em volta do centro, com rótulo em caixa alta (18 px, negrito, sem bullet redundante) e tamanho maior que todos os demais níveis abaixo.
-- **Hierarquia visual (decisão 194):** escada de tamanhos sem inversão — Centro > Esferas > Coleções > Emissores (rótulo menor em 12 px, sem negrito, com teto abaixo das Esferas) > Marcos (100% opacos) > Referências (~60% do tamanho de um marco, 68% de opacidade) e Palavras-chave (com teto de tamanho, 72% de opacidade).
-- **Aura:** só nos grandes agrupadores (centro, esferas e coleções), nunca nos emissores nem nos marcos.
-- **Tooltip (dica flutuante):** sempre na frente dos rótulos do grafo (`z-index: 35`), distinguindo `MARCO` e `REFERÊNCIA`.
-- **Linhas:** retas, com degradê.
+- **Nós (decisão 220):** meio-termo entre 2D e 3D. Esferas, emissores e marcos são bolinhas; palavras-chave são tetraedros; páginas do projeto são octaedros. Cor quase chapada, sombra suave de um lado só (mais leve no modo claro) e textura de papel; sem ponto de brilho.
+- **Posição:** nuvem redonda, com lugar fixo para cada nó. Quem tem mais ligações fica mais perto do centro. As 5 esferas têm lugares calculados para não se encostarem enquanto o mapa gira.
+- **Tamanhos:** as esferas são maiores que os demais nós e mantêm a cor cheia mesmo no fundo. Os outros crescem com o número de ligações.
+- **Aura:** só no centro, nas esferas e nas coleções, nunca nos emissores nem nos marcos.
+- **Nomes:** acima do nó, em JetBrains Mono, maiúsculas. Não há dica flutuante com o mouse.
+- **Linhas:** finas e sempre curvas, com degradê. Opacidade em repouso: 50% entre marcos relacionados, 25% entre esfera, emissor e marco, 15% nas palavras-chave.
+- **Mouse sobre um nó:** os vizinhos diretos deslizam 32% do caminho até ele (1,2 s para ir, 1,8 s para voltar), os fios dele acendem e o resto recua.
 - **Movimento:** o mapa abre florescendo do centro; os nós flutuam de leve, dão um pulinho com o mouse e soltam uma onda no clique.
+- **Painel:** Anterior e Próximo, com a contagem, no fim do painel (fixos embaixo no computador).
 
 ## Já testado e recusado
 
 Não refazer sem o maintainer pedir.
 
-- **Mapa:** paleta nova das esferas, linhas em arco, anéis girando no centro, aura nos marcos, marcos maiores com anel do selo, bolhas foscas, rótulos que somem ao se encostar.
+- **Mapa:** paleta nova das esferas, anéis girando no centro, aura nos marcos, marcos maiores com anel do selo, bolhas foscas, bolinhas chapadas (2D), bolinhas com ponto de brilho, destaque de "pais e filhos" (muito ruído).
 - **Visual geral:** painéis de vidro com neon; versões "v7 moderno" e "v8 acadêmico" (só trocavam as cores).
 - **Ícones:** Phosphor e Solar (voltou o Lucide).
 - **Animação:** a da legenda do mapa.

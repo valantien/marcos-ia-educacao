@@ -97,6 +97,7 @@ try {
 }
 const scene = graph.scene();
 const camera = graph.camera();
+camera.fov = 28; camera.updateProjectionMatrix(); // lente mais longa: as bolinhas ficam redondas até na borda
 const controls = graph.controls();
 const renderer = graph.renderer();
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
@@ -107,6 +108,13 @@ const ANCHOR = {
   int: [-.92, .32, .2], fed: [.9, .3, -.1], est: [.5, -.8, .42], mun: [-.5, -.8, -.3], ent: [-.1, .1, .95],
   tag: [0, .95, .2], proj: [.5, .15, -.6],
 };
+// lugares calculados para as 5 esferas nunca se encostarem na tela enquanto o mapa gira: [distância do centro, altura, lado em graus]
+const LUGAR5 = { int: [224, .95, 59], fed: [167, .52, 51], est: [225, -.7, 312], mun: [225, -.71, 66], ent: [214, -.76, 188] };
+for (const [g, [, y, lon]] of Object.entries(LUGAR5)) {
+  const h = Math.sqrt(1 - y * y), a = lon * Math.PI / 180;
+  ANCHOR[g] = [h * Math.cos(a), y, h * Math.sin(a)];
+}
+ANCHOR.tag = [-.8, .35, -.5];
 for (const n of nodes) {
   const a = ANCHOR[n.group] || [0, 0, 0];
   const j = () => (Math.random() - .5) * 8;
@@ -116,6 +124,35 @@ for (const n of nodes) {
     + (n.type === 'marco' || n.type === 'tag' || n.type === 'doc' ? Math.random() * 700 : Math.random() * 200);
 }
 const home = byId.get('root');
+{
+  // nuvem redonda: cada nó repousa num lugar fixo; quem tem mais ligações fica mais perto do centro
+  const RN = 250, livres = nodes.filter(n => n !== home);
+  const ordem = [...livres].sort((a, b) => nbr.get(b.id).size - nbr.get(a.id).size);
+  ordem.forEach((n, i) => { n._alvo = RN * (.36 + .64 * Math.cbrt((i + 1) / ordem.length)); });
+  let semente = 7; const rnd = () => (semente = (semente * 16807) % 2147483647) / 2147483647 - .5;
+  for (const n of livres) {
+    const a = ANCHOR[n.group] || [0, 0, 0];
+    const v = [a[0] + rnd() * 1.5, a[1] + rnd() * 1.5, a[2] + rnd() * 1.5], m = Math.hypot(...v) || 1;
+    [n.x, n.y, n.z] = v.map(c => c / m * n._alvo);
+    if (n.type === 'esfera') [n.x, n.y, n.z] = a.map(c => c * (LUGAR5[n.group] || [215])[0]);
+  }
+  for (let k = 0; k < 160; k++) {
+    for (const n of livres) {
+      if (n.type === 'esfera') continue;
+      let x = 0, y = 0, z = 0;
+      for (const o of livres) {
+        if (o === n) continue;
+        const dx = n.x - o.x, dy = n.y - o.y, dz = n.z - o.z, q = dx * dx + dy * dy + dz * dz + 40;
+        if (q < 16000) { const f = 420 / q / Math.sqrt(q) * (o.type === 'esfera' ? 70 : 16); x += dx * f; y += dy * f; z += dz * f; }
+      }
+      const pas = Math.min(1, 7 / (Math.hypot(x, y, z) || 1));
+      n.x += x * pas; n.y += y * pas; n.z += z * pas;
+      const m = Math.hypot(n.x, n.y, n.z) || 1, e = 1 + (n._alvo / m - 1) * .35;
+      n.x *= e; n.y *= e; n.z *= e;
+    }
+  }
+  for (const n of livres) { n.fx = n.x; n.fy = n.y; n.fz = n.z; n._base = [n.x, n.y, n.z]; n._d = [0, 0, 0]; }
+}
 home.fx = 0; home.fy = 0; home.fz = 0;
 
 const GEO = {
@@ -133,11 +170,14 @@ const coreK = n => n.type === 'root' ? 1.15 : n.type === 'tag' ? .9 : n.type ===
 // no modo claro, bolha translúcida sobre o creme fica acinzentada: lá elas são mais cheias, com mais cor própria e menos névoa
 const LIGHT = () => document.documentElement.dataset.theme === 'light';
 let cheia = false;
-const maxO = n => n.type === 'tag' ? (cheia ? .9 : .72) : n.type === 'doc' ? (cheia ? .95 : .8) : (n.type === 'marco' && n.referencia) ? (cheia ? .86 : .68) : 1;
+const maxO = () => 1;
 const brilho = n => n.status === 'revogado' ? .05 : cheia ? .42 : n.type === 'root' ? .22 : .14;
 // Escada de tamanhos (teste 21/12/2026): Centro > Esferas > Coleções > Emissores > Marcos > Referências e Palavras-chave
 function nodeRadius(n) {
   if (n.type === 'root') return 14.5;
+  if (n.type === 'esfera') return 10.5;
+  const lig = Math.sqrt(nbr.get(n.id).size);
+  return n.type === 'tag' ? 2.4 + Math.min(3.4, lig * .62) : n.type === 'marco' || n.type === 'doc' ? 3.4 + Math.min(4.6, lig * 1.05) : 5.4 + Math.min(6, lig * 1.15);
   if (n.type === 'esfera') return 11.5;
   if (n.type === 'colecao') return 9.0;
   if (n.type === 'emissor') {
@@ -177,13 +217,31 @@ const rimMaterial = color => new THREE.ShaderMaterial({
   transparent: true, depthWrite: false,
 });
 
+// meio-termo entre 2D e 3D (decisão 220): cor quase chapada, sombra suave de um lado só e granulado de papel; sem ponto de brilho
+const SOMBRA = { value: .6 }; // quanto da cor sobra no lado escuro; no modo claro a sombra é mais leve (ajustaClaro)
+function suaveMaterial(c, n, facetado) {
+  const m = new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: n._o });
+  m.customProgramCacheKey = () => 'suave' + facetado;
+  m.onBeforeCompile = sh => {
+    sh.uniforms.sombra = SOMBRA;
+    sh.vertexShader = 'varying vec3 vNs; varying vec3 vPs;\n' + sh.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>
+      vNs = normalMatrix * normal; vPs = (modelViewMatrix * vec4(position, 1.)).xyz;`);
+    sh.fragmentShader = 'uniform float sombra; varying vec3 vNs; varying vec3 vPs;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+      vec3 ns = normalize(${facetado ? 'cross(dFdx(vPs), dFdy(vPs))' : 'vNs'});
+      float luz = smoothstep(-.35, .95, dot(ns, normalize(vec3(-.5, .62, .6))));
+      diffuseColor.rgb *= mix(sombra, 1.04, luz);`).replace('#include <dithering_fragment>', `#include <dithering_fragment>
+      float gr = fract(sin(dot(floor(gl_FragCoord.xy), vec2(12.9898, 78.233))) * 43758.5453);
+      gl_FragColor.rgb *= 1. - gr * mix(.12, .07, step(.7, sombra));`);
+  };
+  return m;
+}
 function makeNode(n) {
   const g = new THREE.Group();
   const r = nodeRadius(n);
   const geo = n.type === 'root' ? GEO.gem : n.type === 'tag' ? GEO.tet : TOOLISH.has(n.type) ? GEO.oct : GEO.sphere;
   const c = new THREE.Color(dotOf(n));
-  const mat = new THREE.MeshStandardMaterial({
-    color: c, emissive: c.clone(), emissiveIntensity: n.type === 'root' ? .22 : .14, roughness: .32, metalness: 0,
+  const mat = n.type !== 'root' ? suaveMaterial(c, n, geo !== GEO.sphere) : new THREE.MeshStandardMaterial({
+    color: c, emissive: c.clone(), emissiveIntensity: .22, roughness: .32, metalness: 0,
     transparent: true, opacity: n._o, flatShading: geo !== GEO.sphere,
   });
   if (n.status === 'revogado') { mat.wireframe = true; mat.emissiveIntensity = .05; } // marco revogado vazado (decisão 149)
@@ -198,6 +256,7 @@ function makeNode(n) {
     n._halo = halo;
   }
   g.add(core);
+  if (n.type === 'esfera') mat.fog = false; // sempre na cor cheia, mesmo no fundo da nuvem
   n._core = core; n._r = r; n._shell = null;
   if (SHELLED.has(n.type)) {
     const shell = new THREE.Mesh(GEO.shell, rimMaterial(dotOf(n)));
@@ -209,22 +268,13 @@ function makeNode(n) {
   return g;
 }
 
-const tooltip = n => {
-  const em = n.em ? byId.get(n.em) : null;
-  const ctx = em ? ` · ${em.label} · ${n.ano}` : n.sub ? ` · ${n.sub}` : '';
-  const tipo = (n.type === 'marco' && n.referencia) ? 'Referência' : TYPE[n.type];
-  return `<span class="tt-k" style="--dot:${cssDot(n)}">${tipo}${esc(ctx)}</span>` +
-    `<span class="tt-t">${esc(n.label)}</span>` +
-    (n.desc && n.type !== 'root' ? `<span class="tt-d">${esc(clip(n.desc, 120))}</span>` : '');
-};
-
 graph
   .backgroundColor('rgba(0,0,0,0)')
   .showNavInfo(false)
   .nodeId('id')
   .nodeVal('val')
   .nodeThreeObject(makeNode)
-  .nodeLabel(n => isMobile() ? '' : tooltip(n))
+  .nodeLabel(() => '') // o nome aparece no próprio mapa
   .linkVisibility(false)
   .enableNodeDrag(false)
   .warmupTicks(REDUCED ? 110 : 6)
@@ -286,19 +336,28 @@ controls.autoRotateSpeed = .3;
 // One draw call for every edge, with per-vertex colour and alpha so each edge
 // can fade on its own; a second, thicker layer for the edges of the selection.
 const VL = links.filter(l => !l.hidden);
-for (const l of VL) { l._S = byId.get(l.s); l._T = byId.get(l.t); l._a = 0; l._at = 0; }
-const KIND_A = { contains: .3, link: .3, related: .55, tag: .14 };
+const REPOUSO = .18; // curva de todos os fios em repouso; o mouse não muda a curva, só acende e puxa
+for (const l of VL) { l._S = byId.get(l.s); l._T = byId.get(l.t); l._a = 0; l._at = 0; l._bv = 0; l._var = .75 + Math.random() * .5; l._b = REPOUSO * l._var; l._lado = Math.random() < .5 ? -1 : 1; }
+const KIND_A = { contains: .3125, link: .3125, related: .625, tag: .1875 }; // fios em repouso: vezes .8 do material = 25%, 50% e 15% (decisão 220)
 // each edge is a soft arc of SEG pieces, coloured from one end to the other
-const SEG = 14;
-const BEND = { contains: 0, link: 0, related: 0, tag: 0 };  // straight edges (maintainer, 2026-11-18)
+const SEG = 28;
+const CURVA = .27; // quanto o fio se afasta da reta quando o nó está aberto
+const FORA = new THREE.Vector3(), LADO = new THREE.Vector3();
 const CTRL = new THREE.Vector3(), UP = new THREE.Vector3(0, 1, 0), D_ = new THREE.Vector3();
 function ctrlOf(l) {
   const a = l._S, b = l._T;
   D_.set(b.x - a.x, b.y - a.y, b.z - a.z);
   const len = D_.length() || 1;
   CTRL.set((a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2);
-  const side = D_.clone().cross(Math.abs(D_.y / len) > .9 ? D_.set(1, 0, 0) : UP).normalize();
-  return CTRL.addScaledVector(side, len * (BEND[l.kind] ?? 0));
+  // o arco se abre para fora da nuvem; um leve desvio lateral evita que algum fio pareça reto
+  const b0 = l._b || 0;
+  if (!b0) return CTRL;
+  const dir = D_.divideScalar(len), fora = FORA.copy(CTRL);
+  fora.addScaledVector(dir, -fora.dot(dir));
+  const lado = LADO.crossVectors(dir, UP);
+  if (fora.length() < 1) fora.copy(lado);
+  fora.normalize().addScaledVector(lado.normalize(), .35 * (l._lado || 1)).normalize();
+  return CTRL.addScaledVector(fora, len * b0);
 }
 function arcAt(l, k, c, out, o) {
   const a = l._S, b = l._T, u = 1 - k;
@@ -322,7 +381,7 @@ const MIDA = new Float32Array(SEG + 1).map((_, s) => 1 - .45 * Math.sin(Math.PI 
 const lgeo = new THREE.BufferGeometry();
 lgeo.setAttribute('position', new THREE.BufferAttribute(lpos, 3).setUsage(THREE.DynamicDrawUsage));
 lgeo.setAttribute('color', new THREE.BufferAttribute(lcol, 4).setUsage(THREE.DynamicDrawUsage));
-const lineMesh = new THREE.LineSegments(lgeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 1.7, depthWrite: false, fog: true })); // 1.7 = linhas fortes nos dois modos (decisões 217 e 218)
+const lineMesh = new THREE.LineSegments(lgeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: .8, depthWrite: false, fog: true }));
 lineMesh.frustumCulled = false;
 lineMesh.renderOrder = -1;
 scene.add(lineMesh);
@@ -343,7 +402,7 @@ function updateLinkPositions() {
 
 const hl = {
   list: [], o: 0, ot: 0,
-  mat: new LineMaterial({ linewidth: 2.4, vertexColors: true, transparent: true, opacity: 0, depthWrite: false, worldUnits: false }),
+  mat: new LineMaterial({ linewidth: 1.1, vertexColors: true, transparent: true, opacity: 0, depthWrite: false, worldUnits: false }),
 };
 hl.mesh = new LineSegments2(new LineSegmentsGeometry(), hl.mat);
 hl.mesh.frustumCulled = false;
@@ -396,7 +455,9 @@ const dotTex = (() => {
   x.fillStyle = g; x.fillRect(0, 0, 64, 64);
   return new THREE.CanvasTexture(c);
 })();
-const pmat = new THREE.PointsMaterial({ size: 6.5, sizeAttenuation: false, map: dotTex, vertexColors: true, transparent: true, depthWrite: false, opacity: 0 });
+const pmat = new THREE.PointsMaterial({ size: 4.6, sizeAttenuation: false, map: dotTex, vertexColors: true, transparent: true, depthWrite: false, opacity: 0 });
+pgeo.setAttribute('tam', new THREE.BufferAttribute(new Float32Array(PMAX).map(() => .75 + Math.random() * 1.1), 1));
+pmat.onBeforeCompile = sh => { sh.vertexShader = 'attribute float tam;\n' + sh.vertexShader.replace('gl_PointSize = size;', 'gl_PointSize = size * tam;'); };
 const points = new THREE.Points(pgeo, pmat);
 points.frustumCulled = false;
 points.renderOrder = 3;
@@ -404,14 +465,14 @@ scene.add(points);
 let particles = [];
 function buildParticles() {
   particles = [];
-  if (REDUCED || !S.sel) { pgeo.setDrawRange(0, 0); return; }
+  if (REDUCED || !(S.sel || S.preview)) { pgeo.setDrawRange(0, 0); return; }
   for (const l of hl.list) {
-    const out = l._S === S.sel;
+    const out = S.preview && (l._S === S.preview || l._T === S.preview) ? l._S === S.preview : l._S === S.sel;
     const far = out ? l._T : l._S;
-    const c = new THREE.Color(dotOf(far)).lerp(new THREE.Color('#ffffff'), .12);
-    const k = l.kind === 'contains' ? 2 : 3;
+    const c = new THREE.Color(dotOf(far)).lerp(new THREE.Color(LIGHT() ? '#2A1220' : '#ffffff'), .75);
+    const k = 4;
     for (let j = 0; j < k && particles.length < PMAX; j++) {
-      particles.push({ l, out, ph: j / k + Math.random() * .25, sp: .28 + Math.random() * .14 });
+      particles.push({ l, out, ph: Math.random(), sp: .1 + Math.random() * .16 });
       pcol.set([c.r, c.g, c.b], (particles.length - 1) * 3);
     }
   }
@@ -428,6 +489,31 @@ function updateParticles(t) {
 }
 
 // ------------------------------------------------------------------ highlight
+// ao passar o mouse, os vizinhos deslizam em direção ao nó, como puxados por um ímã, e voltam quando o mouse sai
+const PUXA = .32;
+let antes = 0, mexendo = false;
+function ima(now) {
+  const dt = Math.min(60, now - antes); antes = now; mexendo = false;
+  const P = S.preview, Q = S.sel;
+  const vP = P && nbr.get(P.id), vQ = Q && nbr.get(Q.id);
+  for (const n of nodes) {
+    if (!n._base) continue;
+    // o nó apontado fica parado onde está, para não fugir do mouse
+    if (n === P || n === Q) continue;
+    const c = vP && vP.has(n.id) ? P : vQ && vQ.has(n.id) ? Q : null;
+    const cp = c && [c.x, c.y, c.z], k = REDUCED ? 1 : 1 - Math.exp(-dt / (c ? 400 : 600));
+    let anda = 0;
+    for (let i = 0; i < 3; i++) {
+      const alvo = c && !REDUCED ? (cp[i] - n._base[i]) * PUXA : 0, dif = alvo - n._d[i];
+      n._d[i] += dif * k; anda += Math.abs(dif);
+    }
+    if (anda < .02) continue;
+    mexendo = true;
+    n.x = n.fx = n._base[0] + n._d[0]; n.y = n.fy = n._base[1] + n._d[1]; n.z = n.fz = n._base[2] + n._d[2];
+    if (n.__threeObj) n.__threeObj.position.set(n.x, n.y, n.z);
+  }
+}
+const fiosDe = () => VL.filter(l => [S.sel, S.preview].some(n => n && (l._S === n || l._T === n)) && visible(l._S) && visible(l._T));
 function focusSetOf(n) {
   const s = new Set([n.id]);
   for (const id of nbr.get(n.id)) if (visible(byId.get(id))) s.add(id);
@@ -440,6 +526,7 @@ function retarget() {
   for (const n of nodes) {
     let o = visible(n) && now >= n._appear ? 1 : 0;
     if (o && F && !F.has(n.id)) o = P && (n === P || PN.has(n.id)) ? .55 : .12;
+    if (o && !F && P && n !== P && !PN.has(n.id)) o = .26; // o resto recua
     n._ot = o;
     n._st = n === S.sel ? 1.45 : n === P ? 1.3 : 1;
   }
@@ -450,6 +537,7 @@ function retarget() {
       a = l._S === S.sel || l._T === S.sel ? .55 : F.has(l.s) && F.has(l.t) ? .16 : .025;
     }
     if (on && P && (l._S === P || l._T === P)) a = Math.max(a, .7);
+    if (on && !F && P) a = l._S === P || l._T === P ? .5 : .03;
     l._at = a;
   }
 }
@@ -467,6 +555,7 @@ function labelSet() {
     [...S.focus].map(id => byId.get(id)).sort((a, b) => b.val - a.val).slice(0, 70).forEach(n => want.add(n));
   }
   if (S.preview && visible(S.preview)) want.add(S.preview);
+  if (S.preview) [...nbr.get(S.preview.id)].map(id => byId.get(id)).filter(visible).sort((a, b) => b.val - a.val).slice(0, 16).forEach(n => want.add(n));
   return want;
 }
 function labelHTML(n) {
@@ -521,23 +610,26 @@ scene.onBeforeRender = () => {
     const p = project(n);
     const d = cam.distanceTo(V.set(n.x, n.y, n.z));
     const depth = clamp(1 - (d - scene.fog.near) / (scene.fog.far - scene.fog.near), .12, 1);
-    let o = n._o * (p.front ? 1 : 0) * (n === S.sel ? 1 : depth);
+    let o = n._o * (p.front ? 1 : 0) * (n === S.sel || n === S.preview || n.type === 'esfera' ? 1 : depth) * (S.preview && n._o < .6 ? .55 : 1);
+    if (S.focus && !S.focus.has(n.id) && n !== S.preview) o = 0;
     if (n.type === 'marco' || n.type === 'tag' || TOOLISH.has(n.type)) o *= S.focus ? 1 : .9;
-    const off = pxRadius(n, d) + (n.type === 'root' ? 10 : 4);
+    const esc3 = clamp((S.focus ? 640 : 1500) / d, .7, 1.35);
+    const off = -pxRadius(n, d) - 7 - el._h * (1 + esc3) / 2; // nome acima do nó
     const x0 = p.x - el._w / 2, y0 = p.y + off;
     if (o > .05) {
       const hit = placed.some(r => x0 < r[2] && x0 + el._w > r[0] && y0 < r[3] && y0 + el._h > r[1]);
-      if (hit) o *= el._p >= 8 ? 1 : .12;
+      if (hit) o *= el._p >= 8 ? 1 : 0;
       else placed.push([x0 - 4, y0 - 1, x0 + el._w + 4, y0 + el._h + 1]);
     }
     el.style.opacity = o.toFixed(3);
     el.style.visibility = o < .03 ? 'hidden' : 'visible';
-    el.style.transform = `translate3d(${p.x.toFixed(1)}px,${(p.y + off).toFixed(1)}px,0) translateX(-50%)`;
+    el.style.transform = `translate3d(${p.x.toFixed(1)}px,${(p.y + off).toFixed(1)}px,0) translateX(-50%) scale(${esc3.toFixed(3)})`;
     el.style.zIndex = n === S.sel ? 5 : n.type === 'esfera' || n.type === 'colecao' ? 3 : 1;
   }
-  if (S.sel && S.mode !== 'overview') {
-    const p = project(S.sel), d = cam.distanceTo(V.set(S.sel.x, S.sel.y, S.sel.z));
-    const size = pxRadius(S.sel, d) * 2 + 14;
+  const comAnel = S.mode !== 'overview' ? S.sel : S.preview;
+  if (comAnel) {
+    const p = project(comAnel), d = cam.distanceTo(V.set(comAnel.x, comAnel.y, comAnel.z));
+    const size = pxRadius(comAnel, d) * 2 + 14;
     ring.style.transform = `translate3d(${p.x}px,${p.y}px,0)`;
     ring.style.width = ring.style.height = size + 'px';
     ring.classList.toggle('on', p.front);
@@ -572,7 +664,7 @@ function targetOffset() {
 // dá zoom, a posição fica como está, até a próxima volta à página inicial.
 let midY = 0, midHeld = false;
 function overviewY() {
-  if (S.mode !== 'overview' || midHeld) return midY;
+  if (S.mode !== 'overview' || midHeld || S.preview || mexendo) return midY;
   let top = Infinity, base = -Infinity;
   for (const n of nodes) {
     if (n.x === undefined || !visible(n)) continue;
@@ -642,13 +734,13 @@ function homeCenter() {
 function homeDistance() {
   const c = homeCenter();
   const d = nodes.filter(n => visible(n) && n.x !== undefined).map(n => Math.hypot(n.x - c.x, n.y - c.y, n.z - c.z)).sort((a, b) => a - b);
-  return clamp(fitDistance(d[Math.floor(d.length * .97)] || 300) * (cheio && !isMobile() ? .82 : 1), 300, 2400); // em tela cheia o mapa chega mais perto das bordas
+  return clamp(fitDistance(d[Math.floor(d.length * .97)] || 300) * (cheio && !isMobile() ? .82 : 1.12), 300, 2400); // em tela cheia o mapa chega mais perto das bordas
 }
 function focusDistance(n) {
   const d = [...(S.focus || [])].filter(id => id !== n.id).map(id => { const m = byId.get(id); return Math.hypot(m.x - n.x, m.y - n.y, m.z - n.z); }).sort((a, b) => a - b);
   // frame most of the neighbourhood; one far-flung neighbour should not push the camera away
   const r = d.length ? Math.min(d[Math.floor((d.length - 1) * .85)], d[Math.floor((d.length - 1) / 2)] * 2.2) : n._r * 6;
-  return clamp(fitDistance(r) * 1.1, n._r * 9, 1600);
+  return clamp(fitDistance(r) * 1.12, n._r * 20, 1100);
 }
 let spinTimer = 0;
 function resumeSpin() {
@@ -670,7 +762,16 @@ function frame(now) {
     if (!home._core) return;
     booted = true; S.t0 = now; retarget(); refreshLabels(); route();
   }
+  ima(now);
   stepFlight(now);
+  for (const l of VL) {
+    // mola: o fio se curva, passa um pouco do ponto e assenta curvo
+    const alvo = S.sel && (l._S === S.sel || l._T === S.sel) ? CURVA * l._var : REPOUSO * l._var;
+    if (l._b === alvo && !l._bv) continue;
+    if (REDUCED) { l._b = alvo; continue; }
+    l._bv = (l._bv + (alvo - l._b) * .014) * .9; l._b += l._bv;
+    if (Math.abs(l._b - alvo) < .001 && Math.abs(l._bv) < .0005) { l._b = alvo; l._bv = 0; }
+  }
   const t = now - S.t0;
   if (t < 2600 && now - lastIntro > 80) { retarget(); lastIntro = now; }
   for (const n of nodes) {
@@ -719,11 +820,11 @@ function frame(now) {
   }
   if (lchg) lgeo.attributes.color.needsUpdate = true;
   hl.o = lerp(hl.o, hl.ot, .07); hl.mat.opacity = hl.o; pmat.opacity = hl.o;
-  if (now - lastLinks > 32 || flight) { updateLinkPositions(); lastLinks = now; }
+  if (now - lastLinks > 32 || flight || S.sel || S.preview || mexendo) { updateLinkPositions(); lastLinks = now; }
   if (particles.length) updateParticles(now);
   updateRipples(now);
   const dist = camera.position.distanceTo(controls.target);
-  scene.fog.near = dist * .95; scene.fog.far = dist * (cheia ? 6 : 3.4);
+  scene.fog.near = Math.max(dist * .5, dist - 230); scene.fog.far = dist + (S.focus ? 420 : 340);
   const to = targetOffset(); view.tx = to.x; view.ty = to.y;
   applyView(false);
 }
@@ -735,6 +836,9 @@ function setPreview(n, src) {
   if (!n && S.previewSrc && S.previewSrc !== src) return;
   S.preview = n; S.previewSrc = n ? src : null;
   retarget(); refreshLabels();
+  if (n || S.sel) buildHL(fiosDe());
+  hl.ot = n || S.sel ? 1 : 0;
+  if (n) controls.autoRotate = false; else resumeSpin();
   document.querySelectorAll('.li.hot,.chip.hot').forEach(el => el.classList.remove('hot'));
   if (n) document.querySelectorAll(`[data-go="${CSS.escape(n.id)}"]`).forEach(el => el.classList.add('hot'));
 }
@@ -804,13 +908,20 @@ function route() {
     return;
   }
   if (n !== prev) select(n);
-  if (r.mode === 'focus') renderInfo(n);
+  if (r.mode === 'focus') { renderInfo(n); info.insertAdjacentHTML('beforeend', passos(n)); }
   if (r.mode === 'read') renderReader(n);
   if (n !== prev || prevMode === 'boot') fly(n, () => focusDistance(n), { ms: prevMode === 'boot' ? 2600 : 1800, spin: prevMode === 'boot' ? 1.6 : 1.05 });
   else resumeSpin();
   document.title = n.label + ' · Marcos da IA na Educação';
 }
 addEventListener('hashchange', route);
+// anterior e próximo no painel, com a contagem
+function passos(n) {
+  const L = FLAT.map(id => byId.get(id)).filter(m => m && m.type === 'marco'), i = L.indexOf(n);
+  if (i < 0) return '';
+  const a = L[(i - 1 + L.length) % L.length], b = L[(i + 1) % L.length];
+  return `<div class="passos"><button data-go="${esc(a.id)}"><small>Anterior</small><span>${esc(clip(a.label, 34))}</span></button><b>${i + 1}<i> / ${L.length}</i></b><button data-go="${esc(b.id)}"><small>Próximo</small><span>${esc(clip(b.label, 34))}</span></button></div>`;
+}
 
 // ------------------------------------------------------------------ info panel
 const info = $('#info');
@@ -1217,6 +1328,7 @@ function paintThemeBtn() {
 }
 function ajustaClaro() {
   cheia = LIGHT();
+  SOMBRA.value = cheia ? .8 : .6;
   for (const n of nodes) if (n._core) n._core.material.emissiveIntensity = brilho(n);
 }
 ajustaClaro();
@@ -1225,7 +1337,7 @@ function recolor() {
   scene.fog.color.copy(PAPER);
   for (const n of nodes) {
     if (!n._core) continue;
-    n._core.material.color.set(dotOf(n)); n._core.material.emissive.set(dotOf(n));
+    n._core.material.color.set(dotOf(n)); n._core.material.emissive?.set(dotOf(n));
     if (n._halo) n._halo.material.color.set(dotOf(n));
     if (n._shell) n._shell.material.uniforms.color.value.set(dotOf(n));
   }

@@ -4,6 +4,12 @@ Histórico das decisões técnicas e de organização do acervo (site, scripts, 
 
 Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui decisão anterior).
 
+## 26/12/2026
+
+| # | Decisão | Tipo | Onde está detalhada |
+|---|---|---|---|
+| 220 | **Grafo novo da home, no meio-termo entre 2D e 3D:** nuvem redonda, com as 5 esferas em destaque e separadas; formas 3D com cor quase chapada, sombra suave e textura de papel, sem ponto de brilho; fios finos e sempre curvos (50% de opacidade entre marcos relacionados, 25% entre esfera, emissor e marco, 15% nas palavras-chave); ao passar o mouse, os vizinhos deslizam até o nó (1,2 s para ir, 1,8 s para voltar) e o resto recua; nomes acima dos nós, em maiúsculas; botões Anterior e Próximo no painel. A dica flutuante do mouse saiu. Substitui as linhas retas, as linhas fortes (217 e 218) e a transparência das referências (194 e 217). Testados e recusados: bolinhas chapadas, bolinhas com brilho e o destaque de "pais e filhos" (muito ruído). | MUDOU | `site/assets/app.js`, `site/assets/app.css`, `docs/design-system.md` |
+
 ## 23/12/2026
 
 | # | Decisão | Tipo | Onde está detalhada |
