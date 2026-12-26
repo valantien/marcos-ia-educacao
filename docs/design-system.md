@@ -98,7 +98,7 @@ Regra: nunca duas cores no mesmo link.
 - **Posição:** nuvem redonda, com lugar fixo para cada nó. Quem tem mais ligações fica mais perto do centro. As 5 esferas têm lugares calculados para não se encostarem enquanto o mapa gira.
 - **Tamanhos:** as esferas são maiores que os demais nós e mantêm a cor cheia mesmo no fundo. Os outros crescem com o número de ligações.
 - **Aura:** só no centro, nas esferas e nas coleções, nunca nos emissores nem nos marcos.
-- **Nomes:** acima do nó, em JetBrains Mono, maiúsculas. Não há dica flutuante com o mouse.
+- **Nomes:** acima do nó, em JetBrains Mono, maiúsculas. No mapa inteiro, toda bolha tem nome (decisão 225): documentos, palavras-chave e páginas usam nome curto (até 25 letras), pequeno, forte na frente e quase apagado no fundo. Não há dica flutuante com o mouse.
 - **Linhas:** finas e sempre curvas, com degradê. Opacidade em repouso: 50% entre marcos relacionados, 25% entre esfera, emissor e marco, 15% nas palavras-chave.
 - **Mouse sobre um nó:** os vizinhos diretos deslizam 32% do caminho até ele (1,2 s para ir, 1,8 s para voltar), os fios dele acendem e o resto recua.
 - **Movimento:** o mapa abre florescendo do centro; os nós flutuam de leve, dão um pulinho com o mouse e soltam uma onda no clique.
