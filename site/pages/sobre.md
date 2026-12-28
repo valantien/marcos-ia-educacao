@@ -53,6 +53,10 @@ Professores selecionam, leem, resumem e conferem cada documento. Ferramentas aut
 
 O acervo segue princípios de ciência aberta e dados abertos: professores escrevem e conferem as fichas em texto simples, e o projeto publica os dados em formatos abertos validados automaticamente, prontos para reuso por pessoas, universidades e assistentes de IA. As decisões conceituais e as próximas etapas planejadas (incluindo futuros padrões internacionais de documentação e educação) estão registradas em [`docs/roadmap.md`](../../docs/roadmap.md).
 
+## Documento-base do projeto
+
+O [**Documento-base**](https://doi.org/10.5281/zenodo.25697666) explica por que o acervo existe, em que ideias ele se apoia e como a curadoria funciona. É de autoria do Prof. Me. Krysamon Cavalcante e foi revisado pelo GT. A versão 3.3 (dezembro de 2026) está no Zenodo, em PDF e com acesso aberto.
+
 ## Quem faz
 
 É um projeto coletivo dos professores do **GT Formação de Professores em IA** (TEIA 3), do **Colégio Brasileiro de Altos Estudos da UFRJ (CBAE/UFRJ)**. Veja [Quem faz](quem-faz.md).

@@ -31,6 +31,10 @@ Cada documento é uma ficha em Markdown, com cabeçalho de dados, resumo, trecho
 | [log-tecnico.md](docs/log-tecnico.md) | o registro técnico: decisões numeradas sobre site, scripts, pastas e regras |
 | [log-curadoria.md](docs/log-curadoria.md) | o registro dos fatos sobre os marcos (revogações, links, selos) |
 
+## Documento-base do projeto
+
+O [Documento-base](https://doi.org/10.5281/zenodo.25697666) explica por que o acervo existe, em que ideias ele se apoia e como a curadoria funciona. É de autoria do Prof. Me. Krysamon Cavalcante e foi revisado pelo GT. A versão 3.3 (dezembro de 2026) está no Zenodo, em PDF e com acesso aberto: [10.5281/zenodo.25697666](https://doi.org/10.5281/zenodo.25697666).
+
 ## Organização
 
 ```

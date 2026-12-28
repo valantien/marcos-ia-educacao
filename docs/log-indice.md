@@ -1,6 +1,6 @@
 # Índice do acervo
 
-Gerado por `scripts/indice.py` em 2026-12-26. Não editar à mão.
+Gerado por `scripts/indice.py` em 2026-12-27. Não editar à mão.
 
 Total: **47** marcos e **59** documentos de referência.
 

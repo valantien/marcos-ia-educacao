@@ -4,6 +4,12 @@ Histórico das decisões técnicas e de organização do acervo (site, scripts, 
 
 Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui decisão anterior).
 
+## 27/12/2026
+
+| # | Decisão | Tipo | Onde está detalhada |
+|---|---|---|---|
+| 229 | **Link para o Documento-base:** o README e a página Sobre passam a apontar para o Documento-base do projeto (versão 3.3), publicado no Zenodo com DOI. | NOVO | `README.md`, `site/pages/sobre.md` |
+
 ## 26/12/2026
 
 | # | Decisão | Tipo | Onde está detalhada |
