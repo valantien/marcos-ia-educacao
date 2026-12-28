@@ -339,6 +339,17 @@ def main():
         f.write("window.MIE_PAGES=" + json.dumps(pages, ensure_ascii=False, separators=(",", ":")) + ";\n")
         f.write("window.MIE_TREE=" + json.dumps(arvore, ensure_ascii=False, separators=(",", ":")) + ";\n")
         f.write("window.MIE_ESTRUTURA=" + json.dumps(regras_estrutura(ids), ensure_ascii=False, separators=(",", ":")) + ";\n")
+    # rodapé: a data também fica escrita no HTML, porque as ferramentas não carregam dados.js (decisão 250)
+    data = "/".join(reversed(out["gerado_em"].split("-")))
+    for p in ("404.html", "acervo.html", "estrutura.html", "gerador/index.html", "autoavaliacao/index.html"):
+        alvo = os.path.join(SITE, *p.split("/"))
+        if os.path.exists(alvo):
+            with open(alvo, encoding="utf-8") as f:
+                txt = f.read()
+            novo = re.sub(r'(<span id="gerado">)[^<]*', lambda m: m.group(1) + data, txt)
+            if novo != txt:
+                with open(alvo, "w", encoding="utf-8") as f:
+                    f.write(novo)
 
     arquivo_unico(nodes)
     llms_txt(stats)
@@ -373,6 +384,10 @@ EXPLICA = {
     "gerador": "gerador de declaração de uso de IA (subprojeto, com licença própria)",
     "site/gerador/index.html": "a página do gerador", "site/gerador/LICENSE.md": "crédito ao autor do original, licenças e o que mudou",
     "gerador.js": "listas, frases e montagem da declaração", "gerador.css": "visual do gerador",
+    "autoavaliacao": "autoavaliação de competências em IA (subprojeto, com licença própria)",
+    "site/autoavaliacao/index.html": "a página da autoavaliação", "site/autoavaliacao/LICENSE.md": "licenças, fonte e o que é adaptação",
+    "autoavaliacao.js": "afirmações, trechos da UNESCO, contas e telas", "autoavaliacao.css": "visual da autoavaliação e folha de impressão",
+    "capa-unesco.jpg": "capa do documento da UNESCO",
     "transicoes.css": "animações de abrir, fechar e passar o mouse (da biblioteca transitions.dev)",
 }
 

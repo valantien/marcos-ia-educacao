@@ -63,7 +63,13 @@ O [**Documento-base**](https://doi.org/10.5281/zenodo.25697666) explica por que 
 
 ## Como citar
 
-> GT FORMAÇÃO DE PROFESSORES EM IA (TEIA 3, CBAE/UFRJ). *Marcos da IA na Educação*: acervo aberto e curado de documentos oficiais sobre IA na Educação. Versão 1. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
+**Para citar o acervo (site e fichas):**
+
+> MARCOS da IA na Educação: acervo aberto e curado de documentos oficiais sobre IA na Educação. Versão 1. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
+
+**Para citar o projeto, a metodologia e as ideias (documento-base):**
+
+> CAVALCANTE, Krysamon D. B. *Marcos da IA na Educação*: base aberta de conhecimento sobre os documentos que orientam e regulam a IA na Educação. Documento-base, versão 3.3. Rio de Janeiro: CBAE/UFRJ, 2026. Disponível em: https://doi.org/10.5281/zenodo.25697666.
 
 ## Licença
 

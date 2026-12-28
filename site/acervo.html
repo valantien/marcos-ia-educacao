@@ -45,6 +45,7 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
     <span class="mg">Usar</span>
     <a href="index.html#/read/doc:usar-com-ia">Acervo na sua IA</a>
     <a href="gerador/index.html">Gerador de declaração</a>
+    <a href="autoavaliacao/index.html">Autoavaliação em IA</a>
     <a href="index.html#/read/doc:glossario">Glossário</a>
     <span class="mg">Repositório</span>
     <a href="estrutura.html">Estrutura de pastas</a>
@@ -76,13 +77,17 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
     <div class="dl"><a class="btn primary" href="data/acervo-completo.md" download>Arquivo único para IA (.md)</a><a class="btn" href="data/corpus.csv" download>Planilha (.csv)</a><a class="btn" href="data/corpus.json" download>Dados (.json)</a></div>
   </section>
 </main>
-<footer>GT Formação de Professores em IA · TEIA 3 · CBAE/UFRJ · atualizado em <span id="gerado"></span> · conteúdo <a href="index.html#/read/doc:sobre">CC BY-NC 4.0</a></footer>
+<footer>
+  <p class="nome">Marcos da IA na Educação</p>
+  <p>Nasceu no GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ), em 2026.</p>
+  <p class="linha"><a href="index.html#/read/doc:quem-faz">Quem faz</a> · <a href="index.html#/read/doc:sobre@como-citar">Como citar</a> · <a href="https://github.com/valantien/marcos-ia-educacao" rel="noopener">GitHub</a> · Conteúdo <a href="index.html#/read/doc:sobre@licenca">CC BY-NC 4.0</a> · Atualizado em <span id="gerado">28/12/2026</span></p>
+</footer>
 <script src="assets/dados.js"></script>
 <script src="assets/paginas.js"></script>
 <script src="assets/acervo.js"></script>
 <script>
 /* ao trocar de página, leva o tema que está na tela (claro/escuro) junto */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(index|acervo|estrutura|gerador\/index)\.html/.test(h))return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(index|acervo|estrutura|gerador\/index|autoavaliacao\/index)\.html/.test(h))return;
 var d=document.documentElement.dataset.theme||'dark';
 if(window.mieSaveTheme)window.mieSaveTheme(d);else{try{localStorage.setItem('mie:tema',JSON.stringify(d))}catch(_){}}
 var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b.replace(/\?.*$/,'')+'?tema='+d+x)},true);

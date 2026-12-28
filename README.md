@@ -4,7 +4,7 @@
 
 Base aberta de conhecimento sobre os **marcos** que orientam e regulam a **inteligência artificial (IA) na educação**, no Brasil (federal, estadual e municipal) e em organismos internacionais.
 
-**[Abrir o site](https://valantien.github.io/marcos-ia-educacao/)** · [Ver a lista de documentos](https://valantien.github.io/marcos-ia-educacao/acervo.html) · [Declaração de IA](https://valantien.github.io/marcos-ia-educacao/gerador/) · [Acervo na sua IA](https://valantien.github.io/marcos-ia-educacao/#/read/doc:usar-com-ia) · [Como contribuir](https://valantien.github.io/marcos-ia-educacao/#/read/doc:como-contribuir)
+**[Abrir o site](https://valantien.github.io/marcos-ia-educacao/)** · [Ver a lista de documentos](https://valantien.github.io/marcos-ia-educacao/acervo.html) · [Declaração de IA](https://valantien.github.io/marcos-ia-educacao/gerador/) · [Autoavaliação em IA](https://valantien.github.io/marcos-ia-educacao/autoavaliacao/) · [Acervo na sua IA](https://valantien.github.io/marcos-ia-educacao/#/read/doc:usar-com-ia) · [Como contribuir](https://valantien.github.io/marcos-ia-educacao/#/read/doc:como-contribuir)
 
 ## Por que este acervo existe
 
@@ -31,6 +31,7 @@ Cada documento é uma **ficha** em texto simples (Markdown). A ficha de um marco
 - **No site:** explore o mapa ou busque e filtre na página Acervo.
 - **Com um assistente de IA:** entregue a ele o [arquivo único com todas as fichas](https://valantien.github.io/marcos-ia-educacao/data/acervo-completo.md) ou aponte o seu agente para este repositório. As instruções para agentes estão em [AGENTS.md](AGENTS.md).
 - **Para declarar o uso de IA:** o [Gerador de declaração](https://valantien.github.io/marcos-ia-educacao/gerador/) monta a declaração do seu trabalho conforme as regras da CAPES, do CNPq e do CNE.
+- **Para se autoavaliar:** a [Autoavaliação de competências em IA](https://valantien.github.io/marcos-ia-educacao/autoavaliacao/) traz 15 afirmações baseadas no referencial da UNESCO para professores e indica o que ler primeiro no acervo.
 - **Como dados abertos:** baixe [corpus.json](site/data/corpus.json) ou [corpus.csv](site/data/corpus.csv).
 
 ## Quem faz e como a curadoria funciona
@@ -74,14 +75,14 @@ site/     o site público (para ver sem internet, abra site/index.html)
 
 ## Como citar
 
-**O acervo:**
+**Para citar o acervo (site e fichas):**
 
-> GT FORMAÇÃO DE PROFESSORES EM IA (TEIA 3, CBAE/UFRJ). *Marcos da IA na Educação*: acervo aberto e curado de documentos oficiais sobre IA na Educação. Versão 1. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
+> MARCOS da IA na Educação: acervo aberto e curado de documentos oficiais sobre IA na Educação. Versão 1. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
 
-**O Documento-base:**
+**Para citar o projeto, a metodologia e as ideias (documento-base):**
 
 > CAVALCANTE, Krysamon D. B. *Marcos da IA na Educação*: base aberta de conhecimento sobre os documentos que orientam e regulam a IA na Educação. Documento-base, versão 3.3. Rio de Janeiro: CBAE/UFRJ, 2026. Disponível em: https://doi.org/10.5281/zenodo.25697666.
 
 ## Licença
 
-O conteúdo escrito pelo GT (fichas, textos do site, glossário) está sob a licença [Creative Commons Atribuição-NãoComercial 4.0 (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br): pode ser copiado e adaptado citando o acervo, sem uso comercial. Os documentos oficiais em si não são do GT. O código do site é de Krysamon Cavalcante, sob a licença MIT (de código aberto), com partes do mapa vindas do [Second Brain OS](https://github.com/undefined-ui/second-brain-os) (ver [LICENSE.md](LICENSE.md)). O gerador de declaração é adaptado do projeto [IA para Pesquisa](https://github.com/IA-para-Pesquisa-Academica/Gerador-de-declaracao-de-uso-de-IA), de Frederico Schmitt Kremer, com licença própria. O formato das fichas se inspira no repositório [ctresb/leis](https://github.com/ctresb/leis).
+O conteúdo escrito pelo GT (fichas, textos do site, glossário) está sob a licença [Creative Commons Atribuição-NãoComercial 4.0 (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br): pode ser copiado e adaptado citando o acervo, sem uso comercial. Os documentos oficiais em si não são do GT. O código do site é de Krysamon Cavalcante, sob a licença MIT (de código aberto), com partes do mapa vindas do [Second Brain OS](https://github.com/undefined-ui/second-brain-os) (ver [LICENSE.md](LICENSE.md)). O gerador de declaração é adaptado do projeto [IA para Pesquisa](https://github.com/IA-para-Pesquisa-Academica/Gerador-de-declaracao-de-uso-de-IA), de Frederico Schmitt Kremer, com licença própria. A autoavaliação adapta um documento da UNESCO e também tem [licença própria](site/autoavaliacao/LICENSE.md). O formato das fichas se inspira no repositório [ctresb/leis](https://github.com/ctresb/leis).

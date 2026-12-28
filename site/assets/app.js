@@ -913,7 +913,7 @@ function read(id) { const h = '#/read/' + id; if (location.hash !== h) location.
 function parse() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (!h || h === '/') return { mode: 'overview' };
-  if (h.startsWith('/read/')) return { mode: 'read', id: h.slice(6) };
+  if (h.startsWith('/read/')) { const [id, sec] = h.slice(6).split('@'); if (sec) pendingAnchor = sec; return { mode: 'read', id }; } // "@seção" abre a página já naquele título
   if (h.startsWith('/n/')) return { mode: 'focus', id: h.slice(3) };
   
   return { mode: 'overview' };

@@ -1,6 +1,6 @@
 # Licença
 
-Este repositório tem quatro tipos de material, cada um com uma regra.
+Este repositório tem cinco tipos de material, cada um com uma regra.
 
 ## 1. Conteúdo do GT: CC BY-NC 4.0
 
@@ -49,3 +49,7 @@ SOFTWARE.
 ## 4. Gerador de declaração: MIT e CC BY 4.0
 
 A pasta `site/gerador/` é uma adaptação do [Gerador de declaração de uso de IA](https://github.com/IA-para-Pesquisa-Academica/Gerador-de-declaracao-de-uso-de-IA), de Frederico Schmitt Kremer (projeto IA para Pesquisa). O código segue a licença MIT, e os textos, a CC BY 4.0, como no original. A regra CC BY-NC da seção 1 não vale para essa pasta. O crédito completo e a lista do que mudou estão em [site/gerador/LICENSE.md](site/gerador/LICENSE.md).
+
+## 5. Autoavaliação de competências em IA: MIT e CC BY-SA 3.0 IGO
+
+A pasta `site/autoavaliacao/` adapta o *Marco referencial de competências em IA para professores* (UNESCO, 2025). O código segue a licença MIT, e os textos, a CC BY-SA 3.0 IGO, como no documento original. A regra CC BY-NC da seção 1 não vale para essa pasta, e a capa do documento não está sob licença aberta. Os detalhes estão em [site/autoavaliacao/LICENSE.md](site/autoavaliacao/LICENSE.md).
