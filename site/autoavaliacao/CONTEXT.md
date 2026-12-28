@@ -10,9 +10,11 @@ Subprojeto do site: a pessoa responde a 15 afirmações sobre a própria prátic
 | `capa-unesco.jpg` | capa do documento (fora da licença aberta, ver `LICENSE.md`) |
 | `LICENSE.md` | licenças, fonte e o que é adaptação |
 
+- **Versão para estudantes:** fica em `../autoavaliacao-estudantes/` e usa o `autoavaliacao.css` desta pasta. Mudança no visual vale para as duas: conferir ambas, também na impressão.
 - **Fonte única:** UNESCO, *Marco referencial de competências em IA para professores* (2025). Trecho entre aspas é literal e leva a página. Ao mudar um trecho, conferir no PDF.
 - **O que é nosso e a página diz que é:** as afirmações, a escala de respostas, os pontos e as faixas (34 e 67).
 - **Numeração:** dimensões de 1 a 5, na ordem da Tabela 1 (p. 23); afirmações de 1 a 15.
 - **Nada sai do navegador:** não incluir envio de dados, cadastro, contador de visitas nem biblioteca de fora. A página bloqueia envios pela regra `connect-src 'none'`.
 - **Leituras sugeridas:** listas `FICHAS` e `LEITURAS` em `autoavaliacao.js`. Se uma ficha mudar de id ou sair do acervo, atualizar ali.
+- **Relatório em PDF:** é o destaque do resultado (decisão 257). O botão abre a impressão do navegador, e a miniatura da folha é desenhada pela função `folha`, com as respostas da pessoa.
 - **Impressão:** uma folha A4 em preto e branco. Depois de mudar textos, conferir se continua em uma página.

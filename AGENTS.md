@@ -6,7 +6,7 @@ Instruções para qualquer assistente de IA que leia ou trabalhe neste repositó
 
 Acervo curado de documentos oficiais sobre **IA na educação**: Brasil (federal, estadual e municipal) e organismos internacionais. É o trabalho do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ).
 
-Este repositório publica o site `valantien.github.io/marcos-ia-educacao`. O código do site fica em `site/` e é montado por `scripts/site.py`. O site inclui dois subprojetos, cada um com licença própria e instruções no seu `CONTEXT.md`: o gerador de declaração de uso de IA (`site/gerador/`) e a autoavaliação de competências em IA (`site/autoavaliacao/`).
+Este repositório publica o site `valantien.github.io/marcos-ia-educacao`. O código do site fica em `site/` e é montado por `scripts/site.py`. O site inclui três subprojetos, cada um com licença própria e instruções no seu `CONTEXT.md`: o gerador de declaração de uso de IA (`site/gerador/`) e a autoavaliação de competências em IA, para professores (`site/autoavaliacao/`) e para estudantes (`site/autoavaliacao-estudantes/`).
 
 ## Leia antes de trabalhar
 
@@ -38,11 +38,13 @@ As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; s
 - **Site sem internet:** o site precisa abrir com dois cliques em `site/index.html`. Nada de CDN nem de módulos JavaScript; bibliotecas e fontes ficam dentro de `site/`.
 - **Norma sobre declaração de uso de IA:** a ficha que trata do tema recebe a palavra-chave `declaracao-ia`. Ao incluir ou mudar uma dessas fichas, confira se o gerador (`site/gerador/`) também precisa mudar.
 - **Página nova:** o texto vai em `site/pages/<nome>.md`, e o nome da página entra, à mão, nestes lugares:
-  1. a 4. o menu das cinco páginas HTML: `site/index.html`, `site/acervo.html`, `site/estrutura.html`, `site/glossario.html` e `site/404.html` (o gerador, em `site/gerador/index.html`, e a autoavaliação, em `site/autoavaliacao/index.html`, têm uma cópia desse menu: atualize também);
+  1. a 4. o menu das cinco páginas HTML: `site/index.html`, `site/acervo.html`, `site/estrutura.html`, `site/glossario.html` e `site/404.html` (o gerador, em `site/gerador/index.html`, e as duas autoavaliações, em `site/autoavaliacao/index.html` e `site/autoavaliacao-estudantes/index.html`, têm uma cópia desse menu: atualize também);
   5. a lista `PAGINAS` em `scripts/site.py`;
   6. a descrição da pasta `pages` na árvore, também em `scripts/site.py` (lista `EXPLICA`);
   7. a lista de páginas no parágrafo "Site" de `site/pages/estrutura.md`.
-- **Método ICM:** o acervo segue o método ICM (Interpretable Context Methodology; decisão 167). Este arquivo só aponta caminhos; cada pasta de trabalho tem um `CONTEXT.md` que diz o que ela guarda e como é conferida (`corpus/CONTEXT.md`, `site/CONTEXT.md`, `site/gerador/CONTEXT.md`, `site/autoavaliacao/CONTEXT.md`, `docs/archive/CONTEXT.md`); cada regra fica num lugar só. Pasta de trabalho nova ganha o seu `CONTEXT.md`.
+- **Página de texto com HTML próprio:** as páginas de texto abrem no painel do leitor; só o Glossário tem página própria (`site/glossario.html`, decisão 254). Para dar o mesmo a outra, siga o modelo dele e inclua a página em `PAGINA_PROPRIA`, em `scripts/site.py`.
+- **Ferramentas do acervo:** o gerador e as duas autoavaliações têm destaque na home (decisões 256 e 260). Ferramenta nova entra também nos cartões da home (lista `PATHS` em `site/assets/app.js`) e no menu de todas as páginas.
+- **Método ICM:** o acervo segue o método ICM (Interpretable Context Methodology; decisão 167). Este arquivo só aponta caminhos; cada pasta de trabalho tem um `CONTEXT.md` que diz o que ela guarda e como é conferida (`corpus/CONTEXT.md`, `site/CONTEXT.md`, `site/gerador/CONTEXT.md`, `site/autoavaliacao/CONTEXT.md`, `site/autoavaliacao-estudantes/CONTEXT.md`, `docs/archive/CONTEXT.md`); cada regra fica num lugar só. Pasta de trabalho nova ganha o seu `CONTEXT.md`.
 - **Quem decide (regra anti-assembleísmo, decisão 169):** o maintainer decide as regras de curadoria, os temas correlatos e os casos de dúvida; vale na hora, e o GT é informado depois. Nunca deixe um passo "aguardando o GT": pergunte ao maintainer.
 - **Marco ou referência (decisões 169 a 172, 190 e 191):** a definição de marco está em `site/pages/curadoria.md`. O que não é marco vira ficha curta com `referencia: sim` e aparece no site com a etiqueta "documento de referência". Associações e instituições privadas ficam em `corpus/br/entidades/<sigla>/` (`esfera: entidade`). Apenas os **Marcos** passam pela conferência em dupla da curadoria e exibem selo de verificação no site; **Referências** recebem catalogação leve na entrada pelo maintainer e ficam fora de `docs/log-pendencias.md`.
 - **Mudanças grandes** entram por pull request, para revisão do maintainer.

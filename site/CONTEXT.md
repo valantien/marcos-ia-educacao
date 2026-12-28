@@ -9,7 +9,8 @@ Esta pasta é o site publicado no GitHub Pages. Parte dela é escrita à mão; p
 | `assets/*.css` e `assets/*.js` (menos `dados.js`) | `data/corpus.json` (validado contra `docs/corpus.schema.json`, decisão 177) e `data/corpus.csv`, por `scripts/indice.py` |
 | `assets/diagrams/`, `assets/logos/`, `assets/covers/` | |
 | `gerador/` (gerador de declaração de uso de IA; guia em [gerador/CONTEXT.md](gerador/CONTEXT.md)) | |
-| `autoavaliacao/` (autoavaliação de competências em IA; guia em [autoavaliacao/CONTEXT.md](autoavaliacao/CONTEXT.md)) | |
+| `autoavaliacao/` (autoavaliação de competências em IA para professores; guia em [autoavaliacao/CONTEXT.md](autoavaliacao/CONTEXT.md)) | |
+| `autoavaliacao-estudantes/` (a mesma ferramenta para estudantes; guia em [autoavaliacao-estudantes/CONTEXT.md](autoavaliacao-estudantes/CONTEXT.md)) | |
 | `vendor/` (bibliotecas de terceiros; receita em [vendor/README.md](vendor/README.md)) | |
 
 Onde estão as regras (não copie para cá):

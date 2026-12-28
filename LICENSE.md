@@ -53,3 +53,5 @@ A pasta `site/gerador/` é uma adaptação do [Gerador de declaração de uso de
 ## 5. Autoavaliação de competências em IA: MIT e CC BY-SA 3.0 IGO
 
 A pasta `site/autoavaliacao/` adapta o *Marco referencial de competências em IA para professores* (UNESCO, 2025). O código segue a licença MIT, e os textos, a CC BY-SA 3.0 IGO, como no documento original. A regra CC BY-NC da seção 1 não vale para essa pasta, e a capa do documento não está sob licença aberta. Os detalhes estão em [site/autoavaliacao/LICENSE.md](site/autoavaliacao/LICENSE.md).
+
+O mesmo vale para `site/autoavaliacao-estudantes/`, que adapta o *Marco referencial de competências em IA para estudantes* (UNESCO, 2025). Os detalhes estão em [site/autoavaliacao-estudantes/LICENSE.md](site/autoavaliacao-estudantes/LICENSE.md).

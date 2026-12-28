@@ -24,7 +24,8 @@ marcos-ia-educacao/
     CONTEXT.md         guia curto da pasta: o que é escrito à mão e o que é gerado
     assets/            visual do site e imagens: covers/ (capas), logos/, diagrams/
     gerador/           gerador de declaração de uso de IA (subprojeto, com licença própria)
-    autoavaliacao/     autoavaliação de competências em IA (subprojeto, com licença própria)
+    autoavaliacao/     autoavaliação de competências em IA para professores (subprojeto, com licença própria)
+    autoavaliacao-estudantes/  a mesma ferramenta para estudantes do ensino médio e superior
 ```
 
 **Site.** O código do site fica em `site/`. O `scripts/indice.py` gera `site/data/corpus.json` e `site/data/corpus.csv`. O `scripts/site.py` lê as fichas, `site/data/corpus.json` e os textos de `site/pages/` e gera os outros arquivos de dados do site (`site/assets/dados.js`, `site/data/acervo-completo.md` e `site/llms.txt`), que não são editados à mão. Os textos do site (Sobre, Curadoria, Acervo na sua IA, Glossário, Como contribuir, Quem faz) ficam em `site/pages/`. Este arquivo (`estrutura.md`) também fica lá, mas aparece no site na página Estrutura de pastas (`site/estrutura.html`), abaixo da árvore; o do Glossário aparece em página própria (`site/glossario.html`); e os diagramas em SVG que eles usam ficam em `site/assets/diagrams/`; as bibliotecas do mapa 3D e as fontes ficam dentro de `site/`, para o site abrir com dois cliques em `site/index.html`, sem internet. Como `docs/` é a documentação, o site é publicado no GitHub Pages pelo GitHub Actions (que aceita qualquer pasta), e não pelo modo simples, que só publica a raiz ou `docs/`.

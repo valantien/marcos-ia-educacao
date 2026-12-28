@@ -1177,11 +1177,12 @@ $('#r-close').onclick = () => go(S.sel ? S.sel.id : 'root');
 $('#r-graph').onclick = () => go(S.sel ? S.sel.id : 'root');
 
 // ------------------------------------------------------------------ hero
-// três caminhos da página inicial (proposta C, maintainer, 17/11/2026): "Explorar" em destaque, os outros dois menores, lado a lado
+// três caminhos da página inicial (proposta C, maintainer, 17/11/2026): "Explorar" em destaque; embaixo, as ferramentas: a declaração na linha inteira e as duas autoavaliações lado a lado (decisão 260)
 const VIA_ICON = {
   busca: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
   declara: '<path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z"/><path d="M14.487 7.858A1 1 0 0 1 14 7V2"/><path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516"/><path d="M8 18h1"/>',
   autoavalia: '<rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>',
+  estuda: '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
   seta: '<path d="m9 18 6-6-6-6"/>',
 };
 const viaSvg = k => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${VIA_ICON[k]}</svg>`;
@@ -1189,6 +1190,7 @@ const PATHS = [
   ['busca', 'Explorar os marcos', 'A lista completa, com busca e filtros por esfera, natureza e selo.', 'acervo.html'],
   ['declara', 'Declaração de IA', 'Monte a declaração de uso de IA do seu trabalho.', 'gerador/index.html'],
   ['autoavalia', 'Autoavaliação para professores', 'Veja como está a sua prática com IA, em 15 afirmações.', 'autoavaliacao/index.html'],
+  ['estuda', 'Autoavaliação para estudantes', 'Veja como você usa a IA, em 12 afirmações.', 'autoavaliacao-estudantes/index.html'],
 ];
 $('#paths').innerHTML = PATHS.map(([ic, label, p, href], n) =>
   `<a class="via${n === 0 ? ' via-main' : ''}" href="${href}"><span class="via-ic">${viaSvg(ic)}</span>` +

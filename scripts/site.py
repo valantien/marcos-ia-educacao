@@ -345,7 +345,7 @@ def main():
         f.write("window.MIE_ESTRUTURA=" + json.dumps(regras_estrutura(ids), ensure_ascii=False, separators=(",", ":")) + ";\n")
     # rodapé: a data também fica escrita no HTML, porque as ferramentas não carregam dados.js (decisão 250)
     data = "/".join(reversed(out["gerado_em"].split("-")))
-    for p in ("404.html", "acervo.html", "estrutura.html", "glossario.html", "gerador/index.html", "autoavaliacao/index.html"):
+    for p in ("404.html", "acervo.html", "estrutura.html", "glossario.html", "gerador/index.html", "autoavaliacao/index.html", "autoavaliacao-estudantes/index.html"):
         alvo = os.path.join(SITE, *p.split("/"))
         if os.path.exists(alvo):
             with open(alvo, encoding="utf-8") as f:
@@ -388,7 +388,9 @@ EXPLICA = {
     "gerador": "gerador de declaração de uso de IA (subprojeto, com licença própria)",
     "site/gerador/index.html": "a página do gerador", "site/gerador/LICENSE.md": "crédito ao autor do original, licenças e o que mudou",
     "gerador.js": "listas, frases e montagem da declaração", "gerador.css": "visual do gerador",
-    "autoavaliacao": "autoavaliação de competências em IA (subprojeto, com licença própria)",
+    "autoavaliacao": "autoavaliação de competências em IA para professores (subprojeto, com licença própria)",
+    "autoavaliacao-estudantes": "autoavaliação de competências em IA para estudantes (subprojeto, com licença própria)",
+    "site/autoavaliacao-estudantes/index.html": "a página da autoavaliação para estudantes", "site/autoavaliacao-estudantes/LICENSE.md": "licenças, fonte e o que é adaptação",
     "site/autoavaliacao/index.html": "a página da autoavaliação", "site/autoavaliacao/LICENSE.md": "licenças, fonte e o que é adaptação",
     "autoavaliacao.js": "afirmações, trechos da UNESCO, contas e telas", "autoavaliacao.css": "visual da autoavaliação e folha de impressão",
     "capa-unesco.jpg": "capa do documento da UNESCO",

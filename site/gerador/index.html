@@ -49,6 +49,7 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
     <a href="../index.html#/read/doc:usar-com-ia">Acervo na sua IA</a>
     <a href="index.html" class="on" aria-current="page">Gerador de declaração</a>
     <a href="../autoavaliacao/index.html">Autoavaliação para professores</a>
+    <a href="../autoavaliacao-estudantes/index.html">Autoavaliação para estudantes</a>
     <a href="../glossario.html">Glossário</a>
     <span class="mg">Repositório</span>
     <a href="../estrutura.html">Estrutura de pastas</a>
@@ -171,7 +172,7 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
 <script src="gerador.js"></script>
 <script>
 /* ao trocar de página, leva o tema que está na tela (claro/escuro) junto */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^\.\.\/(index|acervo|estrutura|glossario|autoavaliacao\/index)\.html/.test(h))return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^\.\.\/(index|acervo|estrutura|glossario|autoavaliacao\/index|autoavaliacao-estudantes\/index)\.html/.test(h))return;
 var d=document.documentElement.dataset.theme||'dark';
 if(window.mieSaveTheme)window.mieSaveTheme(d);else{try{localStorage.setItem('mie:tema',JSON.stringify(d))}catch(_){}}
 var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b.replace(/\?.*$/,'')+'?tema='+d+x)},true);
