@@ -72,7 +72,7 @@ const LEITURAS = [
   { todos: ['2022-ue-digcomp-2-2', '2025-oecd-ec-ai-literacy-framework'], medio: '2022-resolucao-cne-ceb-1-computacao-bncc', superior: '2023-unesco-guidance-generative-ai' },
   { todos: ['2024-unesco-ai-competency-framework-students', '2025-oecd-ec-ai-literacy-framework'], medio: '2022-resolucao-cne-ceb-1-computacao-bncc', superior: '2026-resolucao-cne-cp-1-diretrizes-ia' },
 ];
-const REFERENCIA = 'UNESCO. Marco referencial de competências em IA para estudantes. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. Publicação original, em inglês: UNESCO. AI competency framework for students. Paris: UNESCO, 2024. DOI: 10.54675/JKJB9835.';
+const REFERENCIA = 'UNESCO. Marco referencial de competências em IA para estudantes. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025.\n\nPublicação original, em inglês:\nUNESCO. AI competency framework for students. Paris: UNESCO, 2024. DOI: 10.54675/JKJB9835.';
 const AVISO = 'As afirmações, a pontuação e as faixas são desta página, não da UNESCO. Não é teste oficial nem instrumento validado.';
 
 // ---------------------------------------------------------------- contas
@@ -180,7 +180,7 @@ function texto(r, L) {
     ...DIMENSOES.flatMap((d, i) => [`${i + 1}. ${d.nome}: ${r.dims[i]} (${NIVEIS[faixa(r.dims[i])][0]})`,
       ...ITENS.filter(q => q.di === i).map(q => `   ${i * 3 + q.ni + 1}. ${q.frase}\n       Competência ${q.cod}, ${q.nome} (UNESCO, 2025, p. ${q.pag})\n       Resposta: ${RESPOSTAS[E.resp[i * 3 + q.ni]]}`), '']),
     'O QUE LER PRIMEIRO', ...L.ids.map(id => `- ${FICHAS[id][0]}: https://valantien.github.io/marcos-ia-educacao/#/read/${id}`), '',
-    AVISO, `Fonte das competências: ${REFERENCIA}`, 'https://valantien.github.io/marcos-ia-educacao/autoavaliacao-estudantes/', ''].join('\n');
+    AVISO, `Fonte das competências:\n${REFERENCIA}\n`, 'https://valantien.github.io/marcos-ia-educacao/autoavaliacao-estudantes/', ''].join('\n');
 }
 
 function telaResultado() {

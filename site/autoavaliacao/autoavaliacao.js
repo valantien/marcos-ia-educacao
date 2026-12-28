@@ -91,7 +91,7 @@ const LEITURAS = [
   { todos: ['2023-unesco-guidance-generative-ai', '2026-resolucao-cne-cp-1-diretrizes-ia'], basica: '2026-mec-ia-na-educacao-basica', superior: '2023-unesco-iesalc-chatgpt-higher-education-guide', pesquisa: '2026-portaria-capes-494-ia-pos-graduacao', gestao: '2026-mec-referencial-ia-educacao' },
   { todos: ['2024-resolucao-cne-cp-4-formacao-inicial-magisterio', '2026-mec-referencial-ia-educacao'], basica: '2025-resolucao-cne-ceb-2-educacao-digital-midiatica', superior: '2025-uff-guia-uso-ia-generativa', pesquisa: '2026-ioc-fiocruz-guia-uso-responsavel-ia', gestao: '2026-sec-ba-diretrizes-ia-rede-estadual-bahia' },
 ];
-const REFERENCIA = 'UNESCO. Marco referencial de competências em IA para professores. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. Publicação original, em inglês: UNESCO. AI competency framework for teachers. Paris: UNESCO, 2024. DOI: 10.54675/ZJTE2084.';
+const REFERENCIA = 'UNESCO. Marco referencial de competências em IA para professores. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025.\n\nPublicação original, em inglês:\nUNESCO. AI competency framework for teachers. Paris: UNESCO, 2024. DOI: 10.54675/ZJTE2084.';
 const AVISO = 'As afirmações, a pontuação e as faixas são desta página, não da UNESCO. Não é teste oficial nem instrumento validado.';
 
 // ---------------------------------------------------------------- contas
@@ -199,7 +199,7 @@ function texto(r, L) {
     ...DIMENSOES.flatMap((d, i) => [`${i + 1}. ${d.nome}: ${r.dims[i]} (${NIVEIS[faixa(r.dims[i])][0]})`,
       ...ITENS.filter(q => q.di === i).map(q => `   ${i * 3 + q.ni + 1}. ${q.frase}\n       Competência ${q.cod}, ${q.nome} (UNESCO, 2025, p. ${q.pag})\n       Resposta: ${RESPOSTAS[E.resp[i * 3 + q.ni]]}`), '']),
     'O QUE LER PRIMEIRO', ...L.ids.map(id => `- ${FICHAS[id][0]}: https://valantien.github.io/marcos-ia-educacao/#/read/${id}`), '',
-    AVISO, `Fonte das competências: ${REFERENCIA}`, 'https://valantien.github.io/marcos-ia-educacao/autoavaliacao/', ''].join('\n');
+    AVISO, `Fonte das competências:\n${REFERENCIA}\n`, 'https://valantien.github.io/marcos-ia-educacao/autoavaliacao/', ''].join('\n');
 }
 
 function telaResultado() {
