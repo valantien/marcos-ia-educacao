@@ -30,6 +30,13 @@ As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; s
 
 ## Para editar o repositório
 
+- **Fidelidade à fonte (decisão 266):** todo texto nosso baseado em um documento (ficha, resumo, pergunta, frase do site) precisa dizer o que o documento diz.
+  1. Abra o original e leia o trecho inteiro antes de escrever. Não escreva de memória nem a partir de outro resumo.
+  2. Compare frase por frase: a nossa acrescenta algo, tira algo essencial ou muda o sentido? Se sim, reescreva.
+  3. Trecho entre aspas é literal e leva o número da página impressa, que pode ser diferente do número da página do PDF.
+  4. Se a frase cobre só parte do original, ou se é interpretação nossa, diga isso ao leitor.
+  5. Fique perto do original, mas sem palavra vaga que cada leitor entende de um jeito (exemplo: "eficiência").
+  6. Ao mudar um texto já aprovado, mostre ao maintainer o antes, o depois e o trecho original.
 - **Nomes de pessoas:** só como crédito ou autoria (página Quem faz, protocolos de curadoria, licença). Em qualquer outro texto, use "maintainer" para quem decide. Nada de telefones ou e-mails.
 - **Pastas e arquivos novos:** minúsculas, sem acento, com hífen.
 - **Arquivos gerados não se editam à mão:** `docs/log-indice.md`, `docs/log-pendencias.md`, `site/data/`, `site/assets/dados.js` e `site/llms.txt`. Rode `python3 scripts/indice.py` e depois `python3 scripts/site.py` (precisam de PyYAML; o segundo também de markdown) e confira que terminam sem erro.
