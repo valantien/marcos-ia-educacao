@@ -4,7 +4,7 @@ Instruções para qualquer assistente de IA que leia ou trabalhe neste repositó
 
 ## O que é
 
-Acervo curado de documentos oficiais sobre **IA na educação**: Brasil (federal, estadual e municipal) e organismos internacionais. É o trabalho do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ).
+Acervo curado de documentos oficiais sobre **IA na educação**: Brasil (federal, estadual e municipal) e organismos internacionais. É um projeto de autoria individual (ver a página Créditos), com curadoria do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ).
 
 Este repositório publica o site `valantien.github.io/marcos-ia-educacao`. O código do site fica em `site/` e é montado por `scripts/site.py`. O site inclui três subprojetos, cada um com licença própria e instruções no seu `CONTEXT.md`: o gerador de declaração de uso de IA (`site/gerador/`) e a autoavaliação de competências em IA, para professores (`site/autoavaliacao/`) e para estudantes (`site/autoavaliacao-estudantes/`).
 
@@ -37,7 +37,7 @@ As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; s
   4. Se a frase cobre só parte do original, ou se é interpretação nossa, diga isso ao leitor.
   5. Fique perto do original, mas sem palavra vaga que cada leitor entende de um jeito (exemplo: "eficiência").
   6. Ao mudar um texto já aprovado, mostre ao maintainer o antes, o depois e o trecho original.
-- **Nomes de pessoas:** só como crédito ou autoria (página Quem faz, protocolos de curadoria, licença). Em qualquer outro texto, use "maintainer" para quem decide. Nada de telefones ou e-mails.
+- **Nomes de pessoas:** só como crédito ou autoria (página Créditos, protocolos de curadoria, licença). Em qualquer outro texto, use "maintainer" para quem decide. Nada de telefones ou e-mails.
 - **Pastas e arquivos novos:** minúsculas, sem acento, com hífen.
 - **Arquivos gerados não se editam à mão:** `docs/log-indice.md`, `docs/log-pendencias.md`, `site/data/`, `site/assets/dados.js` e `site/llms.txt`. Rode `python3 scripts/indice.py` e depois `python3 scripts/site.py` (precisam de PyYAML; o segundo também de markdown) e confira que terminam sem erro.
 - **Palavras-chave (`temas`):** ainda não há vocabulário fechado. Não crie palavra-chave nova nem troque uma por sinônimo sem avisar o maintainer; aponte as parecidas.

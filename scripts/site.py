@@ -73,7 +73,7 @@ PAGINAS = [
     ("usar-com-ia", "Acervo na sua IA", "site/pages/usar-com-ia.md", "Como entregar o acervo ao seu assistente de IA, com prompts de exemplo."),
     ("glossario", "Glossário", "site/pages/glossario.md", "Os termos do site explicados em linguagem simples."),
     ("como-contribuir", "Como contribuir", "site/pages/como-contribuir.md", "Como sugerir, conferir ou fichar um documento."),
-    ("quem-faz", "Quem faz", "site/pages/quem-faz.md", "Os professores do GT que fazem a curadoria."),
+    ("quem-faz", "Créditos", "site/pages/quem-faz.md", "A autoria do projeto e os professores do GT que fazem a curadoria."),
 ]
 DOC_DE_ARQUIVO = {os.path.normpath(src): pid for pid, _, src, _ in PAGINAS}
 # estrutura.md não é página do leitor: o texto aparece na página Estrutura de pastas, abaixo da árvore (decisão 136)
@@ -411,7 +411,7 @@ EXPLICA = {
     "assets": "visual do site, imagens e capas", "covers": "capas dos documentos", "logos": "logotipos", "photos": "fotos",
     "scripts": "programas que geram o índice, as pendências, os dados e o site",
     "site": "este site", "indice.py": "gera índice, pendências e dados", "site.py": "gera os dados do site", "selos.py": "os selos de verificação, num lugar só (lido pelos dois scripts)",
-    "pages": "textos das páginas do site (Sobre, Curadoria, Acervo na sua IA, Glossário, Como contribuir, Quem faz e o texto da Estrutura de pastas)",
+    "pages": "textos das páginas do site (Sobre, Curadoria, Acervo na sua IA, Glossário, Como contribuir, Créditos e o texto da Estrutura de pastas)",
     "vendor": "bibliotecas de terceiros usadas pelo mapa 3D e as fontes, com suas licenças",
     "LICENSE": "licença MIT do código do site", "index.html": "o mapa (página inicial)",
     "acervo.html": "a lista do acervo", "estrutura.html": "esta página", "glossario.html": "o glossário", "llms.txt": "bilhete para robôs de IA",
@@ -462,7 +462,7 @@ def arquivo_unico(nodes):
          "- Cite sempre o documento (título, órgão, ano) e o link oficial de cada afirmação.",
          "- Não invente normas, números, datas ou trechos. Se algo não estiver aqui, diga que não está no acervo.",
          "- Cada ficha tem um selo. Só \"Conferido\" foi verificado na fonte oficial. Trate \"Parcial\", \"Rascunho\" e \"Em revisão\" com cautela e avise o usuário.",
-         "- \"O que significa na prática\" é a leitura dos professores do GT, não texto do documento.", ""]
+         "- \"O que significa na prática\" é a leitura da curadoria, não texto do documento.", ""]
     for n in marcos:
         corpo = open(os.path.join(RAIZ, n["arquivo"]), encoding="utf-8").read()
         corpo = re.sub(r"^---\n.*?\n---\n", "", corpo, flags=re.S)
@@ -487,7 +487,7 @@ def arquivo_unico(nodes):
 def llms_txt(stats):
     txt = f"""# {NOME}
 
-> Acervo curado por professores de documentos oficiais sobre inteligência artificial na educação: Brasil (federal, estadual e municipal) e organismos internacionais. Projeto do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ). {stats['marcos']} marcos. Conteúdo sob CC BY-NC 4.0.
+> Acervo curado por professores de documentos oficiais sobre inteligência artificial na educação: Brasil (federal, estadual e municipal) e organismos internacionais. Projeto de Krysamon Cavalcante (PGCTIn/UFF), com curadoria do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ). {stats['marcos']} marcos. Conteúdo sob CC BY-NC 4.0.
 
 {AVISO_GERADO}
 

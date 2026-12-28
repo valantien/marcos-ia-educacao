@@ -2,16 +2,16 @@
 
 Este repositório tem cinco tipos de material, cada um com uma regra.
 
-## 1. Conteúdo do GT: CC BY-NC 4.0
+## 1. Conteúdo do acervo: CC BY-NC 4.0
 
-As fichas, os textos do site, o glossário e a documentação foram escritos pelo GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ). Você pode copiar, adaptar e compartilhar esse material, desde que:
+As fichas, os textos do site, o glossário e a documentação estão sob esta licença. Você pode copiar, adaptar e compartilhar esse material, desde que:
 
-- cite o acervo (a referência pronta está na página Sobre);
+- cite o acervo (a referência pronta está na página Créditos);
 - não use para fins comerciais.
 
 Texto completo da licença: <https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br>
 
-## 2. Documentos oficiais: não são do GT
+## 2. Documentos oficiais: não são do acervo
 
 Leis, pareceres, resoluções e orientações pertencem aos órgãos que os publicaram. O acervo só resume esses documentos, cita trechos e aponta o link para a fonte oficial.
 

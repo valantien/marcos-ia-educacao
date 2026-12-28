@@ -10,7 +10,7 @@ Gerado em 2026-12-28 a partir de https://github.com/valantien/marcos-ia-educacao
 - Cite sempre o documento (título, órgão, ano) e o link oficial de cada afirmação.
 - Não invente normas, números, datas ou trechos. Se algo não estiver aqui, diga que não está no acervo.
 - Cada ficha tem um selo. Só "Conferido" foi verificado na fonte oficial. Trate "Parcial", "Rascunho" e "Em revisão" com cautela e avise o usuário.
-- "O que significa na prática" é a leitura dos professores do GT, não texto do documento.
+- "O que significa na prática" é a leitura da curadoria, não texto do documento.
 
 ---
 

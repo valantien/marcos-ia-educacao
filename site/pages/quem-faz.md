@@ -1,6 +1,21 @@
-# Quem faz
+# Créditos
 
-O acervo é um projeto coletivo. Ele nasceu no **GT Formação de Professores em IA**, durante o curso TEIA 3, no Colégio Brasileiro de Altos Estudos da UFRJ. A lista abaixo vai da instituição maior até quem cuida do acervo no dia a dia.
+O acervo é um projeto de autoria individual com curadoria coletiva. Ele nasceu no **GT Formação de Professores em IA**, durante o curso TEIA 3, no Colégio Brasileiro de Altos Estudos da UFRJ. Primeiro vem quem responde por cada parte e como citar; depois, as instituições e o grupo de trabalho.
+
+## Autoria e curadoria
+
+- **Autoria do projeto:** Krysamon Cavalcante, doutorando do Programa de Pós-Graduação em Ciências, Tecnologias e Inclusão da Universidade Federal Fluminense (PGCTIn/UFF). Responde pela concepção, pelo método, pelo design, pelo site, pelas ferramentas e pelo [documento-base](https://doi.org/10.5281/zenodo.25697666).
+- **Curadoria do acervo:** os professores do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ) revisam as fichas e as conferem na fonte oficial.
+
+## Como citar
+
+**Para citar o acervo (site e fichas):**
+
+> MARCOS da IA na Educação: acervo aberto e curado de documentos oficiais sobre IA na Educação. Versão 1. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
+
+**Para citar o projeto, a metodologia e as ideias (documento-base):**
+
+> CAVALCANTE, Krysamon D. B. *Marcos da IA na Educação*: base aberta de conhecimento sobre os documentos que orientam e regulam a IA na Educação. Documento-base, versão 3.3. Rio de Janeiro: CBAE/UFRJ, 2026. Disponível em: https://doi.org/10.5281/zenodo.25697666.
 
 ## CBAE/UFRJ
 
@@ -23,13 +38,13 @@ O [**TEIA 3 (Tópicos Especiais em Inteligência Artificial 3: Aplicações)**](
 
 ## GT Formação de Professores em IA
 
-Um dos grupos de trabalho do TEIA 3. O trabalho final do grupo é este acervo. Os professores do GT decidiram, em novembro de 2026, que um acervo confiável de documentos oficiais serve a mais contextos do que uma ementa única de formação.
+Um dos grupos de trabalho do TEIA 3. A proposta do acervo foi apresentada ao GT e adotada por ele como trabalho final, em novembro de 2026. O motivo: um acervo confiável de documentos oficiais serve a mais contextos do que uma ementa única de formação.
 
-Os professores do GT são os **curadores** do acervo. A curadoria é responsabilidade de todo o grupo. O grupo escreve as fichas e as confere na fonte oficial, seguindo as regras de [Curadoria](curadoria.md). Nos casos de dúvida, o maintainer decide e informa o grupo. Quando dois curadores conferem uma ficha, ela recebe o selo Conferido.
+Os professores do GT são os **curadores** do acervo. A curadoria é responsabilidade de todo o grupo. O grupo revisa as fichas e as confere na fonte oficial, seguindo as regras de [Curadoria](curadoria.md). Nos casos de dúvida, o maintainer decide e informa o grupo. Quando dois curadores conferem uma ficha, ela recebe o selo Conferido.
 
 <div class="callout c-note" markdown="1">
 
-**Lista em construção.** Os nomes dos integrantes entram aqui, do jeito que cada pessoa quiser aparecer.
+**Lista em construção.** Os integrantes entram aqui com nome, instituição vinculada e currículo Lattes.
 
 </div>
 

@@ -94,7 +94,7 @@ Regra: nunca duas cores no mesmo link.
 
 - **Barra de cima:** só ícones. A busca é estreita e diz só "buscar".
 - **Home:** o mapa ocupa o espaço acima do bloco de texto. O bloco fica embaixo, encostado na legenda, sem espaço vazio.
-- **Bloco da home:** título de 24 px, texto de 14 px, só o botão "Explorar os marcos", do tamanho do texto, e embaixo os logos CBAE/UFRJ pequenos, com o título "Instituições envolvidas" (decisão 241). Os números e a dica de uso não aparecem.
+- **Bloco da home:** título de 24 px, texto de 14 px, só o botão "Explorar os marcos", do tamanho do texto, e embaixo os logos CBAE, UFRJ, UFF e PGCTIn pequenos, todos na cor do texto, com o título "Instituições envolvidas" (decisões 241 e 270). Os números e a dica de uso não aparecem.
 - **Tamanhos:** os mesmos degraus do computador. Nada fora deles.
 
 ## Mapa 3D

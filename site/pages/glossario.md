@@ -38,7 +38,7 @@ Os termos que aparecem no site, em linguagem simples. A lista cresce: qualquer t
 
 ## Sobre o projeto e a tecnologia
 
-**Curadoria.** Escolher, ler, resumir e conferir cada documento. É o trabalho dos professores do GT.
+**Curadoria.** Escolher, ler, resumir e conferir cada documento. É feita por professores.
 
 **Protocolo de Curadoria.** As regras que dizem o que entra no acervo e como cada ficha é conferida. Quem decide é o protocolo. Na dúvida, o maintainer decide e informa o GT.
 

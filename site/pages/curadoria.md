@@ -6,7 +6,7 @@ Estas regras valem para quem sugere, ficha ou confere um documento. Elas seguem 
 
 ## Princípios
 
-- **Projeto coletivo e aberto.** O acervo nasceu no GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ), que responde pela curadoria nesta primeira etapa. Pesquisadores de outros programas de pós-graduação e qualquer pessoa podem contribuir pelo repositório público, seguindo o Protocolo de Curadoria.
+- **Autoria individual, curadoria coletiva e aberta.** O acervo nasceu no GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ), que responde pela curadoria nesta primeira etapa. Pesquisadores de outros programas de pós-graduação e qualquer pessoa podem contribuir pelo repositório público, seguindo o Protocolo de Curadoria.
 - **Curadoria humana.** Professores selecionam, leem, resumem e conferem cada documento. Ferramentas automáticas e assistentes de IA só ajudam a encontrar documentos, a rascunhar fichas e a avisar mudanças. Essas ferramentas nunca decidem o que entra no acervo e nunca dão o selo de conferido. Quem decide é o protocolo, aplicado por professores.
 - **Transparência.** Toda ficha aparece no site desde o rascunho, com o selo da fase em que está. Toda decisão fica registrada em público.
 - **Acesso aberto.** Qualquer pessoa pode consultar o acervo, de forma livre e gratuita.
@@ -66,7 +66,7 @@ O radar mensal e a vigilância mensal ainda não estão funcionando. Eles começ
 | Papel | O que faz |
 |---|---|
 | **GT** | Acompanha o acervo, é informado das regras e das mudanças nelas e pode propor ajustes ao(à) maintainer. |
-| **Curadores(as)** | Professores do GT que escrevem as fichas e as conferem na fonte oficial. |
+| **Curadores(as)** | Professores do GT que revisam as fichas e as conferem na fonte oficial. |
 | **Maintainer** | Um(a) curador(a) indicado(a) pelo GT. Aplica o protocolo a cada documento, registra o resultado e publica no repositório. Decide as regras, os temas correlatos novos, os casos em que a regra deixa dúvida e os pedidos de revisão, e informa o GT. |
 | **Colaboradores(as)** | Qualquer pessoa. Sugere documentos e indica erros. Não decide o que entra e não confere fichas. |
 

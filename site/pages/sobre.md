@@ -57,21 +57,11 @@ O acervo segue princípios de ciência aberta e dados abertos: professores escre
 
 O [**Documento-base**](https://doi.org/10.5281/zenodo.25697666) explica por que o acervo existe, em que ideias ele se apoia e como a curadoria funciona. É de autoria do Prof. Me. Krysamon Cavalcante e foi revisado pelo GT. A versão 3.3 (dezembro de 2026) está no Zenodo, em PDF e com acesso aberto.
 
-## Quem faz
+## Créditos
 
-É um projeto coletivo dos professores do **GT Formação de Professores em IA** (TEIA 3), do **Colégio Brasileiro de Altos Estudos da UFRJ (CBAE/UFRJ)**. Veja [Quem faz](quem-faz.md).
-
-## Como citar
-
-**Para citar o acervo (site e fichas):**
-
-> MARCOS da IA na Educação: acervo aberto e curado de documentos oficiais sobre IA na Educação. Versão 1. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
-
-**Para citar o projeto, a metodologia e as ideias (documento-base):**
-
-> CAVALCANTE, Krysamon D. B. *Marcos da IA na Educação*: base aberta de conhecimento sobre os documentos que orientam e regulam a IA na Educação. Documento-base, versão 3.3. Rio de Janeiro: CBAE/UFRJ, 2026. Disponível em: https://doi.org/10.5281/zenodo.25697666.
+Quem fez o acervo, quem cuida da curadoria e como citar estão na página [Créditos](quem-faz.md).
 
 ## Licença
 
-O conteúdo escrito pelo GT (fichas, textos do site e glossário) está sob a licença **Creative Commons Atribuição-NãoComercial 4.0 (CC BY-NC 4.0)**. Você pode copiar e adaptar, citando o acervo, sem uso comercial. Os documentos oficiais pertencem aos órgãos que os publicaram.
+O conteúdo do acervo (fichas, textos do site e glossário) está sob a licença **Creative Commons Atribuição-NãoComercial 4.0 (CC BY-NC 4.0)**. Você pode copiar e adaptar, citando o acervo, sem uso comercial. Os documentos oficiais pertencem aos órgãos que os publicaram.
 
