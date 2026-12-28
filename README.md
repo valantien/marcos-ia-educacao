@@ -1,49 +1,86 @@
-# Marcos regulatórios de IA na educação
+# Marcos da IA na Educação
 
-Acervo curado de normas, pareceres, orientações e referenciais oficiais sobre **inteligência artificial na educação**: Brasil (federal, estadual e municipal) e organismos internacionais.
+*leia, conecte, descubra*
 
-**Um projeto coletivo dos professores do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ).** A curadoria é humana: cada marco é selecionado, lido, resumido e conferido por professores antes de receber o selo de conferido. Ferramentas automáticas só ajudam a encontrar documentos e a avisar mudanças. É nisso que está o valor deste acervo.
+Base aberta de conhecimento sobre os **marcos** que orientam e regulam a **inteligência artificial (IA) na educação**, no Brasil (federal, estadual e municipal) e em organismos internacionais.
 
-Cada documento é uma ficha em Markdown, com cabeçalho de dados, resumo, trechos literais, o que significa na prática (na sala de aula e na gestão), referência ABNT e link para a fonte oficial. O formato se inspira no repositório [ctresb/leis](https://github.com/ctresb/leis).
+**[Abrir o site](https://valantien.github.io/marcos-ia-educacao/)** · [Ver a lista de documentos](https://valantien.github.io/marcos-ia-educacao/acervo.html) · [Usar com sua IA](https://valantien.github.io/marcos-ia-educacao/#/read/doc:usar-com-ia) · [Como contribuir](https://valantien.github.io/marcos-ia-educacao/#/read/doc:como-contribuir)
+
+## Por que este acervo existe
+
+Os documentos oficiais sobre IA na educação se multiplicaram, mas estão dispersos e têm forças jurídicas diferentes: uma lei obriga, um referencial orienta, um projeto de lei ainda não vale. Além disso, um assistente de IA consultado sem uma base confiável pode "alucinar" e citar normas que não existem.
+
+O acervo reúne esses documentos em fichas com fonte oficial, para informar decisões de **ensino, aprendizagem, pesquisa e gestão**. É feito para professores, pesquisadores e gestores da educação, e é aberto ao público em geral. Pode ser consultado por pessoas e por assistentes de IA.
+
+## O que tem aqui
+
+| Categoria | O que é | Quantidade |
+|---|---|---|
+| **Marcos** | normas e orientações oficiais sobre IA na educação, mais os documentos correlatos (como a LGPD) | 47 |
+| **Documentos de referência** | estudos, relatórios, livros e guias que ajudam a entender ou a aplicar os marcos | 59 |
+
+*Números de 26/12/2026. A lista atual está no [índice](docs/log-indice.md).*
+
+Cada documento é uma **ficha** em texto simples (Markdown). A ficha de um marco diz se o documento obriga ou só orienta, traz resumo, referência ABNT e link para a fonte oficial, e separa o que o texto oficial diz do que ele significa na prática, no ensino, na pesquisa e na gestão. Os documentos de referência têm ficha curta.
 
 > [!WARNING]
-> Acervo em construção. Fichas que ainda não foram conferidas na fonte oficial trazem um aviso e o selo correspondente.
+> **Acervo em construção.** Nenhum marco recebeu ainda o selo **Conferido**, que exige a conferência de dois professores na fonte oficial. Use as fichas para localizar documentos e consulte o original antes de citar.
 
-## Por onde começar
+## Como usar
 
-- **[Índice](docs/log-indice.md):** todos os marcos, por esfera e por tema.
-- **[Pendências](docs/log-pendencias.md):** o que ainda falta conferir na fonte.
-- **[Triagem](docs/log-triagem.md):** documentos avaliados, aceitos ou recusados, e por quê.
-- **[Curadoria](docs/log-curadoria.md):** o que aconteceu com cada marco (revogações, links oficiais, mudanças de selo).
+- **No site:** explore o mapa ou busque e filtre na página Acervo.
+- **Com um assistente de IA:** entregue a ele o [arquivo único com todas as fichas](https://valantien.github.io/marcos-ia-educacao/data/acervo-completo.md) ou aponte o seu agente para este repositório. As instruções para agentes estão em [AGENTS.md](AGENTS.md).
+- **Como dados abertos:** baixe [corpus.json](site/data/corpus.json) ou [corpus.csv](site/data/corpus.csv).
+
+## Quem faz e como a curadoria funciona
+
+É um projeto coletivo e aberto. Nasceu no GT Formação de Professores em IA, do curso TEIA 3, no Colégio Brasileiro de Altos Estudos da UFRJ (CBAE/UFRJ).
+
+A curadoria é humana. A IA ajuda a encontrar documentos e a rascunhar fichas, mas nunca decide o que entra nem dá o selo de conferido. As regras estão em [Curadoria](site/pages/curadoria.md).
+
+Qualquer pessoa pode sugerir um documento ou apontar um erro, sem saber programar. Veja [Como contribuir](site/pages/como-contribuir.md).
+
+## Documento-base do projeto
+
+O [Documento-base](https://doi.org/10.5281/zenodo.25697666) explica por que o acervo existe, em que ideias ele se apoia (ciência aberta, agência epistêmica e metacognição) e como a curadoria funciona. É de autoria do Prof. Me. Krysamon Cavalcante e foi revisado pelo GT. A versão 3.3 (dezembro de 2026) está no Zenodo, em PDF e com acesso aberto: [10.5281/zenodo.25697666](https://doi.org/10.5281/zenodo.25697666).
 
 ## Documentação
 
 | Documento | O que explica |
 |---|---|
-| [estrutura.md](site/pages/estrutura.md) | pastas, caminhos e regras de nome (no site, abaixo da árvore em Estrutura de pastas) |
-| [curadoria.md](site/pages/curadoria.md) | o que entra, o que fica fora, as cinco fases (captura, ingestão, conferência, publicação, vigilância), verificação e selos |
-| [como-contribuir.md](site/pages/como-contribuir.md) | como sugerir, conferir ou fichar um documento |
-| [modelo-ficha-marco.md](docs/modelo-ficha-marco.md) | o modelo oficial de ficha para marcos (v2) |
-| [modelo-ficha-referencia.md](docs/modelo-ficha-referencia.md) | o modelo oficial de ficha curta para documentos de referência (v2) |
-| [corpus.schema.json](docs/corpus.schema.json) | o esquema formal (JSON Schema) que valida `site/data/corpus.json` |
-| [roadmap.md](docs/roadmap.md) | decisões conceituais, princípios de ciência aberta e próximas etapas do projeto |
-| [mapa-tipos.md](docs/mapa-tipos.md) | os tipos de documento aceitos |
-| [log-tecnico.md](docs/log-tecnico.md) | o registro técnico: decisões numeradas sobre site, scripts, pastas e regras |
-| [log-curadoria.md](docs/log-curadoria.md) | o registro dos fatos sobre os marcos (revogações, links, selos) |
+| [Índice](docs/log-indice.md) | todos os documentos, por esfera e por tema |
+| [Pendências](docs/log-pendencias.md) | os marcos que ainda faltam conferir na fonte |
+| [Curadoria](site/pages/curadoria.md) | o que entra, o que fica fora, as cinco fases, verificação e selos |
+| [Como contribuir](site/pages/como-contribuir.md) | como sugerir, conferir ou fichar um documento |
+| [Estrutura de pastas](site/pages/estrutura.md) | pastas, caminhos e regras de nome |
+| [Modelo de ficha: marcos](docs/modelo-ficha-marco.md) | o modelo completo |
+| [Modelo de ficha: referências](docs/modelo-ficha-referencia.md) | o modelo curto |
+| [Mapa de tipos](docs/mapa-tipos.md) | os tipos de documento aceitos |
+| [Registro de triagem](docs/log-triagem.md) | documentos aceitos ou recusados, e por quê |
+| [Registro de curadoria](docs/log-curadoria.md) | os fatos sobre cada documento (revogações, links, selos) |
+| [Registro técnico](docs/log-tecnico.md) | as decisões numeradas sobre site, scripts, pastas e regras |
+| [Visão e evolução](docs/roadmap.md) | as decisões conceituais e as próximas etapas |
+| [Esquema dos dados](docs/corpus.schema.json) | o formato que valida o arquivo `corpus.json` |
 
-## Documento-base do projeto
-
-O [Documento-base](https://doi.org/10.5281/zenodo.25697666) explica por que o acervo existe, em que ideias ele se apoia e como a curadoria funciona. É de autoria do Prof. Me. Krysamon Cavalcante e foi revisado pelo GT. A versão 3.3 (dezembro de 2026) está no Zenodo, em PDF e com acesso aberto: [10.5281/zenodo.25697666](https://doi.org/10.5281/zenodo.25697666).
-
-## Organização
+## Organização das pastas
 
 ```
-corpus/   fichas dos marcos (br/, int/ e fora-do-recorte/)
+corpus/   fichas (br/, int/ e fora-do-recorte/)
 docs/     documentação
 scripts/  indice.py (índice, pendências e dados), site.py (monta o site) e selos.py (lista dos selos)
-site/     o site público (em construção; abra site/index.html para ver)
+site/     o site público (para ver sem internet, abra site/index.html)
 ```
+
+## Como citar
+
+**O acervo:**
+
+> GT FORMAÇÃO DE PROFESSORES EM IA (TEIA 3, CBAE/UFRJ). *Marcos da IA na Educação*: acervo aberto e curado de documentos oficiais sobre IA na Educação. Versão 1. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
+
+**O Documento-base:**
+
+> CAVALCANTE, Krysamon D. B. *Marcos da IA na Educação*: base aberta de conhecimento sobre os documentos que orientam e regulam a IA na Educação. Documento-base, versão 3.3. Rio de Janeiro: CBAE/UFRJ, 2026. Disponível em: https://doi.org/10.5281/zenodo.25697666.
 
 ## Licença
 
-O conteúdo escrito pelo GT (fichas, textos do site, glossário) está sob a licença [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br): pode ser reusado citando o acervo, sem uso comercial. Os documentos oficiais em si não são do GT. O código do site é de Krysamon Cavalcante, sob a licença MIT, com partes do mapa vindas do [Second Brain OS](https://github.com/undefined-ui/second-brain-os) (ver [LICENSE.md](LICENSE.md)).
+O conteúdo escrito pelo GT (fichas, textos do site, glossário) está sob a licença [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br): pode ser copiado e adaptado citando o acervo, sem uso comercial. Os documentos oficiais em si não são do GT. O código do site é de Krysamon Cavalcante, sob a licença MIT, com partes do mapa vindas do [Second Brain OS](https://github.com/undefined-ui/second-brain-os) (ver [LICENSE.md](LICENSE.md)). O formato das fichas se inspira no repositório [ctresb/leis](https://github.com/ctresb/leis).

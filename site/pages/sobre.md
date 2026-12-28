@@ -2,11 +2,11 @@
 
 <p class="frase-cor" markdown="1">Um acervo como um mapa onde as normas se encontram.</p>
 
-**Uma base aberta de conhecimento sobre os documentos que orientam e regulam a inteligência artificial no ensino. A curadoria é feita por professores. O acervo fica no GitHub e pode ser consultado por pessoas neste site e por assistentes de IA.**
+**Base aberta de conhecimento sobre os marcos que orientam e regulam a inteligência artificial (IA) na educação, no Brasil (federal, estadual e municipal) e em organismos internacionais. A curadoria é feita por professores. O acervo fica no GitHub e pode ser consultado por pessoas neste site e por assistentes de IA.**
 
 ## O que é
 
-Uma coleção de documentos sobre **inteligência artificial (IA) no ensino**. Ela tem dois grupos:
+Uma coleção de documentos sobre **inteligência artificial (IA) na educação**. Ela tem dois grupos:
 
 - **Marcos:** documentos oficiais que regulam ou orientam, como leis, decretos, resoluções, pareceres, planos, referenciais e guias.
 - **Referências:** documentos que ajudam a entender o tema, mas não são marcos, como estudos, relatórios e livros.
@@ -63,7 +63,7 @@ O [**Documento-base**](https://doi.org/10.5281/zenodo.25697666) explica por que 
 
 ## Como citar
 
-> GT FORMAÇÃO DE PROFESSORES EM IA (TEIA 3, CBAE/UFRJ). *Marcos da IA na Educação*: base aberta de conhecimento sobre os documentos que orientam e regulam a IA no ensino. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
+> GT FORMAÇÃO DE PROFESSORES EM IA (TEIA 3, CBAE/UFRJ). *Marcos da IA na Educação*: acervo aberto e curado de documentos oficiais sobre IA na Educação. Versão 1. Rio de Janeiro, 2026. Disponível em: https://valantien.github.io/marcos-ia-educacao. Acesso em: [data].
 
 ## Licença
 

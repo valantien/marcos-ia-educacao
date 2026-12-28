@@ -6,7 +6,7 @@ Estas regras valem para quem sugere, ficha ou confere um documento. Elas seguem 
 
 ## Princípios
 
-- **Projeto coletivo.** O acervo é dos professores do GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ). A curadoria é responsabilidade do grupo.
+- **Projeto coletivo e aberto.** O acervo nasceu no GT Formação de Professores em IA (TEIA 3, CBAE/UFRJ), que responde pela curadoria nesta primeira etapa. Pesquisadores de outros programas de pós-graduação e qualquer pessoa podem contribuir pelo repositório público, seguindo o Protocolo de Curadoria.
 - **Curadoria humana.** Professores selecionam, leem, resumem e conferem cada documento. Ferramentas automáticas e assistentes de IA só ajudam a encontrar documentos, a rascunhar fichas e a avisar mudanças. Essas ferramentas nunca decidem o que entra no acervo e nunca dão o selo de conferido. Quem decide é o protocolo, aplicado por professores.
 - **Transparência.** Toda ficha aparece no site desde o rascunho, com o selo da fase em que está. Toda decisão fica registrada em público.
 - **Acesso aberto.** Qualquer pessoa pode consultar o acervo, de forma livre e gratuita.

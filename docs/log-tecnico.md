@@ -8,6 +8,9 @@ Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui dec
 
 | # | Decisão | Tipo | Onde está detalhada |
 |---|---|---|---|
+| 232 | **Curadoria: "Projeto coletivo e aberto":** o primeiro princípio passa a dizer, como o Documento-base v3.3, que o acervo nasceu no GT e que qualquer pessoa pode contribuir pelo repositório público, seguindo o Protocolo de Curadoria. | MUDOU | `site/pages/curadoria.md` |
+| 231 | **Página Sobre alinhada ao Documento-base v3.3:** a frase de abertura passa a ser a do README, "IA no ensino" vira "IA na educação" e a citação do acervo fica igual à do Documento-base. | MUDOU | `site/pages/sobre.md` |
+| 230 | **README alinhado ao Documento-base v3.3:** o título passa a "Marcos da IA na Educação"; a abertura ganha o link do site, o problema e o público; entram a diferença entre marcos e documentos de referência, como usar (também com IA), quem faz e como citar o acervo; o site deixa de aparecer como "em construção". | MUDOU | `README.md` |
 | 229 | **Link para o Documento-base:** o README e a página Sobre passam a apontar para o Documento-base do projeto (versão 3.3), publicado no Zenodo com DOI. | NOVO | `README.md`, `site/pages/sobre.md` |
 
 ## 26/12/2026
