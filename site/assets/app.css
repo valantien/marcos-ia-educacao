@@ -701,7 +701,11 @@ body.m-read .tbtn.tico.mnu{display:inline-flex}
 .via:not(.via-main){display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:8px;align-items:center;align-content:start}
 .via:not(.via-main) .via-tx{display:contents}
 .via:not(.via-main) .via-d{grid-column:1/-1}
-.via:not(.via-main) b{font-size:15px;white-space:nowrap}
+.via:not(.via-main) b{font-size:15px} /* nome comprido quebra em duas linhas (decisão 256) */
+.via{min-width:0}
+.via:not(.via-main){align-content:center;border-color:color-mix(in srgb,var(--accent) 60%,transparent);background:color-mix(in srgb,var(--accent) 10%,var(--card))} /* as ferramentas do acervo em destaque */
+.via:not(.via-main):hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 18%,var(--card))}
+@media (max-width:1439px){#paths .via:not(.via-main){padding-left:9px;padding-right:6px;column-gap:8px}.via:not(.via-main) .via-ic{width:30px;height:30px}.via:not(.via-main) .via-ic .i{width:17px;height:17px}.via:not(.via-main) b{font-size:14px}}
 
 /* logo 3D do título (ajuste fino, 2026-11-19) */
 #hero h1.hero-title .hero-logo3d{display:block;height:2.08em;aspect-ratio:1;flex:none;margin-left:-.12em}

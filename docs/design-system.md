@@ -85,7 +85,7 @@ Regra: nunca duas cores no mesmo link.
 ### Quando usar e quando não usar
 
 - **Cartão principal** (coral no claro, ocre no escuro): a ação principal da tela. Só um por tela. Nunca para links secundários.
-- **Cartões secundários da home** ("Declaração de IA", "Acervo na sua IA"): só no computador. No celular saem, porque já estão no menu.
+- **Cartões secundários da home** ("Declaração de IA", "Autoavaliação para professores"): só no computador. No celular saem, porque já estão no menu.
 - **Cores das esferas:** só no mapa, na legenda, nas marcas de esfera e nas barras "por esfera" do painel da home. Nunca como cor de botão ou de destaque.
 - **Cores dos selos:** só nos selos de verificação. Nunca para outra coisa, para não confundir o leitor.
 
