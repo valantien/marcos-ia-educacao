@@ -12,4 +12,5 @@ Subprojeto do site: a pessoa responde a algumas perguntas e recebe a declaraçã
 - **Nada sai do navegador:** não incluir envio de dados, contador de visitas nem biblioteca de fora. A página bloqueia envios pela regra `connect-src 'none'`.
 - **Confirmações sempre desmarcadas** ao abrir.
 - **Norma nova ou alterada:** conferir o texto oficial, mudar as listas no começo de `gerador.js` e a data de conferência no fim de `index.html`.
+- **Antes de listar normas:** procurar no acervo inteiro as fichas com a palavra-chave `declaracao-ia`, para nenhuma ficar de fora.
 - **A vigiar:** o modelo oficial de declaração que a CAPES vai publicar (Portaria nº 494/2026, arts. 32 e 39).

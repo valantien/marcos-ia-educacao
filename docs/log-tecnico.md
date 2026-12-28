@@ -8,6 +8,7 @@ Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui dec
 
 | # | Decisão | Tipo | Onde está detalhada |
 |---|---|---|---|
+| 249 | **Instruções para assistentes atualizadas:** o `AGENTS.md` passa a citar o gerador de declaração e a palavra-chave `declaracao-ia`. Ficha nova sobre declaração de uso de IA pede conferir se o gerador precisa mudar, e o gerador consulta o acervo inteiro antes de listar normas. | MUDOU | `AGENTS.md`, `site/gerador/CONTEXT.md` |
 | 248 | **README com a Declaração de IA no topo:** o gerador entra na linha de links da abertura, com o mesmo nome do botão da home. | MUDOU | `README.md` |
 | 247 | **Mapa sem buraco:** o vão era o lugar reservado às palavras-chave, que ficam desligadas ao abrir (227). Agora as bolinhas visíveis se espalham primeiro, e as palavras-chave entram nos espaços entre elas quando ligadas. As cinco esferas continuam no mesmo lugar. | MUDOU | `site/assets/app.js` |
 | 246 | **Bolinhas mais fortes no modo claro:** cores das esferas mais fundas e menos névoa no fundo do mapa. O creme não muda. Testado e recusado: escurecer mais o creme, que reduz o contraste das bolinhas. Vale para o mapa, o gráfico da home e o Acervo. O modo escuro não muda. Teste em `_output/teste-modo-claro-2026-12-27/`. | MUDOU | `site/assets/app.css`, `site/assets/paginas.css`, `site/assets/app.js`, `docs/design-system.md` |
