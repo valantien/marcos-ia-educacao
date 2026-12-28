@@ -65,7 +65,7 @@ Regra: nunca duas cores no mesmo link.
 
 ## Componentes
 
-- **Menu do topo:** um só, em sanduíche ("☰ Menu", ícone antes da palavra), com todas as páginas em grupos. Letra de 14 px; grupos separados por linha (decisão 208). O HTML do menu é escrito à mão em `index.html`, `acervo.html`, `estrutura.html`, `glossario.html` e `404.html`, com cópia no gerador e nas duas autoavaliações: página nova entra em todas.
+- **Menu do topo:** um só, em sanduíche ("☰ Menu", ícone antes da palavra), com todas as páginas em grupos: Mapa e Acervo, "O projeto", "Ferramentas" (só as ferramentas do acervo, decisão 264) e "Repositório". Letra de 14 px; grupos separados por linha (decisão 208). O HTML do menu é escrito à mão em `index.html`, `acervo.html`, `estrutura.html`, `glossario.html` e `404.html`, com cópia no gerador e nas duas autoavaliações: página nova entra em todas.
 - **Ferramentas em caixas** (decisões 252 e 253): autoavaliação e gerador põem cada pergunta numa caixa (`--card`, contorno `--edge`, cantos `--r-card`); as opções de escolha única são caixas menores (`--paper`, 12 px de canto), e a marcada ganha contorno e fundo na cor de destaque. A caixa do resultado ("Sua declaração", "Seu relatório em PDF") é a mais forte da página: contorno de 2 px e fundo na cor de destaque.
 - **Página Glossário** (decisão 254): um termo por caixa, no mesmo desenho das ferramentas (`--card`, `--edge`, `--r-card`), em duas colunas no computador e uma no celular, com busca no alto.
 - **Rodapé** (decisão 250): três linhas em 14 px: nome do projeto em peso 600, origem no GT, links sublinhados e data. Igual em todas as páginas, menos na home, que não tem rodapé.
@@ -85,7 +85,7 @@ Regra: nunca duas cores no mesmo link.
 ### Quando usar e quando não usar
 
 - **Cartão principal** (coral no claro, ocre no escuro): a ação principal da tela. Só um por tela. Nunca para links secundários.
-- **Cartões secundários da home** ("Declaração de IA", na linha inteira; "Autoavaliação para professores" e "Autoavaliação para estudantes", lado a lado): só no computador. No celular saem, porque já estão no menu.
+- **Cartões secundários da home** ("Gerador de declaração de uso de IA", na linha inteira; "Autoavaliação para professores" e "Autoavaliação para estudantes", lado a lado): no computador e no celular (decisão 263). No celular são baixos, com 44 px de altura mínima e ícone sem fundo, para sobrar espaço para o mapa. Saem só em janelas largas com até 680 px de altura.
 - **Cores das esferas:** só no mapa, na legenda, nas marcas de esfera e nas barras "por esfera" do painel da home. Nunca como cor de botão ou de destaque.
 - **Cores dos selos:** só nos selos de verificação. Nunca para outra coisa, para não confundir o leitor.
 

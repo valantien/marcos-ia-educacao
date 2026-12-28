@@ -741,9 +741,11 @@ body.m-read .top #btn-theme,body.m-focus .top #btn-theme{margin-left:auto}
   #hero .kick{font-size:12px;margin-bottom:6px}
   #hero h1{font-size:24px;margin-bottom:8px}
   #hero .lede{font-size:14px;line-height:1.5;margin-bottom:12px}
-  #hero .paths{display:flex;gap:0;margin-bottom:0}
-  .via:not(.via-main){display:none}
-  .via-main{grid-column:auto;padding:8px 14px 8px 8px;gap:10px;border-radius:12px;white-space:nowrap}
+  #hero .paths{gap:6px;margin-bottom:0}
+  /* ferramentas também no celular, em cartões baixos (decisão 263) */
+  #paths .via:not(.via-main){min-height:44px;padding:6px 6px 6px 10px;column-gap:7px;border-radius:12px}
+  .via:not(.via-main) .via-ic{width:18px;height:18px;background:none}
+  .via-main{padding:8px 14px 8px 8px;gap:10px;border-radius:12px;white-space:nowrap}
   .via-main b{font-size:16px}
   .via-main .via-ic{width:30px;height:30px;border-radius:8px}
   .via-main .via-ic .i{width:16px;height:16px}

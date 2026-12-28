@@ -1,6 +1,7 @@
 /* Gerador de declaração de uso de IA. Usa as cores e as letras do site (assets/paginas.css). */
 .gd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:16px;align-items:start;margin-top:28px}
 .gd-form{display:grid;gap:16px;min-width:0}
+main>.lede{max-width:none} /* cabe em uma linha no computador (decisão 262) */
 /* cada pergunta numa caixa, como na autoavaliação (decisão 253); o título flutua para ficar dentro da borda */
 .gd fieldset{min-width:0;background:var(--card);border:var(--edge);border-radius:var(--r-card);padding:24px 26px}
 .gd fieldset>legend{float:left;width:100%}
