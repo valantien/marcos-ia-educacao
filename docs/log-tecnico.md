@@ -8,6 +8,7 @@ Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui dec
 
 | # | Decisão | Tipo | Onde está detalhada |
 |---|---|---|---|
+| 265 | **Autoavaliação para professores mais fiel à UNESCO:** as 15 afirmações foram relidas contra o PDF, e seis mudaram (1, 3, 8, 11, 14 e 15) porque acrescentavam ou deslocavam o sentido do trecho. A 8 ganha na tela o trecho sobre vantagens e limitações das ferramentas (p. 39). Pontuação e faixas não mudam. | MUDOU | `site/autoavaliacao/autoavaliacao.js`, `site/autoavaliacao/CONTEXT.md` |
 | 264 | **Menu com o grupo "Ferramentas":** "Usar" passa a "Ferramentas" e fica só com o gerador e as duas autoavaliações. "Acervo na sua IA" e "Glossário" vão para "O projeto". | MUDOU | menu das oito páginas HTML |
 | 263 | **Ferramentas na home do celular:** os três cartões (gerador e autoavaliações), antes só no computador, aparecem também no celular, em versão mais baixa, abaixo de "Explorar os marcos". | MUDOU | `site/assets/app.css` |
 | 262 | **Parágrafo de abertura sem quebra estranha:** o texto abaixo do título nas três ferramentas deixa de quebrar antes da largura das caixas. No gerador, cabe em uma linha; nas autoavaliações, fica uma frase por linha. No celular, o texto corre normalmente. | MUDOU | `site/gerador/gerador.css`, `site/autoavaliacao/autoavaliacao.css` |

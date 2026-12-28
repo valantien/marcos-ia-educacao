@@ -14,11 +14,11 @@ const RESPOSTAS = ['Nunca', 'Raramente', 'Às vezes', 'Quase sempre', 'Sempre'];
 // cada competência: [nome no documento, página, afirmação, trecho literal]
 const DIMENSOES = [
   { nome: 'Mentalidade centrada no ser humano', curto: 'Ser humano', linhas: ['Mentalidade centrada', 'no ser humano'], c: [
-    ['Autonomia humana', 30, 'Antes de usar uma ferramenta de IA, penso no que eu ou meus estudantes podemos deixar de aprender com ela.',
+    ['Autonomia humana', 30, 'Antes de usar uma ferramenta de IA, avalio se ela pode reduzir a minha autonomia ou a dos estudantes.',
       'Os professores têm a compreensão crítica de que a IA é liderada por humanos e que as decisões corporativas e individuais dos criadores de IA têm um impacto profundo na autonomia e nos direitos humanos, e estão cientes da importância da autonomia humana ao avaliar e usar ferramentas de IA.'],
     ['Responsabilidade humana', 36, 'Quando a IA sugere uma nota, um parecer ou uma decisão, reviso tudo e dou a palavra final.',
       'Os professores podem demonstrar uma compreensão aprofundada da responsabilidade e da determinação humanas na implementação e no uso adequados da IA, bem como uma capacidade crítica de avaliar as capacidades da IA em facilitar os ciclos de decisão entre humano-IA e afirmações exageradas sobre o uso de IA para substituir os humanos na tomada de decisões de alto risco na educação.'],
-    ['Responsabilidade social', 43, 'Participo de debates ou decisões sobre os efeitos da IA na educação e na sociedade.',
+    ['Responsabilidade social', 43, 'Participo de debates ou ações por um uso da IA que promova inclusão e justiça social.',
       'Os professores são capazes de participar ativamente e contribuir para a construção de sociedades inclusivas de IA, guiadas por uma compreensão crítica das implicações da IA para as normas sociais, promovendo o design e o uso de IA para o aprimoramento do bem-estar humano, da inclusão e da justiça social.'],
   ] },
   { nome: 'Ética da IA', curto: 'Ética', linhas: ['Ética da IA'], c: [
@@ -32,15 +32,15 @@ const DIMENSOES = [
   { nome: 'Fundamentos e aplicações de IA', curto: 'Fundamentos', linhas: ['Fundamentos e', 'aplicações de IA'], c: [
     ['Técnicas e aplicações básicas de IA', 32, 'Explico a estudantes ou colegas o que é um modelo de IA e qual é o papel dos dados no treinamento dele.',
       'Espera-se que os professores adquiram conhecimento conceitual básico sobre IA, incluindo: a definição de IA, conhecimento básico sobre como os modelos de IA são treinados e sobre dados e algoritmos; principais categorias de tecnologias de IA e exemplos de cada uma.'],
-    ['Habilidades de aplicação', 38, 'Testo a mesma tarefa em ferramentas de IA diferentes para escolher a mais adequada.',
-      'Espera-se que os professores sejam capazes de operar com eficiência as ferramentas de IA adotadas em ambientes educacionais; aprofundar seu conhecimento de várias categorias de tecnologias de IA e suas habilidades práticas em relação a dados e algoritmos que sejam apropriados para ensinar responsabilidades e competências básicas, ao mesmo tempo que infundem princípios éticos relevantes na prática.'],
+    ['Habilidades de aplicação', '38 e 39', 'Escolho a ferramenta de IA para cada tarefa conhecendo suas vantagens e limitações.',
+      'Espera-se que os professores sejam capazes de operar com eficiência as ferramentas de IA adotadas em ambientes educacionais; aprofundar seu conhecimento de várias categorias de tecnologias de IA e suas habilidades práticas em relação a dados e algoritmos que sejam apropriados para ensinar responsabilidades e competências básicas, ao mesmo tempo que infundem princípios éticos relevantes na prática. [...] Com base em uma compreensão aprofundada das vantagens e limitações de diferentes categorias de tecnologias de IA, operar habilmente ferramentas de IA amplamente utilizadas.'],
     ['Criar com IA', 45, 'Monto ou adapto ferramentas de IA para uma necessidade do meu trabalho, como um assistente com instruções próprias.',
       'Os professores são capazes de personalizar ou modificar ferramentas de IA de maneira proficiente, aplicando conhecimento conceitual aprimorado e habilidades operacionais para criar ambientes de aprendizagem inclusivos assistidos por IA e enfrentar desafios mais amplos em contextos educacionais.'],
   ] },
   { nome: 'Pedagogia de IA', curto: 'Pedagogia', linhas: ['Pedagogia de IA'], c: [
     ['Ensino assistido por IA', 33, 'Ao planejar uma aula ou formação, decido se a IA ajuda ou atrapalha o que quero ensinar.',
       'Espera-se que os professores sejam capazes de identificar e aproveitar os benefícios pedagógicos das ferramentas de IA para facilitar o planejamento de aulas de disciplinas específicas, o ensino e a avaliação, ao mesmo tempo que mitigam os riscos.'],
-    ['Integração IA-pedagogia', 39, 'Planejo atividades em que os estudantes usam IA e explicam as escolhas que fizeram.',
+    ['Integração IA-pedagogia', 39, 'Integro a IA em atividades centradas no estudante, que estimulam o pensamento crítico.',
       'Os professores são capazes de integrar habilmente a IA no planejamento e na realização de práticas de aprendizagem centradas no estudante para promover o envolvimento, apoiar a aprendizagem diferenciada e melhorar as interações professor-estudante, com o objetivo de promover a empatia, bem como o pensamento crítico e as habilidades de resolução de problemas entre os estudantes.'],
     ['Inovação pedagógica aprimorada por IA', 46, 'Mudo o meu modo de ensinar com base no que observo nas atividades com IA.',
       'Os professores são capazes de: avaliar com pensamento crítico o impacto da IA no ensino, na aprendizagem e na avaliação; planejar e facilitar cenários de aprendizagem imersos em IA para apoiar a aprendizagem interdisciplinar ou específica dos estudantes, o pensamento crítico e a resolução de problemas; e alavancar dados e feedback para explorar continuamente a inovação pedagógica centrada no estudante.'],
@@ -48,9 +48,9 @@ const DIMENSOES = [
   { nome: 'IA para o desenvolvimento profissional', curto: 'Desenvolvimento', linhas: ['IA para o', 'desenvolvimento', 'profissional'], c: [
     ['Possibilitar a aprendizagem profissional ao longo da vida', 34, 'Comparo o que já sei sobre IA com o que o meu trabalho exige e escolho o que estudar.',
       'Espera-se que os professores sejam capazes de explorar o uso de ferramentas de IA para melhorar seu desenvolvimento profissional e suas práticas reflexivas, avaliar suas necessidades de aprendizagem e personalizar seus caminhos de aprendizagem em um cenário educacional em rápida evolução.'],
-    ['IA para melhorar a aprendizagem organizacional', 41, 'Participo de um grupo ou comunidade em que educadores aprendem juntos sobre IA.',
+    ['IA para melhorar a aprendizagem organizacional', 41, 'Uso ferramentas de IA para trocar recursos e aprender com outros educadores.',
       'Os professores são capazes de utilizar com confiança as ferramentas de IA para uma participação personalizada em comunidades de aprendizagem profissional colaborativa, aproveitando-as para partilhar recursos, participar na aprendizagem entre pares e contribuir para a adaptação dinâmica.'],
-    ['IA para apoiar o desenvolvimento profissional', 48, 'Crio ou adapto recursos de IA para a formação de outros educadores e avalio se funcionaram.',
+    ['IA para apoiar o desenvolvimento profissional', 48, 'Adapto ferramentas de IA para a minha formação ou a de colegas e avalio se funcionam.',
       'Os professores podem personalizar e modificar as ferramentas de IA para melhorar seu desenvolvimento profissional e testar e validar continuamente estratégias sobre o uso eficaz da IA para atender às suas próprias necessidades de desenvolvimento profissional e às de suas comunidades.'],
   ] },
 ];

@@ -12,6 +12,7 @@ Subprojeto do site: a pessoa responde a 15 afirmações sobre a própria prátic
 
 - **Versão para estudantes:** fica em `../autoavaliacao-estudantes/` e usa o `autoavaliacao.css` desta pasta. Mudança no visual vale para as duas: conferir ambas, também na impressão.
 - **Fonte única:** UNESCO, *Marco referencial de competências em IA para professores* (2025). Trecho entre aspas é literal e leva a página. Ao mudar um trecho, conferir no PDF.
+- **Afirmações coladas ao trecho** (decisão 265): cada uma diz, em linguagem de professor, o que o trecho pede. Não acrescentar prática que o trecho não traz. `[...]` marca corte no trecho.
 - **O que é nosso e a página diz que é:** as afirmações, a escala de respostas, os pontos e as faixas (34 e 67).
 - **Numeração:** dimensões de 1 a 5, na ordem da Tabela 1 (p. 23); afirmações de 1 a 15.
 - **Nada sai do navegador:** não incluir envio de dados, cadastro, contador de visitas nem biblioteca de fora. A página bloqueia envios pela regra `connect-src 'none'`.
