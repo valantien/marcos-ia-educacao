@@ -67,7 +67,11 @@ atualizado_em: AAAA-MM-DD   # última revisão da ficha (status, situação, tex
 
 ## Mapa do documento
 
-<!-- Só depois do selo verde. Logo abaixo do diagrama, uma frase em texto descrevendo o mapa (acessibilidade para leitores de tela). É interpretação: revisar na curadoria. -->
+<!-- [OPCIONAL] Só para documentos com estrutura para mostrar (referenciais, guias, diretrizes); norma curta não precisa. Se não houver mapa, apagar a seção.
+     Pode entrar desde o Rascunho, feito com o original aberto; é interpretação: revisar na curadoria (decisão 267).
+     Mostra como a obra se organiza, sem repetir o Resumo. Usar os termos do documento, com no máximo três níveis: raiz, ramos e folhas.
+     Folha com rótulo: "Rótulo: texto". O site desenha o mapa a partir deste bloco.
+     Logo abaixo, uma frase que diz o que o mapa cobre, com as páginas, e o que ficou de fora ou foi resumido por nós. -->
 
 ```mermaid
 mindmap
@@ -114,11 +118,8 @@ mindmap
 
 ## Marcos relacionados
 
-<!-- [QUANDO FIZER SENTIDO] -->
-```mermaid
-flowchart LR
-  A[Este marco] --- B[Marco relacionado]
-```
+<!-- [QUANDO FIZER SENTIDO] Lista simples de links, igual ao campo `relacionados`. Sem diagrama: o grafo do site já mostra as ligações (decisão 267). -->
+- [Título do marco relacionado](caminho/da/ficha.md)
 
 ## Observações
 

@@ -8,6 +8,7 @@ Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui dec
 
 | # | Decisão | Tipo | Onde está detalhada |
 |---|---|---|---|
+| 267 | **Mapa mental nas fichas:** a seção "Mapa do documento" passa a aparecer no site, desenhada por `scripts/site.py` a partir do bloco Mermaid da ficha. No modelo, o mapa é opcional e pode entrar desde o Rascunho. O diagrama de "Marcos relacionados" vira lista de links, porque repetia o grafo. As fichas antigas mudam aos poucos. A seção vazia deixa de aparecer no site. | MUDOU | `docs/modelo-ficha-marco.md`, `scripts/site.py`, `site/assets/app.css` |
 | 266 | **Regra de fidelidade à fonte:** todo texto nosso baseado em um documento é comparado com o original, frase por frase, antes de entrar. Nasceu da revisão das duas autoavaliações, em que várias afirmações se afastavam do texto da UNESCO. | DECIDIDO | `AGENTS.md` |
 | 265 | **Autoavaliação para professores mais fiel à UNESCO:** as 15 afirmações foram relidas contra o PDF, e seis mudaram (1, 3, 8, 11, 14 e 15) porque acrescentavam ou deslocavam o sentido do trecho. A 8 ganha na tela o trecho sobre vantagens e limitações das ferramentas (p. 39). Pontuação e faixas não mudam. | MUDOU | `site/autoavaliacao/autoavaliacao.js`, `site/autoavaliacao/CONTEXT.md` |
 | 264 | **Menu com o grupo "Ferramentas":** "Usar" passa a "Ferramentas" e fica só com o gerador e as duas autoavaliações. "Acervo na sua IA" e "Glossário" vão para "O projeto". | MUDOU | menu das oito páginas HTML |

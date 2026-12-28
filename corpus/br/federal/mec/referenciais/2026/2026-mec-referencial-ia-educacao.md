@@ -75,7 +75,7 @@ mindmap
       Desigualdade de acesso
       Escolha de plataformas
     Por etapa
-      Educação Infantil: não recomendado
+      Educação Infantil: não recomendado, salvo para inclusão
       Fundamental: letramento em IA
       Médio: uso crítico em projetos
       Profissional e Tecnológica

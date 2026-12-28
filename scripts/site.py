@@ -9,6 +9,7 @@ Gera (não editar à mão):
   site/data/acervo-completo.md  todas as fichas num só texto, para assistentes de IA
   site/llms.txt                o "bilhete" para robôs de IA
 """
+from html import escape
 import glob, json, os, re, shutil, sys, unicodedata
 from collections import Counter, defaultdict
 from datetime import date
@@ -122,11 +123,41 @@ def tirar_conferencia(md):
     )
 
 
+def mapa_mental(md):
+    """Troca o bloco mermaid "mindmap" da ficha pelo mapa no visual do site (listas HTML, estilo em .mapa no app.css).
+    No arquivo da ficha o bloco continua em Mermaid, que o GitHub desenha."""
+    def troca(m):
+        raiz, ramos = "", []
+        for linha in m.group(1).splitlines():
+            t = linha.strip()
+            if not t:
+                continue
+            nivel = (len(linha) - len(linha.lstrip())) // 2
+            if nivel == 1:
+                raiz = re.sub(r"^\w*\(\((.*)\)\)$", r"\1", t)
+            elif nivel == 2:
+                ramos.append((t, []))
+            else:
+                ramos[-1][1].append(t)
+        L = ['<div class="mapa" markdown="0">', '<div class="mapa-dentro">', f'<p class="mapa-raiz">{escape(raiz)}</p>', '<ul class="mapa-ramos">']
+        for nome, folhas in ramos:
+            L += [f'<li><span class="mapa-ramo">{escape(nome)}</span>', "<ul>"]
+            for f in folhas:
+                rotulo, sep, resto = f.partition(": ")
+                L.append(f"<li><span><b>{escape(rotulo)}</b> {escape(resto)}</span></li>" if sep else f"<li><span>{escape(f)}</span></li>")
+            L += ["</ul>", "</li>"]
+        return "\n\n" + "\n".join(L + ["</ul>", "</div>", "</div>"]) + "\n\n"
+    return re.sub(r"```mermaid\nmindmap\n(.*?)```", troca, md, flags=re.S)
+
+
 def limpar_corpo(md):
     """Tira da ficha o que o site já mostra no cabeçalho (título, capa, quadro, selo, diagramas)."""
     md = re.sub(r"^# .*\n", "", md, count=1, flags=re.M)
     md = re.sub(r"<img[^>]*>\s*\n?", "", md)
+    md = mapa_mental(md)
     md = re.sub(r"```mermaid\n.*?```\n?", "", md, flags=re.S)
+    # seção do mapa ainda vazia (só com o comentário do modelo) não aparece
+    md = re.sub(r"^## Mapa do documento\s*\n(?:<!--.*?-->\s*)?(?=^## )", "", md, flags=re.S | re.M)
     # quadro de identificação (tabela com **Tipo**)
     md = re.sub(r"(?:^\|.*\|\s*\n)+", lambda m: "" if "**Tipo**" in m.group(0) else m.group(0), md, flags=re.M)
     # aviso de verificação (o selo já aparece no topo)

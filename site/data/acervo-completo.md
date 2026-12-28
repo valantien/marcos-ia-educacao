@@ -440,119 +440,6 @@ Gerado em 2026-12-28 a partir de https://github.com/valantien/marcos-ia-educacao
 
 ---
 
-## AI Competency Framework for Students (UNESCO)
-
-- **Selo:** Rascunho (rascunho: Conhecimento geral; link oficial do UNESDOC conferido na decisão 146, falta conferir o conteúdo completo por dois curadores.)
-- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2024-09
-- **Natureza:** orientador · **Situação:** Publicado; orientador internacional.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391105
-
-> [!WARNING]
-> **Verificação: Rascunho.** Conhecimento geral; link oficial do UNESDOC conferido na decisão 146, falta conferir o conteúdo completo por dois curadores.
-
-| | |
-|---|---|
-| **Tipo** | Referencial de competências |
-| **Órgão** | UNESCO |
-| **ID** | Sem número · 09/2024 |
-| **Esfera** | Internacional |
-| **Natureza** | Orientador internacional |
-| **Situação** | Publicado |
-| **Nível de ensino** | Educação Básica |
-| **Palavras-chave** | #competencias #curriculo |
-| **Link** | [UNESDOC pf0000391105](https://unesdoc.unesco.org/ark:/48223/pf0000391105) |
-
-> [!NOTE]
-> **Ementa oficial:** Define as competências em IA esperadas de estudantes.
-
-### Resumo
-
-- Publicado junto com o referencial para professores [conhecimento geral].
-
-### Trechos do documento
-
-> [NÃO VERIFICADO — preencher com trechos literais da fonte oficial (UNESDOC) na conferência.]
-
-### O que significa na prática
-
-> [!IMPORTANT]
-> **Em resumo:** Mostra o que se espera que os alunos aprendam sobre IA.
-
-> [!TIP]
-> **No ensino:** Ajuda a definir objetivos de aprendizagem ao trabalhar IA em sala.
-
-> [!TIP]
-> **Na gestão:** Referência para incluir IA no currículo da escola ou da rede.
-
-### Como citar
-
-> [!NOTE]
-> [NÃO VERIFICADO — preencher a referência ABNT após conferência na fonte oficial.]
-
-### Observações
-
-> [!CAUTION]
-> **Nota do GT:** Leitura original do GT para a sugestão de ementa: Ajuda a ementa a mostrar ao professor o que se espera que ele desenvolva nos alunos.
-
----
-
-## AI Competency Framework for Teachers (UNESCO)
-
-- **Selo:** Rascunho (rascunho: Ano e estrutura de conhecimento geral, confirmados pela citação do MEC (O Povo). Link do UNESDOC NÃO VERIFICADO.)
-- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2024-09
-- **Natureza:** orientador · **Situação:** Publicado; orientador internacional.
-- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391104
-
-> [!WARNING]
-> **Verificação: Rascunho.** Ano e estrutura de conhecimento geral, confirmados pela citação do MEC (O Povo). Link do UNESDOC NÃO VERIFICADO.
-
-| | |
-|---|---|
-| **Tipo** | Referencial de competências |
-| **Órgão** | UNESCO |
-| **ID** | Sem número · 09/2024 |
-| **Esfera** | Internacional |
-| **Natureza** | Orientador internacional |
-| **Situação** | Publicado |
-| **Nível de ensino** | Todos |
-| **Palavras-chave** | #competencias #formacao-docente |
-| **Link** | [UNESDOC (não verificado)](https://unesdoc.unesco.org/ark:/48223/pf0000391104) |
-
-> [!NOTE]
-> **Ementa oficial:** Define as competências em IA esperadas de professores.
-
-### Resumo
-
-- Cinco dimensões: mentalidade centrada no humano, ética da IA, fundamentos e aplicações de IA, pedagogia com IA e IA para desenvolvimento profissional (citado pelo MEC via O Povo).
-- Três níveis de progressão: adquirir, aprofundar e criar (Porvir).
-
-### Trechos do documento
-
-> [NÃO VERIFICADO — preencher com trechos literais da fonte oficial (UNESDOC) na conferência.]
-
-### O que significa na prática
-
-> [!IMPORTANT]
-> **Em resumo:** Mapa das competências em IA de um professor, em cinco dimensões (mentalidade centrada no humano, ética, fundamentos da IA, pedagogia com IA, desenvolvimento profissional) e três níveis (adquirir, aprofundar, criar).
-
-> [!TIP]
-> **No ensino:** Usar para se autoavaliar e escolher por onde começar.
-
-> [!TIP]
-> **Na gestão:** Estrutura pronta para organizar formações em IA para a equipe, por nível.
-
-### Como citar
-
-> [!NOTE]
-> [NÃO VERIFICADO — preencher a referência ABNT após conferência na fonte oficial.]
-
-### Observações
-
-> [!CAUTION]
-> **Nota do GT:** Leitura original do GT para a sugestão de ementa: Já escolhido pelo GT como referência (Aula 3). As 5 dimensões × 3 níveis podem ser a espinha da ementa: cada dimensão vira um módulo e os níveis viram trilhas.
-
----
-
 ## The potential impact of Artificial Intelligence on equity and inclusion in education
 
 - **Categoria:** Documento de referência (catalogado pelo maintainer; a conferência em dupla aplica-se apenas aos marcos)
@@ -655,6 +542,224 @@ Gerado em 2026-12-28 a partir de https://github.com/valantien/marcos-ia-educacao
 
 > [!IMPORTANT]
 > **Em resumo.** Mapeia casos de uso de IA e outras tecnologias emergentes em administrações públicas da Europa, analisando a passagem de projetos-piloto à implementação efetiva e os desafios de governança. Útil como panorama comparado sobre como governos estão adotando IA nos serviços públicos.
+
+---
+
+## AI Competency Framework for Students (UNESCO)
+
+- **Selo:** Rascunho (rascunho: Dados, resumo e trechos preenchidos a partir da tradução oficial em português (UNESCO, 2025, PDF). ISBN e DOI do original lidos no PDF em inglês da UNESCO. Link do UNESDOC conferido na decisão 146. Falta a conferência de dois(duas) curadores(as).)
+- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2024
+- **Natureza:** orientador · **Situação:** Publicado; orientador internacional.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391105
+
+> [!WARNING]
+> **Verificação: Rascunho.** Dados, resumo e trechos preenchidos a partir da tradução oficial em português (UNESCO, 2025, PDF). ISBN e DOI do original lidos no PDF em inglês da UNESCO. Link do UNESDOC conferido na decisão 146. Falta a conferência de dois(duas) curadores(as).
+
+| | |
+|---|---|
+| **Tipo** | Referencial de competências |
+| **Órgão** | UNESCO |
+| **ID** | Sem número · 2024 (tradução oficial em português: 2025) |
+| **Esfera** | Internacional |
+| **Natureza** | Orientador internacional |
+| **Situação** | Publicado |
+| **Nível de ensino** | Educação Básica |
+| **Palavras-chave** | #competencias #curriculo |
+| **Link** | [UNESDOC pf0000391105](https://unesdoc.unesco.org/ark:/48223/pf0000391105) |
+
+> [!NOTE]
+> **Ementa oficial:** O “Marco referencial de competências em IA para estudantes”, da UNESCO, visa ajudar os educadores nessa integração, descrevendo 12 competências em quatro dimensões: “mentalidade centrada no ser humano”, “ética da IA”, “técnicas e aplicações de IA” e “projeto de sistema de IA”. (frase do “Breve resumo” da tradução oficial; a integração é a dos objetivos de aprendizagem da IA aos currículos escolares oficiais)
+
+### Mapa do documento
+
+```mermaid
+mindmap
+  root((Competências em IA para estudantes))
+    Princípios
+      Abordagem crítica à IA
+      Interação centrada no ser humano
+      IA ambientalmente mais sustentável
+      Inclusão no desenvolvimento de competências
+      Competências básicas para a aprendizagem ao longo da vida
+    1. Mentalidade centrada no ser humano
+      Compreender: Autonomia humana
+      Aplicar: Responsabilidade humana
+      Criar: Cidadania na era da IA
+    2. Ética da IA
+      Compreender: Ética incorporada
+      Aplicar: Uso seguro e responsável
+      Criar: Ética desde a concepção
+    3. Técnicas e aplicações de IA
+      Compreender: Fundamentos de IA
+      Aplicar: Habilidades voltadas à aplicação
+      Criar: Criação de ferramentas de IA
+    4. Projeto de sistemas de IA
+      Compreender: Escopo do problema
+      Aplicar: Projeto de arquitetura
+      Criar: Ciclos de iteração e feedback
+```
+
+O mapa mostra os cinco princípios (títulos do Capítulo 2, p. 14 a 17, resumidos por nós) e as 12 competências por aspecto e nível (Tabela 1, p. 19, com os nomes do documento; a numeração dos aspectos é nossa). Não inclui as orientações de aplicação do Capítulo 5.
+
+### Resumo
+
+- Define 12 blocos de competências: quatro aspectos em três níveis de progressão (p. 18 e Tabela 1, p. 19).
+- Os quatro aspectos: mentalidade centrada no ser humano; ética da IA; técnicas e aplicações de IA; projeto de sistemas de IA (p. 18 e 19).
+- Os três níveis: Compreender, Aplicar e Criar (p. 19). Compreender é para todos os estudantes, e os resultados de Aplicar são relevantes para todos (p. 20).
+- No nível Criar, para quem não tem grande interesse em se aprofundar, a oferta deve ser eletiva, e não obrigatória (p. 21).
+- É um marco mundial, que cada sistema de ensino deve adaptar à sua realidade (p. 13).
+
+### Trechos do documento
+
+Trechos da tradução oficial em português (2025), com o número da página impressa. “MRCE-IA” é a sigla do marco.
+
+> **Pensamento crítico (p. 15):** “Embora a IA possa ser usada para desafiar e ampliar o pensamento humano, não se deve permitir que ela usurpe ou substitua o pensamento crítico.”
+
+> **Estrutura (p. 18):** “O MRCE-IA define 12 blocos de competências com base em uma matriz de duas dimensões. A primeira dimensão compreende quatro aspectos interligados de competências em IA, enquanto a segunda dimensão inclui três níveis de progressão ou domínio com os quais os estudantes devem se envolver iterativamente.”
+
+> **Nível Compreender (p. 20):** “Este primeiro nível é destinado a todos os estudantes.”
+
+> **Nível Criar (p. 21):** “Para os estudantes que não têm um grande interesse em aprofundar seus estudos na área, os resultados de aprendizagem neste nível, em especial no aspecto ‘projeto de sistema de IA’, devem ser ofertados como programas eletivos e não como requisitos obrigatórios para todos os estudantes.”
+
+> **Quem define os objetivos (p. 27):** “Cabe aos órgãos responsáveis pelo desenvolvimento curricular nacionais ou institucionais definir objetivos concretos de aprendizagem”
+
+### O que significa na prática
+
+> [!IMPORTANT]
+> **Em resumo:** Descreve 12 competências em IA para estudantes, organizadas em quatro aspectos e três níveis: Compreender, Aplicar e Criar.
+
+> [!TIP]
+> **No ensino:** Ajuda a definir objetivos de aprendizagem e a escolher métodos de ensino apropriados à idade da turma (p. 19).
+
+> [!TIP]
+> **Na gestão:** Referência para incluir a IA no currículo da escola ou da rede. O documento diz que os objetivos concretos devem ser definidos por quem cuida do currículo, conforme a preparação de estudantes e professores, o tempo disponível e o ambiente local (p. 27).
+
+### Como citar
+
+> [!NOTE]
+> UNESCO. Marco referencial de competências em IA para estudantes. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. ISBN 978-65-86603-48-4. Título original: AI competency framework for students, 2024. DOI do original: 10.54675/JKJB9835.
+
+### Marcos relacionados
+
+- [Marco referencial de competências em IA para professores (UNESCO, 2024)](2024-unesco-ai-competency-framework-teachers.md)
+- [Currículos de IA para a educação básica: um mapeamento (UNESCO, 2022)](../../estudos/2022/2022-unesco-curriculos-ia-educacao-basica-mapeamento.md)
+
+### Observações
+
+> [!CAUTION]
+> **Nota do GT:** Leitura original do GT para a sugestão de ementa: Ajuda a ementa a mostrar ao professor o que se espera que ele desenvolva nos alunos.
+
+---
+
+## AI Competency Framework for Teachers (UNESCO)
+
+- **Selo:** Rascunho (rascunho: Dados, resumo e trechos preenchidos a partir da tradução oficial em português (UNESCO, 2025, PDF). ISBN e DOI do original lidos no PDF em inglês da UNESCO. Falta abrir o link do UNESDOC, cujo código veio de um catálogo de terceiros. Falta a conferência de dois(duas) curadores(as).)
+- **Órgão:** UNESCO · **Esfera:** internacional · **Data:** 2024
+- **Natureza:** orientador · **Situação:** Publicado; orientador internacional.
+- **Link oficial:** https://unesdoc.unesco.org/ark:/48223/pf0000391104
+
+> [!WARNING]
+> **Verificação: Rascunho.** Dados, resumo e trechos preenchidos a partir da tradução oficial em português (UNESCO, 2025, PDF). ISBN e DOI do original lidos no PDF em inglês da UNESCO. Falta abrir o link do UNESDOC, cujo código veio de um catálogo de terceiros. Falta a conferência de dois(duas) curadores(as).
+
+| | |
+|---|---|
+| **Tipo** | Referencial de competências |
+| **Órgão** | UNESCO |
+| **ID** | Sem número · 2024 (tradução oficial em português: 2025) |
+| **Esfera** | Internacional |
+| **Natureza** | Orientador internacional |
+| **Situação** | Publicado |
+| **Nível de ensino** | Todos |
+| **Palavras-chave** | #competencias #formacao-docente |
+| **Link** | [UNESDOC (não verificado)](https://unesdoc.unesco.org/ark:/48223/pf0000391104) |
+
+> [!NOTE]
+> **Ementa oficial:** O “Marco referencial de competências em IA para professores” aborda essa lacuna definindo os conhecimentos, as habilidades e os valores que os professores devem dominar na era da IA. (frase do “Breve resumo” da tradução oficial; a lacuna é a falta de marcos e de programas nacionais de formação de professores em IA)
+
+### Mapa do documento
+
+```mermaid
+mindmap
+  root((Competências em IA para professores))
+    Princípios
+      Futuros digitais inclusivos
+      Abordagem centrada no ser humano
+      Direitos e papéis dos professores
+      IA confiável e ambientalmente sustentável
+      Aplicável a todos os professores
+      Aprendizagem profissional ao longo da vida
+    1. Mentalidade centrada no ser humano
+      Adquirir: Autonomia humana
+      Aprofundar: Responsabilidade humana
+      Criar: Responsabilidade social
+    2. Ética da IA
+      Adquirir: Princípios éticos
+      Aprofundar: Uso seguro e responsável
+      Criar: Criação conjunta de regras éticas
+    3. Fundamentos e aplicações de IA
+      Adquirir: Técnicas e aplicações básicas de IA
+      Aprofundar: Habilidades de aplicações
+      Criar: Criação com IA
+    4. Pedagogia de IA
+      Adquirir: Ensino assistido por IA
+      Aprofundar: Integração IA-pedagogia
+      Criar: Transformação pedagógica aprimorada por IA
+    5. IA para o desenvolvimento profissional
+      Adquirir: IA que permite a aprendizagem profissional ao longo da vida
+      Aprofundar: IA para melhorar a aprendizagem organizacional
+      Criar: IA para apoiar a transformação profissional
+```
+
+O mapa mostra os seis princípios (títulos do Capítulo 2, p. 16 a 20, resumidos por nós) e as 15 competências por aspecto e nível (Tabela 1, p. 23, com os nomes do documento). Não inclui as sugestões de implementação do Capítulo 5.
+
+### Resumo
+
+- Descreve 15 competências: cinco aspectos em três níveis de progressão (p. 22 e Tabela 1, p. 23).
+- Os cinco aspectos: mentalidade centrada no ser humano; ética da IA; fundamentos e aplicações de IA; pedagogia de IA; IA para o desenvolvimento profissional (p. 22).
+- Os três níveis: Adquirir, Aprofundar e Criar (p. 23). Todos os professores devem ter oportunidades de acessar o nível Adquirir (p. 25).
+- É para professores que aplicam a IA nas principais áreas temáticas, e não para especialistas que ensinam IA avançada (p. 13).
+- Serve de referência para marcos nacionais, estaduais e institucionais, para programas de formação e para avaliar as competências em IA dos professores (p. 13).
+
+### Trechos do documento
+
+Trechos da tradução oficial em português (2025), com o número da página impressa. “MRCP-IA” é a sigla do marco.
+
+> **Público-alvo (p. 13):** “O MRCP-IA tem como público-alvo os professores que precisam aplicar a IA para facilitar a aprendizagem nas principais áreas temáticas. Ele não foi projetado para professores especializados e encarregados de ensinar conhecimentos e habilidades avançadas de IA.”
+
+> **Papel do professor (p. 13):** “Os professores não devem e não podem ser substituídos pela tecnologia”
+
+> **Responsabilidade (p. 17):** “Os professores devem permanecer responsáveis pelas decisões pedagógicas no uso de IA no ensino e na facilitação de seus usos pelos estudantes.”
+
+> **Tempo e recursos (p. 21):** “As políticas de gestão docente devem alocar tempo e recursos suficientes para que os professores se envolvam em atividades de formação e desenvolvimento profissional”
+
+> **Ritmos diferentes (p. 26):** “Por exemplo, um professor pode demonstrar competência em fundamentos de IA no nível Aprofundar, enquanto ainda trabalha na ética no nível Adquirir.”
+
+### O que significa na prática
+
+> [!IMPORTANT]
+> **Em resumo:** Descreve 15 competências em IA para professores, organizadas em cinco aspectos e três níveis: Adquirir, Aprofundar e Criar.
+
+> [!TIP]
+> **No ensino:** O professor pode ver em que nível está em cada aspecto e escolher o que estudar primeiro. O nível pode ser diferente de um aspecto para outro (p. 25 e 26).
+
+> [!TIP]
+> **Na gestão:** Serve de base para planejar cursos de formação em IA (p. 13). O documento pede tempo e recursos suficientes para os professores se formarem (p. 21).
+
+### Como citar
+
+> [!NOTE]
+> UNESCO. Marco referencial de competências em IA para professores. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. ISBN 978-65-86603-49-1. Título original: AI competency framework for teachers, 2024. DOI do original: 10.54675/ZJTE2084.
+
+### Marcos relacionados
+
+- [Marco referencial de competências em IA para estudantes (UNESCO, 2024)](2024-unesco-ai-competency-framework-students.md)
+- [Referencial de IA na educação (MEC, 2026)](../../../../br/federal/mec/referenciais/2026/2026-mec-referencial-ia-educacao.md)
+- [IA na educação básica (MEC, 2026)](../../../../br/federal/mec/orientacoes/2026/2026-mec-ia-na-educacao-basica.md)
+
+### Observações
+
+> [!CAUTION]
+> **Nota do GT:** Leitura original do GT para a sugestão de ementa: Já escolhido pelo GT como referência (Aula 3). As 5 dimensões × 3 níveis podem ser a espinha da ementa: cada dimensão vira um módulo e os níveis viram trilhas.
 
 ---
 
@@ -2734,7 +2839,7 @@ mindmap
       Desigualdade de acesso
       Escolha de plataformas
     Por etapa
-      Educação Infantil: não recomendado
+      Educação Infantil: não recomendado, salvo para inclusão
       Fundamental: letramento em IA
       Médio: uso crítico em projetos
       Profissional e Tecnológica
