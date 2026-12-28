@@ -2,7 +2,7 @@
 
 - **Textos da ferramenta:** [CC BY-SA 3.0 IGO](https://creativecommons.org/licenses/by-sa/3.0/igo/deed.pt-br), a mesma do documento da UNESCO em que se baseiam. A licença CC BY-NC 4.0 do resto do acervo não vale para eles.
 - **Código** (`autoavaliacao.js`, `autoavaliacao.css`, `index.html`): licença MIT, de Krysamon Cavalcante; o texto está no [LICENSE.md](../../LICENSE.md) da raiz.
-- **Capa do documento** (`capa-unesco.jpg`): **não está sob licença aberta.** A licença da UNESCO vale só para os textos. A imagem é de scart/Shutterstock.com e aparece em miniatura apenas para identificar a obra citada. Quem reutilizar esta pasta deve retirar a capa ou pedir autorização.
+- **Capa do documento** (`capa-unesco.jpg`): **não está sob licença aberta.** A licença da UNESCO vale só para os textos. A imagem é de scart/Shutterstock.com e aparece apenas para identificar a obra citada. Quem reutilizar esta pasta deve retirar a capa ou pedir autorização.
 - **Resultado gerado:** pertence a quem respondeu.
 
 ## Fonte

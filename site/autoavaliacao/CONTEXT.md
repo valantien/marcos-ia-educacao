@@ -7,7 +7,7 @@ Subprojeto do site: a pessoa responde a 15 afirmações sobre a própria prátic
 | `index.html` | a página, a abertura e a fonte |
 | `autoavaliacao.js` | dimensões, competências, afirmações, trechos com página, contas e telas |
 | `autoavaliacao.css` | visual, com as cores de `../assets/paginas.css`, e a folha de impressão |
-| `capa-unesco.jpg` | miniatura da capa do documento (fora da licença aberta, ver `LICENSE.md`) |
+| `capa-unesco.jpg` | capa do documento (fora da licença aberta, ver `LICENSE.md`) |
 | `LICENSE.md` | licenças, fonte e o que é adaptação |
 
 - **Fonte única:** UNESCO, *Marco referencial de competências em IA para professores* (2025). Trecho entre aspas é literal e leva a página. Ao mudar um trecho, conferir no PDF.

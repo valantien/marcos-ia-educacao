@@ -43,8 +43,8 @@ body:not([data-tela="inicio"]) main>h1{font-size:24px;letter-spacing:-.02em;marg
 .aa-trecho figcaption{font:600 14px/1.4 var(--sans);color:var(--ink)}
 .aa-trecho blockquote{font-size:14px;line-height:1.6;color:var(--soft)}
 .aa-trecho p{font-size:12px;line-height:1.5;color:var(--faint)}
-.com-capa{grid-template-columns:104px minmax(0,1fr);column-gap:20px;align-content:start}
-.com-capa .capa{grid-row:1/span 4;width:104px;height:auto;border-radius:6px;border:var(--edge)}
+.com-capa{grid-template-columns:180px minmax(0,1fr);grid-template-rows:repeat(3,auto) 1fr;column-gap:26px;align-content:start}
+.com-capa .capa{grid-row:1/span 4;width:180px;height:auto;border-radius:6px;border:var(--edge)}
 .com-capa>:not(.capa){grid-column:2}
 #palco h2 .num{color:var(--accent);font-variant-numeric:tabular-nums}
 /* resultado */
@@ -98,7 +98,7 @@ body:not([data-tela="inicio"]) main>h1{font-size:24px;letter-spacing:-.02em;marg
   .aa-ctx,.aa-esc{grid-template-columns:minmax(0,1fr)}
   .aa-esc .op{flex-direction:row;justify-content:flex-start;text-align:left;padding:10px 14px}
   .aa-radar .longo{display:none}.aa-radar .breve{display:inline}
-  .com-capa{grid-template-columns:72px minmax(0,1fr);column-gap:14px}.com-capa .capa{width:72px}
+  .com-capa{grid-template-columns:110px minmax(0,1fr);column-gap:16px}.com-capa .capa{width:110px}
   .aa-passos{gap:6px}.aa-passos .nm{display:none}
   .aa-num{grid-template-columns:auto auto;justify-content:start;gap:8px 24px}.aa-num p:not(.ajuda){white-space:nowrap}.aa-num b{font-size:30px}.aa-num .ajuda{grid-column:1/-1}
   .aa-quadro,.aa-quadro tbody,.aa-quadro tr,.aa-quadro th,.aa-quadro td{display:block}
