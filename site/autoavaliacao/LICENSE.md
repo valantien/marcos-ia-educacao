@@ -7,7 +7,9 @@
 
 ## Fonte
 
-UNESCO. **Marco referencial de competências em IA para professores**. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. ISBN 978-65-86603-49-1. Tradução oficial de *AI competency framework for teachers* (2024).
+UNESCO. **Marco referencial de competências em IA para professores**. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. ISBN 978-65-86603-49-1. Tradução oficial.
+
+Publicação original, em inglês: UNESCO. **AI competency framework for teachers**. Paris: UNESCO, 2024. ISBN 978-92-3-100707-1. DOI: 10.54675/ZJTE2084.
 
 ## O que é da UNESCO e o que é adaptação
 

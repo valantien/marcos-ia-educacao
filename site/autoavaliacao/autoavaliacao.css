@@ -123,7 +123,7 @@ main>.lede{max-width:880px} /* a largura da caixa */
 .so-papel{display:none}
 /* impressão: folha simples em preto e branco, igual nos modos claro e escuro */
 @media print{
-  @page{size:A4;margin:11mm 14mm}
+  @page{size:A4;margin:9mm 14mm}
   header,footer,.aa-rel,.aa-nav,.pular,main>.eyebrow,.notas:not(.fonte){display:none!important}
   :root,:root[data-theme]{--paper:#fff!important;--card:#fff!important;--ink:#000!important;--soft:#222!important;--faint:#444!important;--accent:#000!important;--accent-ink:#000!important;--accent-strong:#000!important;--sand-2:#ddd!important;--rule:#999!important;--rule-solid:#999!important;--edge:1px solid #999!important;color-scheme:light!important}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important}
@@ -148,7 +148,7 @@ main>.lede{max-width:880px} /* a largura da caixa */
   .trilho::after{background:none}
   .aa-duas section:last-child .ajuda{display:none}
   .aa-quadro{border-collapse:collapse;border-spacing:0;font-size:8.5pt;line-height:1.3}
-  .aa-quadro th,.aa-quadro td{border:0;border-top:1px solid #999;border-radius:0;background:none;padding:4pt 6pt 4pt 0;vertical-align:top}
+  .aa-quadro th,.aa-quadro td{border:0;border-top:1px solid #999;border-radius:0;background:none;padding:3pt 6pt 3pt 0;vertical-align:top}
   .aa-quadro thead th:first-child{width:21%}
   .aa-quadro thead th{border:0;font-size:8pt;padding:0 0 3pt}
   .aa-quadro tr{break-inside:avoid}
@@ -161,5 +161,6 @@ main>.lede{max-width:880px} /* a largura da caixa */
   main{position:relative}
   .so-papel{display:grid!important;gap:1pt;position:absolute;top:0;right:0;margin:0!important;text-align:right;font-size:9pt!important;line-height:1.35!important;color:#000!important}
   .so-papel b{font-size:10.5pt}
-  .notas h2{font-size:10.5pt}
+  .notas h2{font-size:10pt}
+  .notas.fonte{font-size:8pt!important;line-height:1.3!important}
 }

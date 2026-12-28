@@ -72,7 +72,7 @@ const LEITURAS = [
   { todos: ['2022-ue-digcomp-2-2', '2025-oecd-ec-ai-literacy-framework'], medio: '2022-resolucao-cne-ceb-1-computacao-bncc', superior: '2023-unesco-guidance-generative-ai' },
   { todos: ['2024-unesco-ai-competency-framework-students', '2025-oecd-ec-ai-literacy-framework'], medio: '2022-resolucao-cne-ceb-1-computacao-bncc', superior: '2026-resolucao-cne-cp-1-diretrizes-ia' },
 ];
-const REFERENCIA = 'UNESCO. Marco referencial de competências em IA para estudantes. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025.';
+const REFERENCIA = 'UNESCO. Marco referencial de competências em IA para estudantes. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. Publicação original, em inglês: UNESCO. AI competency framework for students. Paris: UNESCO, 2024. DOI: 10.54675/JKJB9835.';
 const AVISO = 'As afirmações, a pontuação e as faixas são desta página, não da UNESCO. Não é teste oficial nem instrumento validado.';
 
 // ---------------------------------------------------------------- contas
@@ -129,7 +129,7 @@ function telaPergunta() {
       `<label class="op"><input type="radio" name="r" value="${v}"${E.resp[E.i] === v ? ' checked' : ''}><span>${t}</span></label>`).join('')}</fieldset>
     <p id="erro" role="alert"></p>
     <div class="aa-nav"><button type="button" class="btn" id="volta">${VOLTA} Anterior</button><button class="btn primary">${E.i === 11 ? 'Ver resultado' : 'Próxima'} ${IDA}</button></div>
-    <figure class="aa-trecho com-capa"><img class="capa" src="capa-unesco.jpg" width="360" height="509" alt="Capa do Marco referencial de competências em IA para estudantes, da UNESCO"><figcaption>O que diz a UNESCO</figcaption><blockquote>“${q.trecho.replace(/“/g, '‘').replace(/”/g, '’').replace(/ • /g, '<br>• ')}”</blockquote><p>UNESCO, 2025, p. ${q.pag}. A afirmação acima foi escrita por nós a partir deste trecho.</p></figure>
+    <figure class="aa-trecho com-capa"><img class="capa" src="capa-unesco.jpg" width="360" height="509" alt="Capa do Marco referencial de competências em IA para estudantes, da UNESCO"><figcaption>O que diz a UNESCO</figcaption><blockquote>“${q.trecho.replace(/“/g, '‘').replace(/”/g, '’').replace(/ • /g, '<br>• ')}”</blockquote><p>UNESCO, 2025, p. ${q.pag} (original em inglês: 2024). A afirmação acima foi escrita por nós a partir deste trecho.</p></figure>
   </form>`, 'pergunta');
   const f = $('#f');
   f.onchange = () => { E.resp[E.i] = +f.r.value; $('#erro').textContent = ''; };

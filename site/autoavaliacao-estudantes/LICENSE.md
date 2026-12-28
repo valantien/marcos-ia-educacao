@@ -7,7 +7,9 @@
 
 ## Fonte
 
-UNESCO. **Marco referencial de competências em IA para estudantes**. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. ISBN 978-65-86603-48-4. Tradução oficial de *AI competency framework for students* (2024).
+UNESCO. **Marco referencial de competências em IA para estudantes**. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025. ISBN 978-65-86603-48-4. Tradução oficial.
+
+Publicação original, em inglês: UNESCO. **AI competency framework for students**. Paris: UNESCO, 2024. ISBN 978-92-3-100709-5. DOI: 10.54675/JKJB9835.
 
 ## O que é da UNESCO e o que é adaptação
 
