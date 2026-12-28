@@ -4,7 +4,7 @@ modelo: 2
 esfera: estadual
 jurisdicao: "BA"
 emissor: sec-ba
-temas: [politica-publica, curriculo, formacao-docente, letramento-ia, avaliacao, etica, protecao-de-dados]
+temas: [politica-publica, curriculo, formacao-docente, letramento-ia, avaliacao, etica, protecao-de-dados, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [educacao-infantil, fundamental-anos-iniciais, fundamental-anos-finais, medio, educacao-profissional]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, autoria institucional (SEC-BA e IAT), estrutura (8 seções e anexo, 35 p.) e trechos literais conferidos na edição oficial em PDF; link direto do PDF registrado em 22/12/2026; falta concluir a conferência por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-27
 ---
 # Diretrizes para a Integração da Inteligência Artificial na Rede Estadual da Bahia
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-22
 | **Natureza** | Orientador (rede pública estadual) |
 | **Situação** | Publicado em 2026; previsão de revisão anual (p. 27) |
 | **Nível de ensino** | Educação básica (infantil, fundamental, médio e profissional) |
-| **Palavras-chave** | #politica-publica #curriculo #formacao-docente #letramento-ia #avaliacao #etica #protecao-de-dados |
+| **Palavras-chave** | #politica-publica #curriculo #formacao-docente #letramento-ia #avaliacao #etica #protecao-de-dados #declaracao-ia |
 | **Link** | [PDF oficial (SEC-BA)](https://www.ba.gov.br/educacao/sites/site-sec/files/2026-02/Diretrizes%20para%20a%20Integra%C3%A7%C3%A3o%20da%20Intelig%C3%AAncia%20Artificial%20na%20Rede%20Estadual%20da%20Bahia.pdf) |
 
 > [!NOTE]

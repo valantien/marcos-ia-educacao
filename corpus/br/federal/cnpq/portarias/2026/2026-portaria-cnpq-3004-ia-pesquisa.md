@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: cnpq
-temas: [integridade-cientifica, pesquisa, ia-generativa, protecao-de-dados, avaliacao, etica-na-pesquisa]
+temas: [integridade-cientifica, pesquisa, ia-generativa, protecao-de-dados, avaliacao, etica-na-pesquisa, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [pos-graduacao, superior]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Número, data, edição do DOU (18/11/2026, Ed. 217-A, Seção 1 - Extra A, p. 1), ementa e trechos literais dos 12 artigos conferidos na cópia integral extraída do DOU; falta abrir o link oficial da Imprensa Nacional e concluir a conferência por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Portaria CNPq nº 3.004/2026 — Diretrizes para o uso de IA generativa e preditiva na pesquisa científica apoiada pelo CNPq
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Vinculante |
 | **Situação** | Em vigor desde 18/11/2026 (DOU Ed. 217-A, Seção 1 - Extra A, p. 1) |
 | **Nível de ensino** | Pós-graduação e ensino superior |
-| **Palavras-chave** | #integridade-cientifica #pesquisa #ia-generativa #protecao-de-dados #avaliacao #etica-na-pesquisa |
+| **Palavras-chave** | #integridade-cientifica #pesquisa #ia-generativa #protecao-de-dados #avaliacao #etica-na-pesquisa #declaracao-ia |
 | **Link** | [DOU (Imprensa Nacional)](https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401) |
 
 > [!NOTE]

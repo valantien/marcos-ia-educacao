@@ -37,7 +37,7 @@ As regras ficam em um lugar só. Não repita nem contradiga essas regras aqui; s
 - **Texto das páginas:** em `site/pages/*.md` e `docs/*.md`, nomes de arquivo e de pasta vão entre crases (`` `corpus/` ``). Não escreva número nos títulos das seções: em página com quatro seções ou mais, o site põe o índice e os números sozinho (decisões 212 e 214).
 - **Site sem internet:** o site precisa abrir com dois cliques em `site/index.html`. Nada de CDN nem de módulos JavaScript; bibliotecas e fontes ficam dentro de `site/`.
 - **Página nova:** o texto vai em `site/pages/<nome>.md`, e o nome da página entra, à mão, nestes sete lugares:
-  1. a 4. o menu das quatro páginas HTML: `site/index.html`, `site/acervo.html`, `site/estrutura.html` e `site/404.html`;
+  1. a 4. o menu das quatro páginas HTML: `site/index.html`, `site/acervo.html`, `site/estrutura.html` e `site/404.html` (o gerador, em `site/gerador/index.html`, tem uma cópia desse menu: atualize também);
   5. a lista `PAGINAS` em `scripts/site.py`;
   6. a descrição da pasta `pages` na árvore, também em `scripts/site.py` (lista `EXPLICA`);
   7. a lista de páginas no parágrafo "Site" de `site/pages/estrutura.md`.

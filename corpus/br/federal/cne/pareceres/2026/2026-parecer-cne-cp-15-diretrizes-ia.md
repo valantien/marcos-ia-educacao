@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: cne
-temas: [diretrizes, formacao-docente, etica, avaliacao, risco]
+temas: [diretrizes, formacao-docente, etica, avaliacao, risco, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [todos]
@@ -29,7 +29,7 @@ verificacao: parcial
 verificacao_nota: "Número, datas e súmula conferidos em fontes secundárias (Semesp, Mattos Filho, Apufsc); o PDF oficial não abriu (bloqueio anti-robô). Homologação depois de 14/10/2026 NÃO VERIFICADA."
 conferido_em: ""
 registrado_em: 2026-10-23
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Parecer CNE/CP nº 15/2026 — Diretrizes para a Utilização da IA na Educação Brasileira
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Parecer homologado (fundamenta a Resolução CNE/CP nº 1/2026, vinculante) |
 | **Situação** | Homologado em 11/11/2026; originou a Resolução CNE/CP nº 1/2026 |
 | **Nível de ensino** | Todos |
-| **Palavras-chave** | #diretrizes #formacao-docente #etica #avaliacao #risco |
+| **Palavras-chave** | #diretrizes #formacao-docente #etica #avaliacao #risco #declaracao-ia |
 | **Link** | [gov.br/mec — Parecer CNE/CP 15/2026 (PDF)](https://www.gov.br/mec/pt-br/cne/2026/setembro-2026/pcp015_26.pdf) |
 
 > [!NOTE]

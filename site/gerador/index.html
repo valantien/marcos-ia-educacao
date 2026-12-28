@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="utf-8">
+<!-- a própria página proíbe enviar dados para qualquer lugar -->
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gerador de declaração de uso de IA · Marcos da IA na Educação</title>
+<meta name="description" content="Monte a declaração de uso de IA do seu trabalho acadêmico, com base nas regras da CAPES, do CNPq e do CNE.">
+<!-- prévia do link em mensagens e redes sociais (decisão 204) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Marcos da IA na Educação">
+<meta property="og:title" content="Gerador de declaração de uso de IA · Marcos da IA na Educação">
+<meta property="og:description" content="Monte a declaração de uso de IA do seu trabalho acadêmico, com base nas regras da CAPES, do CNPq e do CNE.">
+<meta property="og:url" content="https://valantien.github.io/marcos-ia-educacao/gerador/">
+<meta property="og:image" content="https://valantien.github.io/marcos-ia-educacao/assets/capa-compartilhar.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Marcos da IA na Educação: consulte, relacione, fundamente. Ao lado, o mapa do acervo.">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+/* tema: a escolha da pessoa vale em todas as páginas (guardada no navegador, no nome da janela e no link) e não é trocada por fora */
+(function(){try{var K='mie:tema',R=document.documentElement,t=null;
+try{t=JSON.parse(localStorage.getItem(K))}catch(e){}
+var n=/mie-tema:(light|dark)/.exec(window.name||'');if(n)t=n[1];
+var m=location.protocol==='file:'&&/[?&]tema=(light|dark)/.exec(location.search);if(m)t=m[1]; /* no site publicado, o link não impõe o tema */
+window.mieSaveTheme=function(v){window.mieTheme=v;try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}try{window.name='mie-tema:'+v}catch(e){}};
+if(t==='dark'||t==='light'){R.dataset.theme=t;window.mieSaveTheme(t)}else{R.dataset.theme='dark';window.mieTheme='dark'}
+new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)R.dataset.theme=w}).observe(R,{attributes:true,attributeFilter:['data-theme']});
+}catch(e){}})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23E8DFCE'/%3E%3Cg transform='translate%284 4%29' fill='none' stroke='%23FF6B4A' stroke-width='1.7' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M7.6 9.6 L16.4 9.6 L12 17.2 Z' fill='%23FF6B4A' fill-opacity='.35'/%3E%3Cpath d='M12 2 L20.66 7 L20.66 17 L12 22 L3.34 17 L3.34 7 Z'/%3E%3Cpath d='M12 2 L7.6 9.6 M12 2 L16.4 9.6 M20.66 7 L16.4 9.6 M20.66 17 L16.4 9.6 M20.66 17 L12 17.2 M12 22 L12 17.2 M3.34 17 L12 17.2 M3.34 17 L7.6 9.6 M3.34 7 L7.6 9.6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/fontes.css">
+<link rel="stylesheet" href="../assets/paginas.css">
+<link rel="stylesheet" href="../assets/transicoes.css">
+<link rel="stylesheet" href="gerador.css">
+</head><body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="bar">
+  <a class="brand" href="../index.html" aria-label="Marcos IA EDU, página inicial"><svg class="i bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.6 9.6 L16.4 9.6 L12 17.2 Z" fill="currentColor" fill-opacity=".28"/><path d="M12 2 L20.66 7 L20.66 17 L12 22 L3.34 17 L3.34 7 Z"/><path d="M12 2 L7.6 9.6 M12 2 L16.4 9.6 M20.66 7 L16.4 9.6 M20.66 17 L16.4 9.6 M20.66 17 L12 17.2 M12 22 L12 17.2 M3.34 17 L12 17.2 M3.34 17 L7.6 9.6 M3.34 7 L7.6 9.6"/></svg><span>Marcos IA EDU</span></a>
+  <nav class="links t-dropdown" id="nav-links" data-origin="top-right" aria-label="Páginas do site">
+    <a href="../index.html">Mapa</a>
+    <a href="../acervo.html">Acervo</a>
+    <span class="mg">O projeto</span>
+    <a href="../index.html#/read/doc:sobre">Sobre o acervo</a>
+    <a href="../index.html#/read/doc:curadoria">Curadoria</a>
+    <a href="../index.html#/read/doc:quem-faz">Quem faz</a>
+    <a href="../index.html#/read/doc:como-contribuir">Como contribuir</a>
+    <span class="mg">Usar</span>
+    <a href="../index.html#/read/doc:usar-com-ia">Acervo na sua IA</a>
+    <a href="index.html" class="on" aria-current="page">Gerador de declaração</a>
+    <a href="../index.html#/read/doc:glossario">Glossário</a>
+    <span class="mg">Repositório</span>
+    <a href="../estrutura.html">Estrutura de pastas</a>
+    <a href="https://github.com/valantien/marcos-ia-educacao" class="ext" rel="noopener">Código no GitHub</a>
+  </nav>
+  <button class="theme" id="theme" aria-label="Trocar entre modo claro e escuro"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+  <button class="mnu" id="btn-menu" aria-expanded="false" aria-controls="nav-links" aria-label="Menu do site"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/></svg><span class="lbl">Menu</span></button>
+</div></header>
+<main id="conteudo" tabindex="-1">
+  <p class="eyebrow">Ferramenta</p>
+  <h1>Gerador de declaração de uso de IA</h1>
+  <p class="lede">Responda às perguntas e copie a declaração pronta para o seu trabalho acadêmico, conforme a regra que você precisa seguir.</p>
+  <form class="gd" id="gd" autocomplete="off">
+    <div class="gd-form">
+      <fieldset>
+        <legend>Qual regra você precisa seguir?</legend>
+        <div class="grade">
+          <label class="chk"><input type="radio" name="regra" value="capes" checked><span>CAPES<small>pós-graduação, bolsas e projetos</small></span></label>
+          <label class="chk"><input type="radio" name="regra" value="cnpq"><span>CNPq<small>pesquisa apoiada pelo CNPq</small></span></label>
+          <label class="chk"><input type="radio" name="regra" value="capes-cnpq"><span>CAPES e CNPq</span></label>
+          <label class="chk"><input type="radio" name="regra" value="cne"><span>CNE<small>graduação e pesquisa em geral</small></span></label>
+          <label class="chk"><input type="radio" name="regra" value="livre"><span>Outra instituição ou revista<small>declaração geral; veja se há modelo próprio</small></span></label>
+        </div>
+        <div class="regra" id="pede"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Qual é o documento?</legend>
+        <div class="grade">
+          <label class="chk"><input type="radio" name="tipo" value="trabalho" checked><span>Trabalho acadêmico<small>tese, dissertação, TCC ou trabalho de disciplina</small></span></label>
+          <label class="chk"><input type="radio" name="tipo" value="artigo"><span>Artigo<small>revista, evento ou capítulo</small></span></label>
+          <label class="chk"><input type="radio" name="tipo" value="proposta"><span>Projeto ou relatório<small>proposta, bolsa ou prestação de contas</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Você usou IA?</legend>
+        <div class="grade"><label class="chk"><input type="radio" name="usou" value="sim" checked><span>Usei</span></label><label class="chk"><input type="radio" name="usou" value="nao"><span>Não usei</span></label></div>
+      </fieldset>
+      <fieldset data-usou>
+        <legend>Quais ferramentas?</legend>
+        <p class="ajuda">Preencha uma vez cada ferramenta, mesmo que tenha usado em vários momentos.</p>
+        <div id="ferramentas"></div>
+        <button type="button" class="btn" id="mais">Acrescentar ferramenta</button>
+      </fieldset>
+      <fieldset data-usou>
+        <legend>Você treinou um modelo de IA?</legend>
+        <p class="ajuda">Vale para quem criou um modelo que classifica, agrupa ou prevê. O CNPq pede declaração formal nesse caso (art. 9º). Se você só usou ferramentas prontas, deixe desmarcado.</p>
+        <label class="chk"><input type="checkbox" id="tem-treino"><span>Sim, este trabalho treinou um modelo</span></label>
+        <div class="pilha" id="treino" style="margin-top:12px" hidden>
+          <div class="duas">
+            <label class="campo">Técnica<input type="text" id="tr-tecnica" placeholder="ex.: rede neural, árvore de decisão"></label>
+            <label class="campo">Dados usados<input type="text" id="tr-dados"></label>
+            <label class="campo">Finalidade<input type="text" id="tr-fim" placeholder="ex.: classificar respostas"></label>
+            <label class="campo">Validação (opcional)<input type="text" id="tr-val"></label>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset data-usou>
+        <legend>O que você confirma?</legend>
+        <p class="ajuda">Marque só o que for verdade. O que ficar desmarcado não entra na declaração.</p>
+        <div class="opcoes" id="confirma"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Onde colocar a declaração?</legend>
+        <div id="onde" aria-live="polite"></div>
+        <details class="outras">
+          <summary>O que dizem outras instituições</summary>
+          <ul>
+            <li><b>ENSP/Fiocruz:</b> metodologia ou seção equivalente, mais declaração anexada para agendar a qualificação e a defesa. <a href="../index.html#/read/2026-portaria-ensp-fiocruz-69-ia" target="_blank" rel="noopener">Ficha</a></li>
+            <li><b>IOC/Fiocruz:</b> metodologia ou seção equivalente, mais declaração assinada em anexo. <a href="../index.html#/read/2026-ioc-fiocruz-guia-uso-responsavel-ia" target="_blank" rel="noopener">Ficha</a></li>
+            <li><b>Andifes:</b> notas metodológicas, agradecimentos ou seção específica. <a href="../index.html#/read/2026-andifes-diretrizes-uso-ia-ies" target="_blank" rel="noopener">Ficha</a></li>
+            <li><b>ANPAD:</b> última página do artigo, na seção “Uso de IAG nesta Pesquisa”. <a href="../index.html#/read/2025-anpad-manual-boas-praticas-publicacao-cientifica" target="_blank" rel="noopener">Ficha</a></li>
+            <li><b>Intercom:</b> cita editoras que pedem a declaração no fim do texto, logo antes das referências. <a href="../index.html#/read/2024-intercom-diretrizes-ia-generativa-pesquisadores" target="_blank" rel="noopener">Ficha</a></li>
+          </ul>
+        </details>
+      </fieldset>
+    </div>
+    <section class="gd-saida" aria-labelledby="h-saida">
+      <h2 id="h-saida">Sua declaração</h2>
+      <div id="saida" tabindex="0" role="region" aria-label="Texto da declaração"></div>
+      <div id="avisos" hidden></div>
+      <div class="duas">
+        <label class="campo">Formato<select id="formato"><option value="docx">Word (.docx)</option><option value="txt">Texto (.txt)</option><option value="md">Markdown (.md)</option><option value="tex">LaTeX (.tex)</option></select></label>
+        <div><div class="rot" id="r-id" style="margin-bottom:4px">Idioma</div><div role="group" aria-labelledby="r-id" style="display:flex;gap:16px"><label class="chk"><input type="radio" name="idioma" value="pt" checked><span>Português</span></label><label class="chk"><input type="radio" name="idioma" value="en"><span>Inglês</span></label></div></div>
+      </div>
+      <div class="acoes"><button type="button" class="btn primary" id="copiar">Copiar</button><button type="button" class="btn" id="baixar">Baixar arquivo</button><span id="sinal" role="status"></span></div>
+    </section>
+  </form>
+  <button type="button" class="btn primary" id="ver" hidden>Ver declaração <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></button>
+  <section class="notas atos">
+    <h2>Leia as normas na fonte</h2>
+    <p>Leia sempre no endereço oficial: é lá que aparecem as alterações. No Diário Oficial, o botão “Versão certificada” abre a versão com valor legal.</p>
+    <ul class="quadro">
+      <li><div class="cab-ato"><span class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg></span><h3>Resolução CNE/CP nº 1/2026</h3></div><p>IA na educação, em todos os níveis de ensino</p><p class="pub">DOU 12/11/2026 · ed. 213-B, seção 1 extra B, p. 7</p><p class="lk"><a class="ext" href="https://www.in.gov.br/web/dou/-/resolucao-cne/cp-n-1-de-11-de-novembro-de-2026-744136563" target="_blank" rel="noopener">Texto no Diário Oficial</a><a href="../index.html#/read/2026-resolucao-cne-cp-1-diretrizes-ia" target="_blank" rel="noopener">Ficha no acervo</a></p></li>
+      <li><div class="cab-ato"><span class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span><h3>Portaria CAPES nº 494/2026</h3></div><p>IA na pós-graduação e na avaliação</p><p class="pub">DOU 14/12/2026 · ed. 234, seção 1, p. 59</p><p class="lk"><a class="ext" href="https://www.in.gov.br/web/dou/-/portaria-capes-n-494-de-10-de-dezembro-de-2026-750278470" target="_blank" rel="noopener">Texto no Diário Oficial</a><a href="../index.html#/read/2026-portaria-capes-494-ia-pos-graduacao" target="_blank" rel="noopener">Ficha no acervo</a></p></li>
+      <li><div class="cab-ato"><span class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13h4"/><path d="M12 18h6a2 2 0 0 1 2 2v1"/><path d="M12 8h8"/><path d="M12 9a4.17 4.17 0 0 1-3 4"/><path d="M16 8V5a2 2 0 0 1 2-2"/><path d="M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/><path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/><circle cx="16" cy="13" r=".5" fill="currentColor"/><circle cx="18" cy="3" r=".5" fill="currentColor"/><circle cx="20" cy="21" r=".5" fill="currentColor"/><circle cx="20" cy="8" r=".5" fill="currentColor"/></svg></span><h3>Portaria CNPq nº 3.004/2026</h3></div><p>IA generativa e preditiva na pesquisa</p><p class="pub">DOU 18/11/2026 · ed. 217-A, seção 1 extra A, p. 1</p><p class="lk"><a class="ext" href="https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401" target="_blank" rel="noopener">Texto no Diário Oficial</a><a href="../index.html#/read/2026-portaria-cnpq-3004-ia-pesquisa" target="_blank" rel="noopener">Ficha no acervo</a></p></li>
+      <li><div class="cab-ato"><span class="ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Portaria CNPq nº 2.664/2026</h3></div><p>Política de Integridade na Atividade Científica</p><p class="pub">DOU 11/03/2026 · ed. 47, seção 1, p. 4</p><p class="lk"><a class="ext" href="https://www.in.gov.br/web/dou/-/portaria-cnpq-n-2.664-de-6-de-marco-de-2026-691779232" target="_blank" rel="noopener">Texto no Diário Oficial</a><a href="../index.html#/read/2026-portaria-cnpq-2664-integridade-cientifica" target="_blank" rel="noopener">Ficha no acervo</a></p></li>
+    </ul>
+    <p>Textos conferidos no Diário Oficial em 27/12/2026. Universidades, associações e outros órgãos também tratam do assunto: <a href="../index.html#/n/tag:declaracao-ia" target="_blank" rel="noopener">veja todos os documentos com a palavra-chave “declaração de IA”</a>.</p>
+  </section>
+  <section class="notas">
+    <h2>O que esta ferramenta não faz</h2>
+    <ul>
+      <li><b>Não decide se você precisa declarar.</b> Na dúvida, declare: a Resolução CNE/CP nº 1 pede a declaração sempre que a contribuição da IA for relevante para a pesquisa (art. 28), e a Portaria CNPq nº 3.004, em todas as fases (art. 4º).</li>
+      <li><b>Não confere o que você escreve.</b> A responsabilidade pelo conteúdo é sua (Portaria CAPES nº 494, art. 3º, I; Portaria CNPq nº 3.004, art. 6º, § 1º).</li>
+      <li><b>Não substitui a leitura das normas.</b> Elas estão logo acima, com link para o texto integral.</li>
+      <li><b>Não conhece a regra da sua instituição.</b> Confira com o programa, a orientação ou a revista.</li>
+      <li><b>Não guarda histórico.</b> Ao fechar a página, tudo se apaga. Se precisar de registro, baixe o arquivo.</li>
+    </ul>
+  </section>
+  <section class="notas">
+    <p>Adaptado do <a class="ext" href="https://github.com/IA-para-Pesquisa-Academica/Gerador-de-declaracao-de-uso-de-IA" target="_blank" rel="noopener">Gerador de declaração de uso de IA</a>, de Frederico Schmitt Kremer (projeto IA para Pesquisa). Código sob licença MIT; textos desta página sob <a class="ext" href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY 4.0</a>. <a class="ext" href="https://github.com/valantien/marcos-ia-educacao/blob/main/site/gerador/LICENSE.md" target="_blank" rel="noopener">O que mudou nesta versão</a>.</p>
+  </section>
+</main>
+<footer>GT Formação de Professores em IA · TEIA 3 · CBAE/UFRJ</footer>
+<script src="../assets/paginas.js"></script>
+<script src="gerador.js"></script>
+<script>
+/* ao trocar de página, leva o tema que está na tela (claro/escuro) junto */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^\.\.\/(index|acervo|estrutura)\.html/.test(h))return;
+var d=document.documentElement.dataset.theme||'dark';
+if(window.mieSaveTheme)window.mieSaveTheme(d);else{try{localStorage.setItem('mie:tema',JSON.stringify(d))}catch(_){}}
+var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b.replace(/\?.*$/,'')+'?tema='+d+x)},true);
+</script>
+</body></html>

@@ -1,4 +1,4 @@
-# Use com sua IA
+# Acervo na sua IA
 
 O acervo foi pensado para ser lido por **pessoas** e por **agentes de IA**.
 

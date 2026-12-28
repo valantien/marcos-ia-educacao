@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: fiocruz
-temas: [ia-generativa, orientacao, pesquisa, integridade-academica, educacao-digital, protecao-de-dados]
+temas: [ia-generativa, orientacao, pesquisa, integridade-academica, educacao-digital, protecao-de-dados, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, órgão, ano e DOI Zenodo conferidos no registro de triagem e em busca na web; falta abrir o DOI, confirmar versão mais recente, extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Guia de boas práticas em Inteligência Artificial para pesquisa e educação na Casa de Oswaldo Cruz (COC/Fiocruz)
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Orientador (no âmbito da COC/Fiocruz) |
 | **Situação** | Publicado em 2026 (versão 1 preliminar; conferir versão validada) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
-| **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-academica #educacao-digital #protecao-de-dados |
+| **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-academica #educacao-digital #protecao-de-dados #declaracao-ia |
 | **Link** | [Zenodo (DOI)](https://doi.org/10.5281/zenodo.22683485) |
 
 > [!NOTE]

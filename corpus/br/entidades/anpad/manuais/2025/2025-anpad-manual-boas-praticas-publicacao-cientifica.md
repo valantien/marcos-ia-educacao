@@ -4,7 +4,7 @@ modelo: 2
 esfera: entidade
 jurisdicao: "BR"
 emissor: anpad
-temas: [editoracao-cientifica, integridade-cientifica, ia-generativa, pesquisa, etica-na-pesquisa]
+temas: [editoracao-cientifica, integridade-cientifica, ia-generativa, pesquisa, etica-na-pesquisa, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, versão (2.1), mês/ano (maio/2025) e diretrizes centrais sobre IA generativa conferidos em busca sobre o portal da ANPAD e no registro de triagem; link direto do Manual registrado em 22/12/2026; falta localizar o link direto das Recomendações aos Autores, extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-27
 ---
 # Manual de Boas Práticas da Publicação Científica e Recomendações Especiais aos Autores (ANPAD, v2.1)
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-22
 | **Natureza** | Orientador |
 | **Situação** | Em vigor desde maio de 2025 (acompanhado das Recomendações Especiais aos Autores) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
-| **Palavras-chave** | #editoracao-cientifica #integridade-cientifica #ia-generativa #pesquisa #etica-na-pesquisa |
+| **Palavras-chave** | #editoracao-cientifica #integridade-cientifica #ia-generativa #pesquisa #etica-na-pesquisa #declaracao-ia |
 | **Link** | [PDF oficial do Manual (ANPAD)](https://anpad.blob.core.windows.net/files/2025_Boas_Praticas.pdf) |
 
 > [!NOTE]

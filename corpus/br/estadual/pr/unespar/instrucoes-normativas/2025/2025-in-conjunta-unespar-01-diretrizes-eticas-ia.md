@@ -4,7 +4,7 @@ modelo: 2
 esfera: estadual
 jurisdicao: "PR"
 emissor: unespar
-temas: [diretrizes, etica, ia-generativa, integridade-academica, avaliacao, pesquisa]
+temas: [diretrizes, etica, ia-generativa, integridade-academica, avaliacao, pesquisa, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Número, data (09/12/2025), cinco pró-reitorias signatárias, artigos e trechos literais conferidos na cópia local do PDF oficial (3 páginas); link direto registrado em 22/12/2026; falta conferir por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-27
 ---
 # Instrução Normativa Conjunta nº 01/2025 (Unespar) — Diretrizes éticas no uso de ferramentas de IA
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-22
 | **Natureza** | Vinculante (no âmbito da Unespar) |
 | **Situação** | Em vigor (09/12/2025; caráter normativo pontual até resolução dos Conselhos Superiores, art. 10) |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #diretrizes #etica #ia-generativa #integridade-academica #avaliacao #pesquisa |
+| **Palavras-chave** | #diretrizes #etica #ia-generativa #integridade-academica #avaliacao #pesquisa #declaracao-ia |
 | **Link** | [documento oficial (Unespar)](https://ppgsed.unespar.edu.br/PRPPG/estrategias/pag-inicial/resolveuid/c1b5c494d15d44198fcf7c4d7d33f79f) |
 
 > [!NOTE]

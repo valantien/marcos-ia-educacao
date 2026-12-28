@@ -8,12 +8,13 @@ Esta pasta é o site publicado no GitHub Pages. Parte dela é escrita à mão; p
 | `pages/*.md` (textos das páginas) | `data/acervo-completo.md` e `llms.txt`, por `scripts/site.py` |
 | `assets/*.css` e `assets/*.js` (menos `dados.js`) | `data/corpus.json` (validado contra `docs/corpus.schema.json`, decisão 177) e `data/corpus.csv`, por `scripts/indice.py` |
 | `assets/diagrams/`, `assets/logos/`, `assets/covers/` | |
+| `gerador/` (gerador de declaração de uso de IA; guia em [gerador/CONTEXT.md](gerador/CONTEXT.md)) | |
 | `vendor/` (bibliotecas de terceiros; receita em [vendor/README.md](vendor/README.md)) | |
 
 Onde estão as regras (não copie para cá):
 
 - Pastas, nomes e lista dos arquivos gerados: [estrutura.md](pages/estrutura.md).
-- Como rodar os scripts, menu nas quatro páginas e site sem internet: [AGENTS.md](../AGENTS.md).
+- Como rodar os scripts, menu das páginas e site sem internet: [AGENTS.md](../AGENTS.md).
 - Cores, letras, ícones e componentes: [design-system.md](../docs/design-system.md).
 - O que entra no acervo e o que significa cada selo: [Curadoria](pages/curadoria.md).
 

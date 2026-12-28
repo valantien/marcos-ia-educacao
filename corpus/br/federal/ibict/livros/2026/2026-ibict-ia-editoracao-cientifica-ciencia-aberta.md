@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: ibict
-temas: [editoracao-cientifica, ciencia-aberta, integridade-cientifica, pesquisa]
+temas: [editoracao-cientifica, ciencia-aberta, integridade-cientifica, pesquisa, declaracao-ia]
 correlato: nao
 referencia: sim
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, editora, ano, ISBN e DOI conferidos na página da Editora Ibict."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Inteligência artificial na editoração científica em Ciência Aberta: riscos, integridade científica e governança editorial
 

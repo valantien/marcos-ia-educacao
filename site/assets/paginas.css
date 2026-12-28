@@ -4,7 +4,7 @@
   --rule:#B5A993; --rule-solid:#A1947C; --accent:#FF6B4A; --accent-ink:#FF6B4A; --accent-bg:#BEB19B; --num:#1B1F3B;
   --on-accent:#1B1F3B;
   /* uma cor por esfera, da paleta de referência (azul, coral, sálvia, sol) */
-  --c-root:#1B1F3B; --c-int:#1A5CFF; --c-fed:#E3173E; --c-est:#008C9E; --c-mun:#8A2BE8; --c-ent:#3F8F00;
+  --c-root:#1B1F3B; --c-int:#0A44DB; --c-fed:#C4082E; --c-est:#006E80; --c-mun:#6F14CC; --c-ent:#2C6E00;
   --c-tag:#8C6A3F; --c-proj:#2F3A6B;
   /* selos de verificação */
   --s-rascunho:#A82577; --s-parcial:#D9A12A; --s-conferido:#2F9E74; --s-em-revisao:#EF5A39;

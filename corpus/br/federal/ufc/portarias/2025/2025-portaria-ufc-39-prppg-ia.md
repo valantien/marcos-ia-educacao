@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: ufc
-temas: [ia-generativa, integridade-academica, integridade-cientifica, pesquisa, avaliacao]
+temas: [ia-generativa, integridade-academica, integridade-cientifica, pesquisa, avaliacao, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Número, data, ementa, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 5914231); link direto do PDF registrado em 22/12/2026; falta conferir eventuais aditivos de transição e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-27
 ---
 # Portaria nº 39/PRPPG/UFC (2025) — Verificação de similaridade e uso de IA na pós-graduação da UFC
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-22
 | **Natureza** | Vinculante (no âmbito da pós-graduação da UFC) |
 | **Situação** | Em vigor (Boletim de Serviço Eletrônico de 02/10/2025; conferir eventuais aditivos) |
 | **Nível de ensino** | Pós-graduação stricto sensu |
-| **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao |
+| **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao #declaracao-ia |
 | **Link** | [PDF oficial (PRPPG/UFC)](https://prppg.ufc.br/wp-content/uploads/2025/10/portaria-no-39-prppg-ufc.pdf) |
 
 > [!NOTE]

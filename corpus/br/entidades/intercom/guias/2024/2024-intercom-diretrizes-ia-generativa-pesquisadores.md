@@ -4,7 +4,7 @@ modelo: 2
 esfera: entidade
 jurisdicao: "BR"
 emissor: intercom
-temas: [ia-generativa, pesquisa, etica, integridade-cientifica]
+temas: [ia-generativa, pesquisa, etica, integridade-cientifica, declaracao-ia]
 correlato: nao
 referencia: sim
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, editora, ano e ISBN conferidos na cópia local; o link é a página da Biblioteca Central da UFRGS que divulga o guia, falta achar a página da Editora Intercom."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Diretrizes para o uso ético e responsável da Inteligência Artificial Generativa: um guia prático para pesquisadores
 

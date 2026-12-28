@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: ufba
-temas: [ia-generativa, orientacao, etica, governanca, protecao-de-dados, integridade-academica]
+temas: [ia-generativa, orientacao, etica, governanca, protecao-de-dados, integridade-academica, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, órgão, mês/ano (abril/2025) e Portaria de criação do GT conferidos na triagem e em busca na web; link direto do PDF registrado em 22/12/2026; falta extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-27
 ---
 # Guia para uso ético e responsável da Inteligência Artificial Generativa na UFBA
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-22
 | **Natureza** | Orientador (no âmbito da UFBA) |
 | **Situação** | Publicado em abril de 2025 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #ia-generativa #orientacao #etica #governanca #protecao-de-dados #integridade-academica |
+| **Palavras-chave** | #ia-generativa #orientacao #etica #governanca #protecao-de-dados #integridade-academica #declaracao-ia |
 | **Link** | [PDF oficial (UFBA)](https://ufba.br/sites/portal.ufba.br/files/guia_para_uso_etico_e_responsavel_da_inteligencia_artificial_generativa_na_universidade_federal_da_bahia.pdf) |
 
 > [!NOTE]

@@ -34,12 +34,14 @@ O site tem modo escuro (padrão; decisão 195) e modo claro, trocados pelo botã
 | Esfera | Claro | Escuro |
 |---|---|---|
 | Acervo (centro) | `#FF6B4A` | `#F0B13B` |
-| Internacional | `#1A5CFF` | `#5FA2FF` |
-| Federal | `#E3173E` | `#F0647A` |
-| Estadual | `#008C9E` | `#3CC8D8` |
-| Municipal | `#8A2BE8` | `#B48CFF` |
-| Entidades (associações e instituições privadas; decisão 172) | `#3F8F00` | `#9BD46A` |
+| Internacional | `#0A44DB` | `#5FA2FF` |
+| Federal | `#C4082E` | `#F0647A` |
+| Estadual | `#006E80` | `#3CC8D8` |
+| Municipal | `#6F14CC` | `#B48CFF` |
+| Entidades (associações e instituições privadas; decisão 172) | `#2C6E00` | `#9BD46A` |
 | Palavra-chave | `#8C6A3F` | `#9A8492` |
+
+**Modo claro (decisão 246):** para as bolinhas lerem melhor, escurecer as cores delas e reduzir a névoa, nunca escurecer o creme, que diminui o contraste.
 
 **Mapa (decisões 217 e 218):** linhas fortes nos dois modos. No claro, bolhas mais cheias (referências com 86% de opacidade, contra 68% no escuro) e menos névoa; sobre o creme, a transparência acinzenta as cores.
 
@@ -66,7 +68,7 @@ Regra: nunca duas cores no mesmo link.
 - **Menu do topo:** um só, em sanduíche ("☰ Menu", ícone antes da palavra), com todas as páginas em grupos. Letra de 14 px; grupos separados por linha (decisão 208). O HTML do menu é escrito à mão em `index.html`, `acervo.html`, `estrutura.html` e `404.html`: página nova entra nas quatro.
 - **Botão do topo:** nome curto "Marcos IA EDU".
 - **Botão "Documentos"** (ícone de organograma): abre os documentos em três níveis, esfera, emissor e documento, em 14 px. No começo só as cinco esferas aparecem, com a quantidade de cada uma. O campo do alto filtra por emissor ou título; "ver no Acervo" abre a lista já filtrada por esfera. As setas são discretas; a cor da esfera fica só na bolinha (decisões 208 e 209).
-- **Home:** o bloco da esquerda tem a largura do título (`--hero-w`). Os números mostram só o mapa como ele abre (marcos, emissores e conexões, sem as palavras-chave; decisão 227), cada um com uma dica ao passar o mouse, na cor do texto (decisão 207). Espaços: 12 px dentro de cada grupo e 24 px entre apresentação, botões e números.
+- **Home:** o bloco da esquerda tem a largura do título (`--hero-w`). Os números mostram só o mapa como ele abre (marcos, referências, emissores e conexões, sem as palavras-chave; decisões 227 e 240), cada um com uma dica ao passar o mouse, na cor do texto (decisão 207). Espaços: 12 px dentro de cada grupo e 24 px entre apresentação, botões e números.
 - **Páginas do projeto** (decisões 212 e 214): a abertura é um parágrafo em 18 px, sem negrito. As páginas com quatro seções ou mais têm o índice "Nesta página" logo depois da abertura; o índice e os títulos das seções levam os mesmos números, postos pelo site (não escrever o número no texto).
 - **Página Estrutura de pastas** (decisão 215): abertura, as duas caixas "Para usar…", índice numerado e a árvore com as pastas do primeiro nível abertas. O maintainer testou e recusou trocar as caixas por uma linha e abrir só `corpus/`.
 - **Painel do grafo e ficha** (decisão 211): o painel resume (14 px, um resumo só, marcos relacionados logo abaixo dos botões) e a ficha é para ler (16 px). Os dois começam igual: tipo · esfera · emissor, selo, título. No celular, o quadro da ficha empilha o nome do campo e o texto.
@@ -80,7 +82,7 @@ Regra: nunca duas cores no mesmo link.
 ### Quando usar e quando não usar
 
 - **Cartão principal** (coral no claro, ocre no escuro): a ação principal da tela. Só um por tela. Nunca para links secundários.
-- **Cartões secundários da home** ("Curadoria", "Use com sua IA"): só no computador. No celular saem, porque já estão no menu.
+- **Cartões secundários da home** ("Declaração de IA", "Acervo na sua IA"): só no computador. No celular saem, porque já estão no menu.
 - **Cores das esferas:** só no mapa, na legenda, nas marcas de esfera e nas barras "por esfera" do painel da home. Nunca como cor de botão ou de destaque.
 - **Cores dos selos:** só nos selos de verificação. Nunca para outra coisa, para não confundir o leitor.
 
@@ -88,7 +90,7 @@ Regra: nunca duas cores no mesmo link.
 
 - **Barra de cima:** só ícones. A busca é estreita e diz só "buscar".
 - **Home:** o mapa ocupa o espaço acima do bloco de texto. O bloco fica embaixo, encostado na legenda, sem espaço vazio.
-- **Bloco da home:** logos CBAE/UFRJ pequenos, título de 24 px, texto de 14 px e só o botão "Explorar os marcos", do tamanho do texto. Os números e a dica de uso não aparecem.
+- **Bloco da home:** título de 24 px, texto de 14 px, só o botão "Explorar os marcos", do tamanho do texto, e embaixo os logos CBAE/UFRJ pequenos, com o título "Instituições envolvidas" (decisão 241). Os números e a dica de uso não aparecem.
 - **Tamanhos:** os mesmos degraus do computador. Nada fora deles.
 
 ## Mapa 3D
@@ -102,7 +104,7 @@ Regra: nunca duas cores no mesmo link.
 - **Linhas:** finas e sempre curvas, com degradê. Opacidade em repouso: 50% entre marcos relacionados, 25% entre esfera, emissor e marco, 15% nas palavras-chave.
 - **Mouse sobre um nó:** os vizinhos diretos deslizam 32% do caminho até ele (1,2 s para ir, 1,8 s para voltar), os fios dele acendem e o resto recua.
 - **Movimento:** o mapa abre florescendo do centro; os nós flutuam de leve, dão um pulinho com o mouse e soltam uma onda no clique.
-- **Seletor de esferas** (decisão 226): na página inicial, abaixo do gráfico; uma linha em formato de pílula, com bolinha na cor da esfera. O botão escolhido fica cheio com essa cor, e no mapa só a esfera dele fica acesa. É diferente da legenda dos botões do mapa, que mostra ou esconde grupos.
+- **Legenda que escolhe uma esfera** (decisões 226 e 238): fica no botão de camadas (no celular, botão "Legenda"). A esfera escolhida fica cheia com a sua cor, o botão leva a mesma cor, e no mapa só ela fica acesa. "Palavras-chave" é a única que liga e desliga.
 - **Painel** (decisão 222): Anterior e Próximo no rodapé, em duas metades com setas, sem contagem (fixos embaixo no computador). Resumo de até 220 letras, com "Ler mais" que abre no lugar. Listas de documentos em 14 px, número da norma em negrito, no máximo duas linhas. "Copiar citação" e "Copiar link" (no celular, "Compartilhar") são botões discretos, abaixo de "Ler a ficha".
 - **Ficha** (decisão 224): mesmos botões de copiar e mesmo Anterior e Próximo do painel, mas o rodapé fica no fim do texto, não fixo. Nomes do quadro com ":". No fim, só "Ver esta ficha no GitHub", sem o caminho do arquivo.
 - **Palavras-chave** (decisão 223): só contorno em repouso, sem "#" nem bolinha; com o mouse, preenchem com a cor de destaque.

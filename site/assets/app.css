@@ -5,7 +5,7 @@
   --rule:#B5A993; --rule-solid:#A1947C; --accent:#FF6B4A; --accent-ink:#FF6B4A; --accent-bg:#BEB19B; --num:#1B1F3B;
   --on-accent:#1B1F3B;
   /* uma cor por esfera, da paleta de referência (azul, coral, sálvia, sol) */
-  --c-root:#FF6B4A; --c-int:#1A5CFF; --c-fed:#E3173E; --c-est:#008C9E; --c-mun:#8A2BE8; --c-ent:#3F8F00;
+  --c-root:#FF6B4A; --c-int:#0A44DB; --c-fed:#C4082E; --c-est:#006E80; --c-mun:#6F14CC; --c-ent:#2C6E00;
   --c-tag:#8C6A3F; --c-proj:#2F3A6B;
   /* selos de verificação */
   --s-rascunho:#A82577; --s-parcial:#D9A12A; --s-conferido:#2F9E74; --s-em-revisao:#EF5A39;
@@ -177,9 +177,6 @@ body:not(.m-overview) #veil{opacity:0}
 .stats{display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:16px;border-top:var(--edge);margin-bottom:16px}
 .stat b{display:block;font:700 30px/1 var(--serif);color:var(--ink);letter-spacing:-.02em}
 .stat span{font:12px/1.8 var(--mono);color:var(--soft);text-transform:uppercase;letter-spacing:.08em}
-.hint{font:12px/1.8 var(--mono);color:var(--faint)}
-.hint span{color:var(--soft);border:var(--edge);border-radius:3px;padding:1px 5px;margin-right:3px;background:var(--card)}
-.hint span:not(:first-child){margin-left:10px}
 /* authorship: present, not loud */
 .by{margin-top:14px;font:12px/1.6 var(--mono);color:var(--faint)}
 .by a{color:var(--soft);border-bottom:1px solid var(--rule);padding-bottom:1px;transition:color .15s,border-color .15s}
@@ -246,7 +243,7 @@ body.m-read #reader{transform:none}
 body.m-read .top{right:calc(var(--reader-w) + 16px)}
 body.m-read .links{display:none}
 body.m-read .search{width:auto;flex:1;max-width:300px;min-width:110px}
-@media (min-width:761px) and (max-height:980px){#hero .lede2,#hero .hint{display:none}
+@media (min-width:761px) and (max-height:980px){#hero .lede2{display:none}
   /* telas baixas: espaços menores para o rodapé caber sem rolar (maintainer, 07/11/2026) */
   #hero .cura{margin-bottom:12px} #hero .paths{margin-bottom:12px}
   #hero .stats{padding-top:12px;margin-bottom:8px}}
@@ -356,7 +353,7 @@ body:not(.booting) #boot{opacity:0;pointer-events:none}
   #veil{top:auto;width:auto;right:0;height:calc(46vh + 190px);background:linear-gradient(0deg,var(--paper) 0%,rgba(var(--paper-rgb),.96) 78%,rgba(var(--paper-rgb),0) 100%)}
   #hero h1{font-size:30px}
   #hero .lede{font-size:16px}
-  #hero .lede2,#hero .hint,#hero .stats{display:none}
+  #hero .lede2,#hero .stats{display:none}
   #hero .by{margin-top:10px}
   .paths{grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:0}
   .path{display:block;padding:9px 10px;border-left-width:1px;border-top:3px solid var(--dot)}
@@ -436,7 +433,7 @@ a.path{color:var(--ink)} a.path:hover{text-decoration:none}
 .cura{border-left:3px solid var(--accent);font-weight:600}
 
 /* camadas de creme (v4): fundo sand-50, cartões sand-100, destaque/hover sand-200, bordas sand-300 */
-.chip,.hint span,kbd{background:var(--sand-2)}
+.chip,kbd{background:var(--sand-2)}
 .btn:not(.primary):hover{background:var(--sand-2)}
 
 /* ícones (Lucide, traço 1,75, licença ISC; ver vendor/licencas/lucide.txt) */
@@ -710,9 +707,10 @@ body.m-read .tbtn.tico.mnu{display:inline-flex}
 .stat:first-child::after{left:0}
 
 /* cartões secundários da home mais baixos: título ao lado do ícone, texto logo abaixo (ajuste fino, 2026-11-19) */
-.via:not(.via-main){display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:8px;align-items:center;align-content:start}
+.via:not(.via-main){display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:8px;align-items:center;align-content:start}
 .via:not(.via-main) .via-tx{display:contents}
 .via:not(.via-main) .via-d{grid-column:1/-1}
+.via:not(.via-main) b{font-size:15px;white-space:nowrap}
 
 /* logo 3D do título (ajuste fino, 2026-11-19) */
 #hero h1.hero-title .hero-logo3d{display:block;height:2.08em;aspect-ratio:1;flex:none;margin-left:-.12em}
@@ -989,13 +987,39 @@ body.mapa-cheio #hero{top:24px;bottom:auto;opacity:1;transform:none;pointer-even
 .passos.na-ficha .pt>span{font-size:14px}
 @media (max-width:760px){.passos.na-ficha a{padding:14px 12px;gap:10px}}
 
-/* seletor de esferas da home (decisão 226): legenda em uma linha; clicar acende a esfera no mapa */
-.selesf{display:flex;justify-content:space-between;padding:4px;margin:14px 0 0;border-radius:99px;background:rgba(var(--card-rgb),.75);border:var(--edge)}
-.selesf button{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:99px;background:none;color:var(--soft);font:500 12px/1 var(--sans);padding:9px 5px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
-.selesf i{width:7px;height:7px;border-radius:50%;background:var(--dot);flex:none}
-.selesf button:hover{color:var(--ink)}
-.selesf button[aria-pressed=true]{background:var(--dot);color:#1a0a14}
-.selesf button[aria-pressed=true] i{background:#1a0a14}
-:root[data-theme=light] .selesf button[aria-pressed=true]{color:#fff}
-:root[data-theme=light] .selesf button[aria-pressed=true] i{background:#fff}
-@media(max-width:760px){.selesf{overflow-x:auto;scrollbar-width:none;margin:10px 0 0}.selesf button{flex:none;padding:11px 12px;font-size:13px}}
+/* legenda que escolhe uma esfera (decisão 238): a escolhida fica cheia com a cor dela, e o botão da legenda leva a mesma cor */
+.lyr.esf[aria-pressed=false]{opacity:1}
+.lyr.esf[aria-pressed=false] .d{background:var(--dot);box-shadow:0 0 0 2px var(--card)}
+.tem-esfera .lyr.esf[aria-pressed=false]{opacity:.55}
+.tem-esfera .lyr.esf[aria-pressed=false]:hover{opacity:1}
+.lyr.esf[aria-pressed=true],.lyr.esf[aria-pressed=true] .n{color:#1a0a14}
+.lyr.esf[aria-pressed=true]{background:var(--dot)}
+.lyr.esf[aria-pressed=true] .d{background:#1a0a14;box-shadow:none}
+:root[data-theme=light] .lyr.esf[aria-pressed=true],:root[data-theme=light] .lyr.esf[aria-pressed=true] .n{color:#fff}
+:root[data-theme=light] .lyr.esf[aria-pressed=true] .d{background:#fff}
+.dock.tem-esfera .legico,.dock.tem-esfera .legbtn{border-color:var(--dot)}
+.dock.tem-esfera .legico{color:var(--dot)}
+
+/* logos CBAE/UFRJ no rodapé do bloco da home (decisão 241): no computador ficam na base da tela, alinhados aos botões do mapa;
+   o vão entre o gráfico e os logos deixa o mouse passar para o mapa */
+#hero .inst{margin-bottom:0}
+.inst-bloco p{font:11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:0 0 10px}
+@media (min-width:761px){
+  #hero{bottom:16px;max-height:none;display:flex;flex-direction:column;pointer-events:none}
+  #hero>*{flex:none}
+  .m-overview #hero>*{pointer-events:auto}
+  #hero .inst-bloco{margin-top:auto;padding-top:14px;align-self:flex-start}
+}
+@media (max-width:760px){#hero .inst-bloco{margin-top:14px}}
+
+/* mote alinhado à letra M do título (decisão 243): --tit repete o tamanho do título em cada tela; 2,22 = logo (2,08 − 0,12) + vão (0,22) + folga da letra M (0,04) */
+#hero{--tit:clamp(34px,3.5vw,50px)}
+@media (min-width:761px) and (max-height:1100px){#hero{--tit:clamp(32px,3vw,42px)}}
+@media (min-width:761px) and (max-height:820px){#hero{--tit:32px}}
+@media (max-width:760px){#hero{--tit:24px}}
+#hero .kick{padding-left:calc(var(--tit)*2.22 + .04em)}
+
+/* frase da curadoria com link para os critérios (decisão 244) */
+#hero .cura{font-size:14px}
+.cura a{font-weight:400;color:var(--soft);white-space:nowrap;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);text-underline-offset:4px}
+.cura a:hover,.cura a:focus-visible{color:var(--accent);text-decoration-color:currentColor}

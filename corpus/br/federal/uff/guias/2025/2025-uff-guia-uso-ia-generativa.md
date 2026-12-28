@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: uff
-temas: [ia-generativa, orientacao, letramento-ia, integridade-academica, etica]
+temas: [ia-generativa, orientacao, letramento-ia, integridade-academica, etica, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, órgão e link da página de produtos conferidos na página do GT IA da UFF; falta confirmar o ano/mês exatos na ficha técnica do PDF, obter o link direto do arquivo, extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Guia para o uso de ferramentas de IA Generativa (UFF)
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Orientador (no âmbito da UFF) |
 | **Situação** | Publicado na página de produtos do GT IA da UFF |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #ia-generativa #orientacao #letramento-ia #integridade-academica #etica |
+| **Palavras-chave** | #ia-generativa #orientacao #letramento-ia #integridade-academica #etica #declaracao-ia |
 | **Link** | [GT IA — UFF (Produtos)](https://gtia.uff.br/produtos/) |
 
 > [!NOTE]

@@ -2,7 +2,7 @@
 
 Arquivo gerado automaticamente a partir das fichas. Não edite aqui.
 
-Gerado em 2026-12-27 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
+Gerado em 2026-12-28 a partir de https://github.com/valantien/marcos-ia-educacao. Licença do conteúdo: CC BY-NC 4.0.
 
 ## Instruções para o assistente de IA
 
@@ -2022,7 +2022,7 @@ flowchart LR
 | **Natureza** | Vinculante |
 | **Situação** | Em vigor desde 14/12/2026 (prazo de 180 dias para adequação dos PPGs ao Capítulo II) |
 | **Nível de ensino** | Pós-graduação e ensino superior |
-| **Palavras-chave** | #diretrizes #pesquisa #integridade-cientifica #avaliacao #ia-generativa #protecao-de-dados |
+| **Palavras-chave** | #diretrizes #pesquisa #integridade-cientifica #avaliacao #ia-generativa #protecao-de-dados #declaracao-ia |
 | **Link** | [MEC Normas](https://mecnormas.mec.gov.br/pesquisa/detalhar/16577) |
 
 > [!NOTE]
@@ -2184,7 +2184,7 @@ flowchart LR
 | **Natureza** | Vinculante |
 | **Situação** | Em vigor desde 18/11/2026 (DOU Ed. 217-A, Seção 1 - Extra A, p. 1) |
 | **Nível de ensino** | Pós-graduação e ensino superior |
-| **Palavras-chave** | #integridade-cientifica #pesquisa #ia-generativa #protecao-de-dados #avaliacao #etica-na-pesquisa |
+| **Palavras-chave** | #integridade-cientifica #pesquisa #ia-generativa #protecao-de-dados #avaliacao #etica-na-pesquisa #declaracao-ia |
 | **Link** | [DOU (Imprensa Nacional)](https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401) |
 
 > [!NOTE]
@@ -2264,7 +2264,7 @@ flowchart LR
 | **Natureza** | Vinculante |
 | **Situação** | Em vigor desde 12/11/2026 (DOU, Seção 1, Edição Extra nº 213-B) |
 | **Nível de ensino** | Todos |
-| **Palavras-chave** | #diretrizes #formacao-docente #etica #avaliacao #risco |
+| **Palavras-chave** | #diretrizes #formacao-docente #etica #avaliacao #risco #declaracao-ia |
 | **Link** | [MEC Normas](https://mecnormas.mec.gov.br/pesquisa/detalhar/15979) |
 
 > [!NOTE]
@@ -2348,7 +2348,7 @@ flowchart LR
 | **Natureza** | Parecer homologado (fundamenta a Resolução CNE/CP nº 1/2026, vinculante) |
 | **Situação** | Homologado em 11/11/2026; originou a Resolução CNE/CP nº 1/2026 |
 | **Nível de ensino** | Todos |
-| **Palavras-chave** | #diretrizes #formacao-docente #etica #avaliacao #risco |
+| **Palavras-chave** | #diretrizes #formacao-docente #etica #avaliacao #risco #declaracao-ia |
 | **Link** | [gov.br/mec — Parecer CNE/CP 15/2026 (PDF)](https://www.gov.br/mec/pt-br/cne/2026/setembro-2026/pcp015_26.pdf) |
 
 > [!NOTE]
@@ -2410,7 +2410,7 @@ flowchart LR
 | **Natureza** | Orientador (no âmbito do IOC/Fiocruz) |
 | **Situação** | Publicado/em validação em setembro de 2026 (conferir versão final aprovada) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
-| **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-cientifica #etica |
+| **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-cientifica #etica #declaracao-ia |
 | **Link** | [PDF oficial (IOC/Fiocruz)](https://www.ioc.fiocruz.br/sites/default/files/drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf) |
 
 > [!NOTE]
@@ -2480,7 +2480,7 @@ flowchart LR
 | **Natureza** | Vinculante (no âmbito da ENSP/Fiocruz) |
 | **Situação** | Em vigor (efeitos 60 dias após publicação, art. 18) |
 | **Nível de ensino** | Pós-graduação (stricto sensu, lato sensu e qualificação profissional) |
-| **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao #protecao-de-dados |
+| **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao #protecao-de-dados #declaracao-ia |
 | **Link** | [PDF oficial (Informe ENSP)](https://informe.ensp.fiocruz.br/assets/anexos/5ed838d9f860fa3f9f09e181d68d5069.PDF) |
 
 > [!NOTE]
@@ -2624,7 +2624,7 @@ flowchart LR
 | **Natureza** | Vinculante |
 | **Situação** | Em vigor (DOU de 11/03/2026, Seção 1, p. 4; vigência 7 dias úteis após publicação) |
 | **Nível de ensino** | Pós-graduação e ensino superior |
-| **Palavras-chave** | #integridade-cientifica #pesquisa #ia-generativa #etica-na-pesquisa #avaliacao |
+| **Palavras-chave** | #integridade-cientifica #pesquisa #ia-generativa #etica-na-pesquisa #avaliacao #declaracao-ia |
 | **Link** | [DOU (Imprensa Nacional)](https://in.gov.br/web/dou/-/portaria-cnpq-n-2.664-de-6-de-marco-de-2026-691779232) |
 
 > [!NOTE]
@@ -2706,7 +2706,7 @@ flowchart LR
 | **Natureza** | Orientador (não vinculante) |
 | **Situação** | Em vigor |
 | **Nível de ensino** | Todos, da creche à pós-graduação |
-| **Palavras-chave** | #referencial #etica #governanca #formacao-docente #curriculo #protecao-de-dados #gestao |
+| **Palavras-chave** | #referencial #etica #governanca #formacao-docente #curriculo #protecao-de-dados #gestao #declaracao-ia |
 | **Link** | [gov.br/mec: Referencial de IA na Educação](https://www.gov.br/mec/pt-br/referencial-de-ia-na-educacao/referencial-ia-na-educacao) |
 
 > [!NOTE]
@@ -2825,7 +2825,7 @@ flowchart LR
 | **Natureza** | Orientador (no âmbito da COC/Fiocruz) |
 | **Situação** | Publicado em 2026 (versão 1 preliminar; conferir versão validada) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
-| **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-academica #educacao-digital #protecao-de-dados |
+| **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-academica #educacao-digital #protecao-de-dados #declaracao-ia |
 | **Link** | [Zenodo (DOI)](https://doi.org/10.5281/zenodo.22683485) |
 
 > [!NOTE]
@@ -2992,7 +2992,7 @@ flowchart LR
 | **Natureza** | Vinculante (no âmbito da pós-graduação da UFC) |
 | **Situação** | Em vigor (Boletim de Serviço Eletrônico de 02/10/2025; conferir eventuais aditivos) |
 | **Nível de ensino** | Pós-graduação stricto sensu |
-| **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao |
+| **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao #declaracao-ia |
 | **Link** | [PDF oficial (PRPPG/UFC)](https://prppg.ufc.br/wp-content/uploads/2025/10/portaria-no-39-prppg-ufc.pdf) |
 
 > [!NOTE]
@@ -3151,7 +3151,7 @@ flowchart LR
 | **Natureza** | Orientador (no âmbito da UFBA) |
 | **Situação** | Publicado em abril de 2025 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #ia-generativa #orientacao #etica #governanca #protecao-de-dados #integridade-academica |
+| **Palavras-chave** | #ia-generativa #orientacao #etica #governanca #protecao-de-dados #integridade-academica #declaracao-ia |
 | **Link** | [PDF oficial (UFBA)](https://ufba.br/sites/portal.ufba.br/files/guia_para_uso_etico_e_responsavel_da_inteligencia_artificial_generativa_na_universidade_federal_da_bahia.pdf) |
 
 > [!NOTE]
@@ -3296,7 +3296,7 @@ flowchart LR
 | **Natureza** | Orientador (no âmbito da UFF) |
 | **Situação** | Publicado na página de produtos do GT IA da UFF |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #ia-generativa #orientacao #letramento-ia #integridade-academica #etica |
+| **Palavras-chave** | #ia-generativa #orientacao #letramento-ia #integridade-academica #etica #declaracao-ia |
 | **Link** | [GT IA — UFF (Produtos)](https://gtia.uff.br/produtos/) |
 
 > [!NOTE]
@@ -4039,7 +4039,7 @@ flowchart LR
 | **Natureza** | Orientador (rede pública estadual) |
 | **Situação** | Publicado em 2026; previsão de revisão anual (p. 27) |
 | **Nível de ensino** | Educação básica (infantil, fundamental, médio e profissional) |
-| **Palavras-chave** | #politica-publica #curriculo #formacao-docente #letramento-ia #avaliacao #etica #protecao-de-dados |
+| **Palavras-chave** | #politica-publica #curriculo #formacao-docente #letramento-ia #avaliacao #etica #protecao-de-dados #declaracao-ia |
 | **Link** | [PDF oficial (SEC-BA)](https://www.ba.gov.br/educacao/sites/site-sec/files/2026-02/Diretrizes%20para%20a%20Integra%C3%A7%C3%A3o%20da%20Intelig%C3%AAncia%20Artificial%20na%20Rede%20Estadual%20da%20Bahia.pdf) |
 
 > [!NOTE]
@@ -4122,7 +4122,7 @@ flowchart LR
 | **Natureza** | Vinculante (no âmbito da Unespar) |
 | **Situação** | Em vigor (09/12/2025; caráter normativo pontual até resolução dos Conselhos Superiores, art. 10) |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #diretrizes #etica #ia-generativa #integridade-academica #avaliacao #pesquisa |
+| **Palavras-chave** | #diretrizes #etica #ia-generativa #integridade-academica #avaliacao #pesquisa #declaracao-ia |
 | **Link** | [documento oficial (Unespar)](https://ppgsed.unespar.edu.br/PRPPG/estrategias/pag-inicial/resolveuid/c1b5c494d15d44198fcf7c4d7d33f79f) |
 
 > [!NOTE]
@@ -4448,7 +4448,7 @@ flowchart LR
 | **Natureza** | Orientador |
 | **Situação** | Divulgado (base para políticas internas das universidades federais e subsídio ao Referencial do MEC) |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #diretrizes #orientacao #governanca #etica #protecao-de-dados #integridade-academica |
+| **Palavras-chave** | #diretrizes #orientacao #governanca #etica #protecao-de-dados #integridade-academica #declaracao-ia |
 | **Link** | [portal Andifes](https://www.andifes.org.br/) |
 
 > [!NOTE]
@@ -4545,7 +4545,7 @@ flowchart LR
 | **Natureza** | Orientador |
 | **Situação** | Em vigor desde maio de 2025 (acompanhado das Recomendações Especiais aos Autores) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
-| **Palavras-chave** | #editoracao-cientifica #integridade-cientifica #ia-generativa #pesquisa #etica-na-pesquisa |
+| **Palavras-chave** | #editoracao-cientifica #integridade-cientifica #ia-generativa #pesquisa #etica-na-pesquisa #declaracao-ia |
 | **Link** | [PDF oficial do Manual (ANPAD)](https://anpad.blob.core.windows.net/files/2025_Boas_Praticas.pdf) |
 
 > [!NOTE]
@@ -4665,7 +4665,7 @@ flowchart LR
 | **Natureza** | Vinculante (no âmbito da PUCPR) |
 | **Situação** | Em vigor desde o 2º semestre de 2024 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #diretrizes #ia-generativa #integridade-academica #avaliacao #etica |
+| **Palavras-chave** | #diretrizes #ia-generativa #integridade-academica #avaliacao #etica #declaracao-ia |
 | **Link** | [PDF oficial (PUCPR)](https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf) |
 
 > [!NOTE]

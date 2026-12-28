@@ -4,7 +4,7 @@ modelo: 2
 esfera: entidade
 jurisdicao: "BR"
 emissor: pucrs
-temas: [governanca, integridade-academica, avaliacao, pesquisa, protecao-de-dados, etica]
+temas: [governanca, integridade-academica, avaliacao, pesquisa, protecao-de-dados, etica, declaracao-ia]
 correlato: nao
 referencia: sim
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, data de aprovação pelo CONSUN (24/09/2026) e estrutura integral (49 artigos e Anexo I, 55 p.) conferidos na edição oficial em PDF; o link aponta provisoriamente para o portal da universidade — falta registrar a URL direta da norma."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Política Institucional de Inteligência Artificial da PUCRS
 

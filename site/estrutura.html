@@ -13,7 +13,7 @@
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Marcos da IA na Educação: leia, conecte, descubra. Ao lado, o mapa do acervo.">
+<meta property="og:image:alt" content="Marcos da IA na Educação: consulte, relacione, fundamente. Ao lado, o mapa do acervo.">
 <meta name="twitter:card" content="summary_large_image">
 <script>
 /* tema: a escolha da pessoa vale em todas as páginas (guardada no navegador, no nome da janela e no link) e não é trocada por fora */
@@ -43,7 +43,8 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
     <a href="index.html#/read/doc:quem-faz">Quem faz</a>
     <a href="index.html#/read/doc:como-contribuir">Como contribuir</a>
     <span class="mg">Usar</span>
-    <a href="index.html#/read/doc:usar-com-ia">Use com sua IA</a>
+    <a href="index.html#/read/doc:usar-com-ia">Acervo na sua IA</a>
+    <a href="gerador/index.html">Gerador de declaração</a>
     <a href="index.html#/read/doc:glossario">Glossário</a>
     <span class="mg">Repositório</span>
     <a href="estrutura.html" class="on" aria-current="page">Estrutura de pastas</a>
@@ -62,7 +63,7 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
       <li>Aponte o seu agente (Claude Code, Codex, Antigravity) para o <a href="https://github.com/valantien/marcos-ia-educacao">repositório</a>.</li>
       <li>Ele lê o <code>AGENTS.md</code> sozinho e sabe como consultar o acervo.</li>
       <li>As fichas estão em <code>corpus/</code>; os dados prontos, em <code>site/data/</code>.</li></ol></div>
-    <div class="card"><h3>Para usar num chat</h3><p>Cole o endereço do <a href="data/acervo-completo.md">arquivo único</a> na conversa (modo primário). Se o seu assistente não abre endereços da internet, copie o texto do arquivo e cole na conversa (modo secundário). Veja os exemplos em <a href="index.html#/read/doc:usar-com-ia">Use com sua IA</a>.</p></div>
+    <div class="card"><h3>Para usar num chat</h3><p>Cole o endereço do <a href="data/acervo-completo.md">arquivo único</a> na conversa (modo primário). Se o seu assistente não abre endereços da internet, copie o texto do arquivo e cole na conversa (modo secundário). Veja os exemplos em <a href="index.html#/read/doc:usar-com-ia">Acervo na sua IA</a>.</p></div>
   </div>
   <div class="indice" id="indice" role="navigation" aria-label="Nesta página"></div>
   <h2 class="sec-h" id="as-pastas">As pastas</h2>
@@ -75,7 +76,7 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
 <script src="assets/estrutura.js"></script>
 <script>
 /* ao trocar de página, leva o tema que está na tela (claro/escuro) junto */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(index|acervo|estrutura)\.html/.test(h))return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(index|acervo|estrutura|gerador\/index)\.html/.test(h))return;
 var d=document.documentElement.dataset.theme||'dark';
 if(window.mieSaveTheme)window.mieSaveTheme(d);else{try{localStorage.setItem('mie:tema',JSON.stringify(d))}catch(_){}}
 var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b.replace(/\?.*$/,'')+'?tema='+d+x)},true);

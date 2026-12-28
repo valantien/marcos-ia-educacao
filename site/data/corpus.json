@@ -1,6 +1,6 @@
 {
  "$schema": "../../docs/corpus.schema.json",
- "gerado_em": "2026-12-27",
+ "gerado_em": "2026-12-28",
  "total": 106,
  "marcos": [
   {
@@ -29,7 +29,8 @@
     "integridade-cientifica",
     "avaliacao",
     "ia-generativa",
-    "protecao-de-dados"
+    "protecao-de-dados",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-resolucao-cne-cp-1-diretrizes-ia",
@@ -119,7 +120,8 @@
     "ia-generativa",
     "protecao-de-dados",
     "avaliacao",
-    "etica-na-pesquisa"
+    "etica-na-pesquisa",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-portaria-cnpq-2664-integridade-cientifica",
@@ -163,7 +165,8 @@
     "formacao-docente",
     "etica",
     "avaliacao",
-    "risco"
+    "risco",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-parecer-cne-cp-15-diretrizes-ia",
@@ -290,7 +293,8 @@
     "avaliacao",
     "pesquisa",
     "protecao-de-dados",
-    "etica"
+    "etica",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2024-resolucao-consun-pucpr-274-diretrizes-ia",
@@ -333,7 +337,8 @@
     "formacao-docente",
     "etica",
     "avaliacao",
-    "risco"
+    "risco",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-resolucao-cne-cp-1-diretrizes-ia",
@@ -379,7 +384,8 @@
     "orientacao",
     "pesquisa",
     "integridade-cientifica",
-    "etica"
+    "etica",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-portaria-ensp-fiocruz-69-ia",
@@ -501,7 +507,8 @@
     "integridade-cientifica",
     "pesquisa",
     "avaliacao",
-    "protecao-de-dados"
+    "protecao-de-dados",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-portaria-capes-494-ia-pos-graduacao",
@@ -588,7 +595,8 @@
     "governanca",
     "etica",
     "protecao-de-dados",
-    "integridade-academica"
+    "integridade-academica",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-mec-referencial-ia-educacao",
@@ -632,7 +640,8 @@
     "pesquisa",
     "ia-generativa",
     "etica-na-pesquisa",
-    "avaliacao"
+    "avaliacao",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-portaria-cnpq-3004-ia-pesquisa",
@@ -756,7 +765,8 @@
     "formacao-docente",
     "curriculo",
     "protecao-de-dados",
-    "gestao"
+    "gestao",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-mec-ia-na-educacao-basica",
@@ -846,7 +856,8 @@
     "letramento-ia",
     "avaliacao",
     "etica",
-    "protecao-de-dados"
+    "protecao-de-dados",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-mec-referencial-ia-educacao",
@@ -893,7 +904,8 @@
     "pesquisa",
     "integridade-academica",
     "educacao-digital",
-    "protecao-de-dados"
+    "protecao-de-dados",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-portaria-ensp-fiocruz-69-ia",
@@ -936,7 +948,8 @@
     "editoracao-cientifica",
     "ciencia-aberta",
     "integridade-cientifica",
-    "pesquisa"
+    "pesquisa",
+    "declaracao-ia"
    ],
    "relacionados": [],
    "fonte": "https://omp-editora.prd.ibict.br/index.php/edibict/catalog/download/385/550/2874?inline=1",
@@ -1016,7 +1029,8 @@
     "ia-generativa",
     "integridade-academica",
     "avaliacao",
-    "pesquisa"
+    "pesquisa",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2025-resolucao-unesp-13-utilizacao-ia",
@@ -1255,7 +1269,8 @@
     "integridade-academica",
     "integridade-cientifica",
     "pesquisa",
-    "avaliacao"
+    "avaliacao",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-portaria-capes-494-ia-pos-graduacao",
@@ -1537,7 +1552,8 @@
     "integridade-cientifica",
     "ia-generativa",
     "pesquisa",
-    "etica-na-pesquisa"
+    "etica-na-pesquisa",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-portaria-capes-494-ia-pos-graduacao",
@@ -1627,7 +1643,8 @@
     "etica",
     "governanca",
     "protecao-de-dados",
-    "integridade-academica"
+    "integridade-academica",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2024-pbia-plano-brasileiro-ia",
@@ -1875,7 +1892,8 @@
     "orientacao",
     "letramento-ia",
     "integridade-academica",
-    "etica"
+    "etica",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2025-uff-plano-trabalho-gt-ia",
@@ -1999,7 +2017,8 @@
    "temas": [
     "ia-generativa",
     "avaliacao",
-    "integridade-academica"
+    "integridade-academica",
+    "declaracao-ia"
    ],
    "relacionados": [],
    "fonte": "https://faculdadebaianadedireito.com.br/",
@@ -2153,7 +2172,8 @@
     "ia-generativa",
     "integridade-academica",
     "avaliacao",
-    "etica"
+    "etica",
+    "declaracao-ia"
    ],
    "relacionados": [
     "2026-resolucao-cne-cp-1-diretrizes-ia",
@@ -2513,7 +2533,8 @@
     "ia-generativa",
     "pesquisa",
     "etica",
-    "integridade-cientifica"
+    "integridade-cientifica",
+    "declaracao-ia"
    ],
    "relacionados": [],
    "fonte": "https://www.ufrgs.br/bibliotecacentral/diretrizes-para-o-uso-etico-e-responsavel-da-inteligencia-artificial-generativa-um-guia-pratico-para-pesquisadores/",

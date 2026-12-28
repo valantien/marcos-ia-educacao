@@ -4,7 +4,7 @@ modelo: 2
 esfera: entidade
 jurisdicao: "BR"
 emissor: pucpr
-temas: [diretrizes, ia-generativa, integridade-academica, avaliacao, etica]
+temas: [diretrizes, ia-generativa, integridade-academica, avaliacao, etica, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Número, data de aprovação (21/08/2024), órgão (CONSUN / OIAES-PUCPR) e diretrizes principais conferidos em buscas sobre o portal da PUCPR e no registro de triagem; link direto do PDF registrado em 22/12/2026; falta conferir a ementa literal e os artigos no PDF e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-27
 ---
 # Resolução CONSUN nº 274/2024 (PUCPR) — Diretrizes para uso da Inteligência Artificial na PUCPR
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-22
 | **Natureza** | Vinculante (no âmbito da PUCPR) |
 | **Situação** | Em vigor desde o 2º semestre de 2024 |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #diretrizes #ia-generativa #integridade-academica #avaliacao #etica |
+| **Palavras-chave** | #diretrizes #ia-generativa #integridade-academica #avaliacao #etica #declaracao-ia |
 | **Link** | [PDF oficial (PUCPR)](https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf) |
 
 > [!NOTE]

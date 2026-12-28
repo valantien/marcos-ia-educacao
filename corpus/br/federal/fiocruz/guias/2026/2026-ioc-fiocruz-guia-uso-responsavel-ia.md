@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: fiocruz
-temas: [ia-generativa, orientacao, pesquisa, integridade-cientifica, etica]
+temas: [ia-generativa, orientacao, pesquisa, integridade-cientifica, etica, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, órgão e existência de versão de setembro/2026 conferidos no registro de triagem; link direto do PDF no site do IOC registrado em 22/12/2026; falta confirmar se é a versão aprovada, extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-27
 ---
 # Guia para o uso responsável da IA nas atividades de ensino, pesquisa e extensão do Instituto Oswaldo Cruz (IOC/Fiocruz)
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-22
 | **Natureza** | Orientador (no âmbito do IOC/Fiocruz) |
 | **Situação** | Publicado/em validação em setembro de 2026 (conferir versão final aprovada) |
 | **Nível de ensino** | Pós-graduação e pesquisa |
-| **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-cientifica #etica |
+| **Palavras-chave** | #ia-generativa #orientacao #pesquisa #integridade-cientifica #etica #declaracao-ia |
 | **Link** | [PDF oficial (IOC/Fiocruz)](https://www.ioc.fiocruz.br/sites/default/files/drvs24.09.2026._guia_usoia_ioc_ctc-ia11.09.2026_norma_21.09.2026.pdf) |
 
 > [!NOTE]

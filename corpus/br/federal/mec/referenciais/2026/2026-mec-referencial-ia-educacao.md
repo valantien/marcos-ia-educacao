@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: mec
-temas: [referencial, etica, governanca, formacao-docente, curriculo, protecao-de-dados, gestao]
+temas: [referencial, etica, governanca, formacao-docente, curriculo, protecao-de-dados, gestao, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [todos]
@@ -29,7 +29,7 @@ verificacao: parcial
 verificacao_nota: "Título, órgão, edição (Brasília, fev. 2026), número de páginas e trechos literais conferidos no PDF (cópia local); falta abrir o link oficial do MEC e confirmar a data de lançamento."
 conferido_em: ""
 registrado_em: 2026-11-05
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Referencial para Desenvolvimento e Uso Responsáveis de IA na Educação (MEC, 2026)
 
@@ -47,7 +47,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Orientador (não vinculante) |
 | **Situação** | Em vigor |
 | **Nível de ensino** | Todos, da creche à pós-graduação |
-| **Palavras-chave** | #referencial #etica #governanca #formacao-docente #curriculo #protecao-de-dados #gestao |
+| **Palavras-chave** | #referencial #etica #governanca #formacao-docente #curriculo #protecao-de-dados #gestao #declaracao-ia |
 | **Link** | [gov.br/mec: Referencial de IA na Educação](https://www.gov.br/mec/pt-br/referencial-de-ia-na-educacao/referencial-ia-na-educacao) |
 
 > [!NOTE]

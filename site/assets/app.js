@@ -23,6 +23,7 @@ const store = {
 };
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const isMobile = () => innerWidth <= 760;
+const fogNome = { near: 1, far: 2 }; // distância em que os nomes do mapa se apagam
 
 // ------------------------------------------------------------------ palette
 const root = getComputedStyle(document.documentElement);
@@ -71,6 +72,7 @@ const dotOf = n => COLOR[n.group] || COLOR.root;
 const cssDot = n => `var(--c-${COLOR[n.group] ? n.group : 'root'})`;
 
 const layerOn = Object.assign(Object.fromEntries(LAYERS.map(l => [l.key, !l.off])), store.get('camadas', {}));
+for (const l of LAYERS) if (l.key !== 'tag') layerOn[l.key] = true; // só as palavras-chave ligam e desligam (decisão 238)
 // uma palavra-chave desligada aparece sozinha enquanto está aberta ou sob o mouse
 const visible = n => n.group === 'root' || !!layerOn[n.group] || (n.type === 'tag' && (n === S.sel || n === S.preview));
 const BAN = '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>';
@@ -130,8 +132,12 @@ const home = byId.get('root');
 {
   // nuvem redonda: cada nó repousa num lugar fixo; quem tem mais ligações fica mais perto do centro
   const RN = 250, livres = nodes.filter(n => n !== home);
-  const ordem = [...livres].sort((a, b) => nbr.get(b.id).size - nbr.get(a.id).size);
-  ordem.forEach((n, i) => { n._alvo = RN * (.36 + .64 * Math.cbrt((i + 1) / ordem.length)); });
+  // primeiro o que aparece ao abrir; as palavras-chave, desligadas, entram depois nos vãos e não deixam buraco no mapa (decisão 247)
+  const fora = n => n.group === 'tag', docs = livres.filter(n => !fora(n)), tags = livres.filter(fora);
+  for (const grupo of [docs, tags]) {
+    const ordem = [...grupo].sort((a, b) => nbr.get(b.id).size - nbr.get(a.id).size);
+    ordem.forEach((n, i) => { n._alvo = RN * (.36 + .64 * Math.cbrt((i + 1) / ordem.length)); });
+  }
   let semente = 7; const rnd = () => (semente = (semente * 16807) % 2147483647) / 2147483647 - .5;
   for (const n of livres) {
     const a = ANCHOR[n.group] || [0, 0, 0];
@@ -139,21 +145,23 @@ const home = byId.get('root');
     [n.x, n.y, n.z] = v.map(c => c / m * n._alvo);
     if (n.type === 'esfera') [n.x, n.y, n.z] = a.map(c => c * (LUGAR5[n.group] || [215])[0]);
   }
-  for (let k = 0; k < 160; k++) {
-    for (const n of livres) {
+  const espalha = (grupo, outros, alcance) => { for (let k = 0; k < 160; k++) {
+    for (const n of grupo) {
       if (n.type === 'esfera') continue;
       let x = 0, y = 0, z = 0;
-      for (const o of livres) {
+      for (const o of outros) {
         if (o === n) continue;
         const dx = n.x - o.x, dy = n.y - o.y, dz = n.z - o.z, q = dx * dx + dy * dy + dz * dz + 40;
-        if (q < 16000) { const f = 420 / q / Math.sqrt(q) * (o.type === 'esfera' ? 70 : 16); x += dx * f; y += dy * f; z += dz * f; }
+        if (q < alcance) { const f = 420 / q / Math.sqrt(q) * (o.type === 'esfera' ? 70 : 16); x += dx * f; y += dy * f; z += dz * f; }
       }
       const pas = Math.min(1, 7 / (Math.hypot(x, y, z) || 1));
       n.x += x * pas; n.y += y * pas; n.z += z * pas;
       const m = Math.hypot(n.x, n.y, n.z) || 1, e = 1 + (n._alvo / m - 1) * .35;
       n.x *= e; n.y *= e; n.z *= e;
     }
-  }
+  } };
+  espalha(docs, docs, 40000);
+  espalha(tags, livres, 16000);
   for (const n of livres) { n.fx = n.x; n.fy = n.y; n.fz = n.z; n._base = [n.x, n.y, n.z]; n._d = [0, 0, 0]; }
 }
 home.fx = 0; home.fy = 0; home.fz = 0;
@@ -522,9 +530,9 @@ function focusSetOf(n) {
   for (const id of nbr.get(n.id)) if (visible(byId.get(id))) s.add(id);
   return s;
 }
-// seletor de esferas da home (decisão 226): acende uma esfera e apaga o resto do mapa
+// esfera escolhida na legenda (decisões 226 e 238): acende uma esfera e apaga o resto do mapa; palavras-chave ligadas a ela também acendem
 let esferaSel = null;
-const naEsfera = n => !esferaSel || n.group === esferaSel;
+const naEsfera = n => !esferaSel || n.group === esferaSel || (n.type === 'tag' && [...nbr.get(n.id)].some(id => byId.get(id).group === esferaSel));
 function retarget() {
   const now = performance.now() - S.t0;
   const F = S.focus, P = S.preview && S.preview !== S.sel ? S.preview : null;
@@ -624,7 +632,7 @@ scene.onBeforeRender = () => {
     const n = el._n;
     const p = project(n);
     const d = cam.distanceTo(V.set(n.x, n.y, n.z));
-    const depth = clamp(1 - (d - scene.fog.near) / (scene.fog.far - scene.fog.near), .12, 1);
+    const depth = clamp(1 - (d - fogNome.near) / (fogNome.far - fogNome.near), .12, 1);
     let o = n._o * (p.front ? 1 : 0) * (n === S.sel || n === S.preview || n.type === 'esfera' ? 1 : depth) * (S.preview && n._o < .6 ? .55 : 1);
     if (S.focus && !S.focus.has(n.id) && n !== S.preview) o = 0;
     if (!S.focus && esferaSel && n._o < .2) o = 0; // fora da esfera escolhida, sem nome
@@ -844,7 +852,9 @@ function frame(now) {
   if (particles.length) updateParticles(now);
   updateRipples(now);
   const dist = camera.position.distanceTo(controls.target);
-  scene.fog.near = Math.max(dist * .5, dist - 230); scene.fog.far = dist + (S.focus ? 420 : 340);
+  fogNome.near = Math.max(dist * .5, dist - 230); fogNome.far = dist + (S.focus ? 420 : 340);
+  // no creme, a névoa apagava as bolinhas do fundo: no modo claro ela começa mais longe (decisão 246); os nomes seguem a de antes
+  scene.fog.near = LIGHT() ? dist - 40 : fogNome.near; scene.fog.far = LIGHT() ? dist + 900 : fogNome.far;
   const to = targetOffset(); view.tx = to.x; view.ty = to.y;
   applyView(false);
 }
@@ -1184,59 +1194,65 @@ $('#r-graph').onclick = () => go(S.sel ? S.sel.id : 'root');
 // três caminhos da página inicial (proposta C, maintainer, 17/11/2026): "Explorar" em destaque, os outros dois menores, lado a lado
 const VIA_ICON = {
   busca: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
-  selo: '<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/>',
+  declara: '<path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z"/><path d="M14.487 7.858A1 1 0 0 1 14 7V2"/><path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516"/><path d="M8 18h1"/>',
   bot: '<path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/>',
   seta: '<path d="m9 18 6-6-6-6"/>',
 };
 const viaSvg = k => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${VIA_ICON[k]}</svg>`;
 const PATHS = [
   ['busca', 'Explorar os marcos', 'A lista completa, com busca e filtros por esfera, natureza e selo.', 'acervo.html'],
-  ['selo', 'Curadoria', 'Quem escolhe, quem confere e o que significa cada selo.', '#/read/doc:curadoria'],
-  ['bot', 'Use com sua IA', 'Entregue o acervo ao seu assistente, com prompts de exemplo.', '#/read/doc:usar-com-ia'],
+  ['declara', 'Declaração de IA', 'Monte a declaração de uso de IA do seu trabalho.', 'gerador/index.html'],
+  ['bot', 'Acervo na sua IA', 'Entregue o acervo ao seu assistente, com prompts de exemplo.', '#/read/doc:usar-com-ia'],
 ];
 $('#paths').innerHTML = PATHS.map(([ic, label, p, href], n) =>
   `<a class="via${n === 0 ? ' via-main' : ''}" href="${href}"><span class="via-ic">${viaSvg(ic)}</span>` +
   `<span class="via-tx"><b>${label}</b><span class="via-d">${p}</span></span>${n === 0 ? `<span class="via-seta">${viaSvg('seta')}</span>` : ''}</a>`).join('');
 const st = G.stats;
-// números da home medem o mapa como ele abre: marcos, emissores e conexões, sem palavras-chave (decisão 227); dica ao passar o mouse
+// números da home medem o mapa como ele abre: marcos, referências, emissores e conexões, sem palavras-chave (decisões 227 e 240); dica ao passar o mouse
 const fios = VL.filter(l => l._S.group !== 'tag' && l._T.group !== 'tag').length;
-$('#stats').innerHTML = [[st.marcos, 'marcos', 'Documentos oficiais no acervo'],
-  [st.emissores, 'emissores', 'Instituições que publicaram os marcos'],
+$('#stats').innerHTML = [[st.marcos, 'marcos', 'Documentos que regulam ou orientam o uso da IA'],
+  [st.referencias, 'referências', 'Documentos que ajudam a entender os marcos'],
+  [st.emissores, 'emissores', 'Instituições que publicaram os documentos'],
   [fios, 'conexões', 'Ligações desenhadas no mapa']]
   .map(([b, s, d]) => `<div class="stat" tabindex="0" data-dica="${d}" aria-label="${b} ${s}. ${d}"><b>${b}</b><span>${s}</span></div>`).join('');
 
 // ------------------------------------------------------------------ layers
-const esfBox = $('#esferas');
-function pintaEsferas() { esfBox.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.esf === esferaSel)); }
+// legenda (decisão 238): clicar numa esfera acende só ela; clicar de novo ou Esc volta ao mapa inteiro. "Palavras-chave" liga e desliga
+const layersBox = $('#layers'), dock = $('.dock');
+function pintaEsferas() {
+  layersBox.classList.toggle('tem-esfera', !!esferaSel);
+  dock.classList.toggle('tem-esfera', !!esferaSel);
+  dock.style.setProperty('--dot', esferaSel ? `var(--c-${esferaSel})` : '');
+  layersBox.querySelectorAll('.lyr.esf').forEach(b => b.setAttribute('aria-pressed', b.dataset.layer === esferaSel));
+}
 function escolheEsfera(k) {
   esferaSel = k && k !== esferaSel ? k : null;
-  if (esferaSel && !layerOn[esferaSel]) { layerOn[esferaSel] = true; store.set('camadas', layerOn); renderLayers(); }
+  setPreview(null, 'list');
   pintaEsferas(); retarget(); refreshLabels();
+  if (esferaSel && S.mode === 'focus') go('root'); // com um documento aberto, volta ao mapa para mostrar a esfera
 }
-esfBox.innerHTML = LAYERS.filter(l => l.key !== 'tag').map(l =>
-  `<button data-esf="${l.key}" style="--dot:var(--c-${l.key})"><i></i>${l.label}</button>`).join('');
-esfBox.addEventListener('click', e => { const b = e.target.closest('button'); if (b) escolheEsfera(b.dataset.esf); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && esferaSel && S.mode === 'overview') escolheEsfera(null); });
-pintaEsferas();
-const layersBox = $('#layers');
 function renderLayers() {
   layersBox.innerHTML = LAYERS.map(L => {
     const c = nodes.filter(n => n.group === L.key && (n.type === 'marco' || n.type === 'tag' || n.type === 'doc')).length;
-    return `<button class="lyr" data-layer="${L.key}" aria-pressed="${!!layerOn[L.key]}" style="--dot:var(--c-${L.key})" title="Mostrar ou esconder: ${L.label}"><span class="d"></span>${L.label}<span class="n">${c}</span></button>`;
+    const esf = L.key !== 'tag';
+    return `<button class="lyr${esf ? ' esf' : ''}" data-layer="${L.key}" aria-pressed="${esf ? L.key === esferaSel : !!layerOn[L.key]}" style="--dot:var(--c-${L.key})" title="${esf ? 'Mostrar só' : 'Mostrar ou esconder'}: ${L.label}"><span class="d"></span>${L.label}<span class="n">${c}</span></button>`;
   }).join('');
 }
 renderLayers();
+pintaEsferas();
 layersBox.addEventListener('click', e => {
   const b = e.target.closest('[data-layer]'); if (!b) return;
   const k = b.dataset.layer;
+  if (k !== 'tag') return escolheEsfera(k);
   layerOn[k] = !layerOn[k];
-  if (S.sel && S.sel.type !== 'tag' && !visible(S.sel)) { layerOn[k] = true; return; }
   store.set('camadas', layerOn);
   renderLayers();
   if (S.sel) { S.focus = focusSetOf(S.sel); buildHL(VL.filter(l => (l._S === S.sel || l._T === S.sel) && visible(l._S) && visible(l._T))); if (S.mode === 'focus') renderInfo(S.sel); }
   retarget(); refreshLabels();
 });
 layersBox.addEventListener('mouseover', e => {
+  if (esferaSel) return; // com uma esfera escolhida, passar o mouse não muda o mapa
   const b = e.target.closest('[data-layer]'); if (b) setPreview(byId.get({ tag: 'col:tag' }[b.dataset.layer] || 'esf:' + b.dataset.layer), 'list');
 });
 layersBox.addEventListener('mouseout', () => setPreview(null, 'list'));

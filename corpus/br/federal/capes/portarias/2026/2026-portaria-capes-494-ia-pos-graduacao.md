@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: capes
-temas: [diretrizes, pesquisa, integridade-cientifica, avaliacao, ia-generativa, protecao-de-dados]
+temas: [diretrizes, pesquisa, integridade-cientifica, avaliacao, ia-generativa, protecao-de-dados, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [pos-graduacao, superior]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Número, data, ementa e trechos literais conferidos na cópia local extraída do MEC Normas; falta abrir o link oficial e conferir a página do DOU e os dados por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Portaria CAPES nº 494/2026 — Diretrizes para o uso de IA na pós-graduação stricto sensu
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Vinculante |
 | **Situação** | Em vigor desde 14/12/2026 (prazo de 180 dias para adequação dos PPGs ao Capítulo II) |
 | **Nível de ensino** | Pós-graduação e ensino superior |
-| **Palavras-chave** | #diretrizes #pesquisa #integridade-cientifica #avaliacao #ia-generativa #protecao-de-dados |
+| **Palavras-chave** | #diretrizes #pesquisa #integridade-cientifica #avaliacao #ia-generativa #protecao-de-dados #declaracao-ia |
 | **Link** | [MEC Normas](https://mecnormas.mec.gov.br/pesquisa/detalhar/16577) |
 
 > [!NOTE]

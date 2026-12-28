@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: cne
-temas: [diretrizes, formacao-docente, etica, avaliacao, risco]
+temas: [diretrizes, formacao-docente, etica, avaliacao, risco, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [todos]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Número, data, ementa, publicação no DOU e trechos literais conferidos no PDF do DOU e no texto do MEC Normas (cópias locais); falta abrir o link oficial e a conferência por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-20
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Resolução CNE/CP nº 1/2026 — Diretrizes para a Utilização da IA na Educação Brasileira
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Vinculante |
 | **Situação** | Em vigor desde 12/11/2026 (DOU, Seção 1, Edição Extra nº 213-B) |
 | **Nível de ensino** | Todos |
-| **Palavras-chave** | #diretrizes #formacao-docente #etica #avaliacao #risco |
+| **Palavras-chave** | #diretrizes #formacao-docente #etica #avaliacao #risco #declaracao-ia |
 | **Link** | [MEC Normas](https://mecnormas.mec.gov.br/pesquisa/detalhar/15979) |
 
 > [!NOTE]

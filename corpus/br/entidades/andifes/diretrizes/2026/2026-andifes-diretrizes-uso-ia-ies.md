@@ -4,7 +4,7 @@ modelo: 2
 esfera: entidade
 jurisdicao: "BR"
 emissor: andifes
-temas: [diretrizes, orientacao, governanca, etica, protecao-de-dados, integridade-academica]
+temas: [diretrizes, orientacao, governanca, etica, protecao-de-dados, integridade-academica, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Título, órgão, contexto (GT Andifes em articulação com o MEC) e eixos principais conferidos na triagem e em buscas sobre o portal da Andifes e das IFES; o link leva ao portal da Andifes, falta localizar o link direto do PDF, conferir a data exata de publicação, extrair trechos literais e validar por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Diretrizes para o uso de Inteligência Artificial nas Instituições de Ensino Superior do Brasil (Andifes)
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Orientador |
 | **Situação** | Divulgado (base para políticas internas das universidades federais e subsídio ao Referencial do MEC) |
 | **Nível de ensino** | Ensino superior e pós-graduação |
-| **Palavras-chave** | #diretrizes #orientacao #governanca #etica #protecao-de-dados #integridade-academica |
+| **Palavras-chave** | #diretrizes #orientacao #governanca #etica #protecao-de-dados #integridade-academica #declaracao-ia |
 | **Link** | [portal Andifes](https://www.andifes.org.br/) |
 
 > [!NOTE]

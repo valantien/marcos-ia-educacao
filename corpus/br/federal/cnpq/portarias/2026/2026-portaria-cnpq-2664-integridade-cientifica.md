@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: cnpq
-temas: [integridade-cientifica, pesquisa, ia-generativa, etica-na-pesquisa, avaliacao]
+temas: [integridade-cientifica, pesquisa, ia-generativa, etica-na-pesquisa, avaliacao, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [pos-graduacao, superior]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Número, data, publicação no DOU (11/03/2026, Seção 1, p. 4), ementa e trechos literais conferidos na cópia local extraída do portal do CNPq; falta abrir o link oficial do DOU e a conferência por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Portaria CNPq nº 2.664/2026 — Política de Integridade na Atividade Científica do CNPq
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-21
 | **Natureza** | Vinculante |
 | **Situação** | Em vigor (DOU de 11/03/2026, Seção 1, p. 4; vigência 7 dias úteis após publicação) |
 | **Nível de ensino** | Pós-graduação e ensino superior |
-| **Palavras-chave** | #integridade-cientifica #pesquisa #ia-generativa #etica-na-pesquisa #avaliacao |
+| **Palavras-chave** | #integridade-cientifica #pesquisa #ia-generativa #etica-na-pesquisa #avaliacao #declaracao-ia |
 | **Link** | [DOU (Imprensa Nacional)](https://in.gov.br/web/dou/-/portaria-cnpq-n-2.664-de-6-de-marco-de-2026-691779232) |
 
 > [!NOTE]

@@ -4,7 +4,7 @@ modelo: 2
 esfera: entidade
 jurisdicao: "BR"
 emissor: fbd
-temas: [ia-generativa, avaliacao, integridade-academica]
+temas: [ia-generativa, avaliacao, integridade-academica, declaracao-ia]
 correlato: nao
 referencia: sim
 niveis: [superior, pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Objeto e data conferidos na cópia local; o link leva ao site da faculdade, falta achar o link direto."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-21
+atualizado_em: 2026-12-27
 ---
 # Regulamento para o uso de IA generativa na Faculdade Baiana de Direito em provas, avaliações e trabalhos de conclusão de curso
 

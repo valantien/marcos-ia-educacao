@@ -61,7 +61,7 @@ TAGS = {
     "editoracao-cientifica": "editoração científica", "integridade-cientifica": "integridade científica",
     "integridade-academica": "integridade acadêmica", "saude": "saúde",
     "desinformacao": "desinformação", "inclusao": "inclusão", "educacao-profissional": "educação profissional",
-    "ciencia-aberta": "ciência aberta",
+    "ciencia-aberta": "ciência aberta", "declaracao-ia": "declaração de IA",
 }
 SELO = SELO_DO_SITE
 
@@ -69,7 +69,7 @@ SELO = SELO_DO_SITE
 PAGINAS = [
     ("sobre", "Sobre o acervo", "site/pages/sobre.md", "O que é, para quem serve e quem faz este acervo."),
     ("curadoria", "Curadoria", "site/pages/curadoria.md", "O que entra, o que fica fora e o que significa cada selo."),
-    ("usar-com-ia", "Use com sua IA", "site/pages/usar-com-ia.md", "Como entregar o acervo ao seu assistente de IA, com prompts de exemplo."),
+    ("usar-com-ia", "Acervo na sua IA", "site/pages/usar-com-ia.md", "Como entregar o acervo ao seu assistente de IA, com prompts de exemplo."),
     ("glossario", "Glossário", "site/pages/glossario.md", "Os termos do site explicados em linguagem simples."),
     ("como-contribuir", "Como contribuir", "site/pages/como-contribuir.md", "Como sugerir, conferir ou fichar um documento."),
     ("quem-faz", "Quem faz", "site/pages/quem-faz.md", "Os professores do GT que fazem a curadoria."),
@@ -365,11 +365,14 @@ EXPLICA = {
     "assets": "visual do site, imagens e capas", "covers": "capas dos documentos", "logos": "logotipos", "photos": "fotos",
     "scripts": "programas que geram o índice, as pendências, os dados e o site",
     "site": "este site", "indice.py": "gera índice, pendências e dados", "site.py": "gera os dados do site", "selos.py": "os selos de verificação, num lugar só (lido pelos dois scripts)",
-    "pages": "textos das páginas do site (Sobre, Curadoria, Use com sua IA, Glossário, Como contribuir, Quem faz e o texto da Estrutura de pastas)",
+    "pages": "textos das páginas do site (Sobre, Curadoria, Acervo na sua IA, Glossário, Como contribuir, Quem faz e o texto da Estrutura de pastas)",
     "vendor": "bibliotecas de terceiros usadas pelo mapa 3D e as fontes, com suas licenças",
     "LICENSE": "licença MIT do código do site", "index.html": "o mapa (página inicial)",
     "acervo.html": "a lista do acervo", "estrutura.html": "esta página", "llms.txt": "bilhete para robôs de IA",
     "fontes.css": "fontes embutidas", "dados.js": "dados do site (gerado)",
+    "gerador": "gerador de declaração de uso de IA (subprojeto, com licença própria)",
+    "site/gerador/index.html": "a página do gerador", "site/gerador/LICENSE.md": "crédito ao autor do original, licenças e o que mudou",
+    "gerador.js": "listas, frases e montagem da declaração", "gerador.css": "visual do gerador",
     "transicoes.css": "animações de abrir, fechar e passar o mouse (da biblioteca transitions.dev)",
 }
 
@@ -377,7 +380,7 @@ EXPLICA = {
 def montar_arvore():
     def no(caminho, nome, prof):
         rel = os.path.relpath(caminho, RAIZ)
-        item = {"n": nome, "d": EXPLICA.get(nome, "")}
+        item = {"n": nome, "d": EXPLICA.get(rel, EXPLICA.get(nome, ""))}
         if os.path.isdir(caminho):
             if prof >= 6 or nome in ("vendor", "assets") and rel.startswith("site"):
                 item["c"] = []

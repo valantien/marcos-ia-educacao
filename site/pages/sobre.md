@@ -46,7 +46,7 @@ Professores selecionam, leem, resumem e conferem cada documento. Ferramentas aut
 ## Três formas de usar o mesmo conteúdo
 
 1. **Neste site**, explorando o mapa ou buscando na lista do Acervo.
-2. **Com um assistente de IA**, baixando o arquivo único ou apontando o repositório para o seu agente. Veja [Use com sua IA](usar-com-ia.md).
+2. **Com um assistente de IA**, baixando o arquivo único ou apontando o repositório para o seu agente. Veja [Acervo na sua IA](usar-com-ia.md).
 3. **No repositório do GitHub**, onde cada ficha é um arquivo de texto com o histórico de todas as mudanças.
 
 ## Ciência aberta e evolução do acervo

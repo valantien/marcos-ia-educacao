@@ -4,7 +4,7 @@ modelo: 2
 esfera: federal
 jurisdicao: "BR"
 emissor: fiocruz
-temas: [ia-generativa, integridade-academica, integridade-cientifica, pesquisa, avaliacao, protecao-de-dados]
+temas: [ia-generativa, integridade-academica, integridade-cientifica, pesquisa, avaliacao, protecao-de-dados, declaracao-ia]
 correlato: nao
 referencia: nao
 niveis: [pos-graduacao]
@@ -29,7 +29,7 @@ verificacao: rascunho
 verificacao_nota: "Número, data, artigos, anexos e trechos literais conferidos na cópia local do PDF assinado eletronicamente (SEI nº 6277864); link direto do PDF registrado em 22/12/2026; falta conferir por dois curadores."
 conferido_em: ""
 registrado_em: 2026-12-21
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-27
 ---
 # Portaria ENSP/Fiocruz nº 69/2026 — Uso de IA e integridade acadêmica na ENSP
 
@@ -45,7 +45,7 @@ atualizado_em: 2026-12-22
 | **Natureza** | Vinculante (no âmbito da ENSP/Fiocruz) |
 | **Situação** | Em vigor (efeitos 60 dias após publicação, art. 18) |
 | **Nível de ensino** | Pós-graduação (stricto sensu, lato sensu e qualificação profissional) |
-| **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao #protecao-de-dados |
+| **Palavras-chave** | #ia-generativa #integridade-academica #integridade-cientifica #pesquisa #avaliacao #protecao-de-dados #declaracao-ia |
 | **Link** | [PDF oficial (Informe ENSP)](https://informe.ensp.fiocruz.br/assets/anexos/5ed838d9f860fa3f9f09e181d68d5069.PDF) |
 
 > [!NOTE]
