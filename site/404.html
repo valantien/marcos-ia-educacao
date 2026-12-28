@@ -17,7 +17,8 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
 <script>
 /* endereço errado com pastas a mais (ex.: /marcos-ia-educacao/pasta/errado): indica a pasta certa do site
    para o visual e os links. Só age no site publicado; no computador nada muda (auditoria 22/12/2026) */
-(function(){var B='/marcos-ia-educacao/';if(location.protocol==='file:'||location.pathname.indexOf(B)!==0)return;
+(function(){var B='/marcos-ia-educacao/';if(location.protocol==='file:')return;
+if(location.pathname.indexOf(B)!==0){if(!/\.ia\.br$/.test(location.hostname))return;B='/'} /* domínio próprio: o site fica na raiz */
 var b=document.createElement('base');b.href=B;document.head.appendChild(b);
 document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('a.pular');if(a)a.href=location.pathname+location.search+'#conteudo'})})();
 </script>
