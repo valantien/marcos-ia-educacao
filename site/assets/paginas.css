@@ -365,3 +365,22 @@ main:has(>.indice)>.lede{font-size:18px;line-height:1.55;margin-bottom:12px}
 
 /* modo claro (decisão 217): as cores vivas do mapa são claras demais para texto; os nomes de arquivo usam a versão escura delas */
 html[data-theme="light"] .tree{--c-est:#045B70;--c-int:#1A49C8;--c-mun:#5F32BE;--c-fed:#A8182F}
+
+/* Glossário (decisão 254): um termo por caixa, como nas ferramentas */
+.gl-busca{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:24px 0 8px}
+.gl-busca .search{flex:0 1 420px}
+.gl-busca output{font-size:14px;color:var(--soft)}
+.gl-sec{margin-top:32px}
+.gl-sec h2{font:700 24px/1.2 var(--serif);letter-spacing:-.02em;margin-bottom:16px}
+.gl-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.gl-verbete{background:var(--card);border:var(--edge);border-radius:var(--r-card);padding:22px 24px;scroll-margin-top:84px;overflow-wrap:break-word}
+.gl-verbete:target{border:2px solid var(--accent);padding:21px 23px}
+.gl-verbete dt{font:700 18px/1.3 var(--serif);letter-spacing:-.01em;margin-bottom:8px}
+.gl-verbete .num{color:var(--accent);font-variant-numeric:tabular-nums}
+.gl-verbete dd{font-size:16px;line-height:1.6;color:var(--soft)}
+.gl-verbete dd em{color:var(--ink);font-style:normal;font-weight:500}
+.gl-verbete dd em:has(a){display:block;margin-top:10px;color:var(--soft);font-weight:400;font-size:14px} /* nota com a fonte */
+.gl-verbete a{color:var(--accent)}
+.gl-verbete code{font-family:var(--mono);font-size:.92em}
+.gl-sec[hidden],.gl-verbete[hidden]{display:none}
+@media (max-width:760px){.gl-grade{grid-template-columns:1fr;gap:12px}.gl-verbete{padding:18px 16px}.gl-verbete:target{padding:17px 15px}.gl-busca .search{flex:1 1 100%}}

@@ -77,7 +77,9 @@ PAGINAS = [
 DOC_DE_ARQUIVO = {os.path.normpath(src): pid for pid, _, src, _ in PAGINAS}
 # estrutura.md não é página do leitor: o texto aparece na página Estrutura de pastas, abaixo da árvore (decisão 136)
 ESTRUTURA_MD = "site/pages/estrutura.md"
-NO_SITE = ("data/", "llms.txt", "acervo.html", "estrutura.html", "index.html")
+# páginas de PAGINAS que não abrem no leitor: têm HTML próprio (decisão 254)
+PAGINA_PROPRIA = {"glossario": "glossario.html"}
+NO_SITE = ("data/", "llms.txt", "acervo.html", "estrutura.html", "glossario.html", "index.html")
 
 
 def slug(v, sep="-"):
@@ -144,7 +146,8 @@ def link_local(href, base_dir, ids_marcos):
     alvo = os.path.normpath(os.path.join(base_dir, href.split("#")[0]))
     nome = os.path.basename(alvo)
     if alvo in DOC_DE_ARQUIVO:
-        return f"#/read/doc:{DOC_DE_ARQUIVO[alvo]}"
+        pid = DOC_DE_ARQUIVO[alvo]
+        return PAGINA_PROPRIA.get(pid, f"#/read/doc:{pid}")
     if alvo == os.path.normpath(ESTRUTURA_MD):
         return "estrutura.html"
     if nome[:-3] in ids_marcos:
@@ -300,7 +303,8 @@ def main():
         for alvo in sorted(set(re.findall(r'href="#/read/([^"]+)"', html))):  # ordem fixa: dados.js igual a cada rodada (decisão 163)
             if alvo != nid and (alvo in ids or alvo.startswith("doc:")):
                 E(nid, alvo, "link")
-        flat.append(nid)
+        if pid not in PAGINA_PROPRIA:  # "anterior" e "próximo" do leitor não passam por ela
+            flat.append(nid)
     validos = {n["id"] for n in nodes}
     edges = [e for e in edges if e["s"] in validos and e["t"] in validos]
 
@@ -341,7 +345,7 @@ def main():
         f.write("window.MIE_ESTRUTURA=" + json.dumps(regras_estrutura(ids), ensure_ascii=False, separators=(",", ":")) + ";\n")
     # rodapé: a data também fica escrita no HTML, porque as ferramentas não carregam dados.js (decisão 250)
     data = "/".join(reversed(out["gerado_em"].split("-")))
-    for p in ("404.html", "acervo.html", "estrutura.html", "gerador/index.html", "autoavaliacao/index.html"):
+    for p in ("404.html", "acervo.html", "estrutura.html", "glossario.html", "gerador/index.html", "autoavaliacao/index.html"):
         alvo = os.path.join(SITE, *p.split("/"))
         if os.path.exists(alvo):
             with open(alvo, encoding="utf-8") as f:
@@ -379,7 +383,7 @@ EXPLICA = {
     "pages": "textos das páginas do site (Sobre, Curadoria, Acervo na sua IA, Glossário, Como contribuir, Quem faz e o texto da Estrutura de pastas)",
     "vendor": "bibliotecas de terceiros usadas pelo mapa 3D e as fontes, com suas licenças",
     "LICENSE": "licença MIT do código do site", "index.html": "o mapa (página inicial)",
-    "acervo.html": "a lista do acervo", "estrutura.html": "esta página", "llms.txt": "bilhete para robôs de IA",
+    "acervo.html": "a lista do acervo", "estrutura.html": "esta página", "glossario.html": "o glossário", "llms.txt": "bilhete para robôs de IA",
     "fontes.css": "fontes embutidas", "dados.js": "dados do site (gerado)",
     "gerador": "gerador de declaração de uso de IA (subprojeto, com licença própria)",
     "site/gerador/index.html": "a página do gerador", "site/gerador/LICENSE.md": "crédito ao autor do original, licenças e o que mudou",

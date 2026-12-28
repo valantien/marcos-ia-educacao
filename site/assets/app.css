@@ -496,15 +496,6 @@ body.m-read .links.open a{padding:10px 14px;white-space:nowrap}
 .prose blockquote{border-left-color:var(--accent)}
 .c-important{--cc:var(--accent)}
 
-/* glossário: verbetes em duas colunas (termo | definição), separados por fios finos */
-#r-body[data-doc="doc:glossario"] .lede{font-size:18px;line-height:1.55;color:var(--soft);max-width:60ch;margin-bottom:8px}
-#r-body[data-doc="doc:glossario"] h2{display:flex;align-items:center;gap:10px;font-size:12px;font-family:var(--mono);font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:44px 0 6px;padding-bottom:12px;border-bottom:2px solid var(--accent)}
-.gloss{margin:0 0 12px}
-.gloss .verbete{display:grid;grid-template-columns:minmax(150px,210px) 1fr;gap:6px 28px;padding:18px 0;border-bottom:1px solid var(--rule)}
-.gloss dt{font:700 16px/1.3 var(--serif);color:var(--ink);letter-spacing:-.01em}
-.gloss dd{margin:0;font-size:16px;line-height:1.6;color:var(--ink);max-width:62ch}
-.gloss dd em{color:var(--ink);font-style:italic;font-weight:500}
-@media (max-width:760px){.gloss .verbete{grid-template-columns:1fr;gap:4px}}
 
 /* janela de informações: acabamento (tipografia maior, números em destaque, botão cheio, lista arejada) */
 #info{padding:30px 30px 34px;background:rgba(var(--card-rgb),.97)}
@@ -908,7 +899,7 @@ a.ext::after,.prose a.ext::after{content:"";display:inline-block;width:.8em;heig
 }
 
 /* Páginas do projeto (decisão 212): abertura igual em todas e índice numerado nas longas */
-#r-body .lede,#r-body[data-doc="doc:glossario"] .lede{font-size:18px;line-height:1.55;color:var(--soft);max-width:60ch;margin-bottom:12px}
+#r-body .lede{font-size:18px;line-height:1.55;color:var(--soft);max-width:60ch;margin-bottom:12px}
 #r-body .lede strong{font-weight:inherit;color:inherit}
 .indice{margin:20px 0;padding:16px 0 12px;border-top:var(--edge);border-bottom:var(--edge)}
 .prose .indice+h2{margin-top:0;border-top:0}

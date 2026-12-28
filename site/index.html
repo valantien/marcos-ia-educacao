@@ -28,6 +28,12 @@ if(t==='dark'||t==='light'){R.dataset.theme=t;window.mieSaveTheme(t)}else{R.data
 new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)R.dataset.theme=w}).observe(R,{attributes:true,attributeFilter:['data-theme']});
 }catch(e){}})();
 </script>
+<script>
+/* o Glossário virou página própria (decisão 254): o endereço antigo, #/read/doc:glossario, leva para ela */
+(function(){function vai(e){if(!/^#\/read\/doc(:|%3A)glossario/i.test(location.hash))return;if(e)e.stopImmediatePropagation();
+location.replace('glossario.html'+(location.protocol==='file:'?'?tema='+(document.documentElement.dataset.theme||'dark'):''))}
+vai();addEventListener('hashchange',vai)})();
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23E8DFCE'/%3E%3Cg transform='translate%284 4%29' fill='none' stroke='%23FF6B4A' stroke-width='1.7' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M7.6 9.6 L16.4 9.6 L12 17.2 Z' fill='%23FF6B4A' fill-opacity='.35'/%3E%3Cpath d='M12 2 L20.66 7 L20.66 17 L12 22 L3.34 17 L3.34 7 Z'/%3E%3Cpath d='M12 2 L7.6 9.6 M12 2 L16.4 9.6 M20.66 7 L16.4 9.6 M20.66 17 L16.4 9.6 M20.66 17 L12 17.2 M12 22 L12 17.2 M3.34 17 L12 17.2 M3.34 17 L7.6 9.6 M3.34 7 L7.6 9.6'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/fontes.css">
 <link rel="stylesheet" href="assets/app.css">
@@ -60,7 +66,7 @@ new MutationObserver(function(){var w=window.mieTheme;if(w&&R.dataset.theme!==w)
     <a href="#/read/doc:usar-com-ia">Acervo na sua IA</a>
     <a href="gerador/index.html">Gerador de declaração</a>
     <a href="autoavaliacao/index.html">Autoavaliação para professores</a>
-    <a href="#/read/doc:glossario">Glossário</a>
+    <a href="glossario.html">Glossário</a>
     <span class="mg">Repositório</span>
     <a href="estrutura.html">Estrutura de pastas</a>
     <a href="https://github.com/valantien/marcos-ia-educacao" class="ext" rel="noopener">Código no GitHub</a>
@@ -218,7 +224,7 @@ new MutationObserver(function(){var o=h.classList.contains('open');if(o===was)re
 </script>
 <script>
 /* ao trocar de página, leva o tema que está na tela (claro/escuro) junto */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(index|acervo|estrutura|gerador\/index|autoavaliacao\/index)\.html/.test(h))return;
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(!/^(index|acervo|estrutura|glossario|gerador\/index|autoavaliacao\/index)\.html/.test(h))return;
 var d=document.documentElement.dataset.theme||'dark';
 if(window.mieSaveTheme)window.mieSaveTheme(d);else{try{localStorage.setItem('mie:tema',JSON.stringify(d))}catch(_){}}
 var i=h.indexOf('#'),b=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);a.setAttribute('href',b.replace(/\?.*$/,'')+'?tema='+d+x)},true);

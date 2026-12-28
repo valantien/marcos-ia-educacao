@@ -1122,24 +1122,11 @@ function fichaHead(n) {
     row('Link', `<a class="ext" href="${esc(n.fonte)}" target="_blank" rel="noopener">${esc(n.fonte.replace(/^https?:\/\/(www\.)?/, '').slice(0, 60))}${n.fonte.length > 70 ? '…' : ''}</a>`) +
     `</tbody></table>`;
 }
-// Glossário: cada parágrafo "**Termo.** definição" vira um verbete (termo à esquerda, definição à direita)
-function glossify(root) {
-  let dl = null;
-  [...root.children].forEach(el => {
-    const t = el.tagName === 'P' && el.firstElementChild && el.firstElementChild.tagName === 'STRONG' && el.firstChild === el.firstElementChild ? el.firstElementChild : null;
-    if (!t) { dl = null; return; }
-    if (!dl) { dl = document.createElement('dl'); dl.className = 'gloss'; el.before(dl); }
-    const dt = document.createElement('dt'); dt.textContent = t.textContent.replace(/[.:]\s*$/, '');
-    t.remove(); if (el.firstChild && el.firstChild.nodeType === 3) el.firstChild.textContent = el.firstChild.textContent.replace(/^\s+/, '');
-    const dd = document.createElement('dd'); while (el.firstChild) dd.appendChild(el.firstChild);
-    const row = document.createElement('div'); row.className = 'verbete'; row.append(dt, dd); dl.appendChild(row); el.remove();
-  });
-}
 // páginas do projeto: a abertura é sempre igual, e as que têm quatro seções ou mais ganham o índice "Nesta página", numerado
 function abrirPagina(root, P) {
   const abre = root.querySelector('h1 + p:not(.frase-cor), h1 + .frase-cor + p');
   if (abre) abre.classList.add('lede');
-  const numera = P.heads.length >= 4; // o Glossário, com duas partes, fica sem índice
+  const numera = P.heads.length >= 4;
   root.classList.toggle('numerada', numera); // o índice e os títulos das seções levam os mesmos números
   if (!numera) return;
   const nav = document.createElement('nav');
@@ -1171,7 +1158,6 @@ function renderReader(n) {
     const h = [...rBody.querySelectorAll('h2')].find(x => x.textContent.trim() === 'Como citar'), c = h && h.nextElementSibling;
     if (c) c.insertAdjacentHTML('afterend', `<div class="acts2 cita"><button data-copia="${esc(n.id)}">${IC.copia}<span>Copiar citação</span></button></div>`);
   }
-  if (n.id === 'doc:glossario') glossify(rBody);
   rBody.classList.remove('numerada');
   if (P && n.type === 'doc') abrirPagina(rBody, P);
   rScroll.style.scrollBehavior = 'auto';

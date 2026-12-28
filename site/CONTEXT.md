@@ -4,7 +4,7 @@ Esta pasta é o site publicado no GitHub Pages. Parte dela é escrita à mão; p
 
 | Escrito à mão | Gerado (não editar) |
 |---|---|
-| `index.html`, `acervo.html`, `estrutura.html`, `404.html` | `assets/dados.js`, por `scripts/site.py` |
+| `index.html`, `acervo.html`, `estrutura.html`, `glossario.html`, `404.html` | `assets/dados.js`, por `scripts/site.py` |
 | `pages/*.md` (textos das páginas) | `data/acervo-completo.md` e `llms.txt`, por `scripts/site.py` |
 | `assets/*.css` e `assets/*.js` (menos `dados.js`) | `data/corpus.json` (validado contra `docs/corpus.schema.json`, decisão 177) e `data/corpus.csv`, por `scripts/indice.py` |
 | `assets/diagrams/`, `assets/logos/`, `assets/covers/` | |
