@@ -181,7 +181,7 @@ function leituras(dims) {
 }
 
 function texto(r, L) {
-  return ['AUTOAVALIAÇÃO DE COMPETÊNCIAS EM IA', `Marcos da IA na Educação · ${hoje()}`, `Contexto: ${CONTEXTOS[E.ctx]}`, '',
+  return ['AUTOAVALIAÇÃO DE COMPETÊNCIAS EM IA PARA PROFESSORES', `Marcos da IA na Educação · ${hoje()}`, `Contexto: ${CONTEXTOS[E.ctx]}`, '',
     `Índice geral: ${r.indice} de 100 (faixa ${NIVEIS[faixa(r.indice)][0]})`, '',
     ...DIMENSOES.flatMap((d, i) => [`${i + 1}. ${d.nome}: ${r.dims[i]} (${NIVEIS[faixa(r.dims[i])][0]})`,
       ...ITENS.filter(q => q.di === i).map(q => `   ${i * 3 + q.ni + 1}. ${q.frase}\n       Competência ${q.cod}, ${q.nome} (UNESCO, 2025, p. ${q.pag})\n       Resposta: ${RESPOSTAS[E.resp[i * 3 + q.ni]]}`), '']),

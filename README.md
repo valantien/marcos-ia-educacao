@@ -4,7 +4,7 @@
 
 Base aberta de conhecimento sobre os **marcos** que orientam e regulam a **inteligência artificial (IA) na educação**, no Brasil (federal, estadual e municipal) e em organismos internacionais.
 
-**[Abrir o site](https://valantien.github.io/marcos-ia-educacao/)** · [Ver a lista de documentos](https://valantien.github.io/marcos-ia-educacao/acervo.html) · [Declaração de IA](https://valantien.github.io/marcos-ia-educacao/gerador/) · [Autoavaliação em IA](https://valantien.github.io/marcos-ia-educacao/autoavaliacao/) · [Acervo na sua IA](https://valantien.github.io/marcos-ia-educacao/#/read/doc:usar-com-ia) · [Como contribuir](https://valantien.github.io/marcos-ia-educacao/#/read/doc:como-contribuir)
+**[Abrir o site](https://valantien.github.io/marcos-ia-educacao/)** · [Ver a lista de documentos](https://valantien.github.io/marcos-ia-educacao/acervo.html) · [Declaração de IA](https://valantien.github.io/marcos-ia-educacao/gerador/) · [Autoavaliação para professores](https://valantien.github.io/marcos-ia-educacao/autoavaliacao/) · [Acervo na sua IA](https://valantien.github.io/marcos-ia-educacao/#/read/doc:usar-com-ia) · [Como contribuir](https://valantien.github.io/marcos-ia-educacao/#/read/doc:como-contribuir)
 
 ## Por que este acervo existe
 
@@ -31,7 +31,7 @@ Cada documento é uma **ficha** em texto simples (Markdown). A ficha de um marco
 - **No site:** explore o mapa ou busque e filtre na página Acervo.
 - **Com um assistente de IA:** entregue a ele o [arquivo único com todas as fichas](https://valantien.github.io/marcos-ia-educacao/data/acervo-completo.md) ou aponte o seu agente para este repositório. As instruções para agentes estão em [AGENTS.md](AGENTS.md).
 - **Para declarar o uso de IA:** o [Gerador de declaração](https://valantien.github.io/marcos-ia-educacao/gerador/) monta a declaração do seu trabalho conforme as regras da CAPES, do CNPq e do CNE.
-- **Para se autoavaliar:** a [Autoavaliação de competências em IA](https://valantien.github.io/marcos-ia-educacao/autoavaliacao/) traz 15 afirmações baseadas no referencial da UNESCO para professores e indica o que ler primeiro no acervo.
+- **Para se autoavaliar:** a [Autoavaliação de competências em IA para professores](https://valantien.github.io/marcos-ia-educacao/autoavaliacao/) traz 15 afirmações baseadas no referencial da UNESCO para professores e indica o que ler primeiro no acervo.
 - **Como dados abertos:** baixe [corpus.json](site/data/corpus.json) ou [corpus.csv](site/data/corpus.csv).
 
 ## Quem faz e como a curadoria funciona

@@ -118,7 +118,7 @@ body:not([data-tela="inicio"]) main>h1{font-size:24px;letter-spacing:-.02em;marg
   .revela{opacity:1!important;transform:none!important}
   main{padding:0!important;margin:0!important;max-width:none!important;width:auto!important}
   main a{color:#000!important;text-decoration:none!important}
-  main h1{font-size:15pt!important;line-height:1.25!important;margin:0 0 2pt!important}
+  main h1{font-size:12.5pt!important;line-height:1.25!important;margin:0 0 2pt!important}
   #palco{margin:0!important}
   #palco h2{font-size:11pt;margin:0}
   #palco h3{font-size:10.5pt;margin:0 0 4pt;break-after:avoid}
