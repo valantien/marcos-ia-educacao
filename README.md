@@ -16,12 +16,12 @@ O acervo reúne esses documentos em fichas com fonte oficial, para informar deci
 
 | Categoria | O que é | Quantidade |
 |---|---|---|
-| **Marcos** | normas e orientações oficiais sobre IA na educação, mais os documentos correlatos (como a LGPD) | 47 |
+| **Marcos** | normas e orientações oficiais sobre IA na educação, mais os documentos correlatos (como a Lei Geral de Proteção de Dados Pessoais, LGPD) | 47 |
 | **Documentos de referência** | estudos, relatórios, livros e guias que ajudam a entender ou a aplicar os marcos | 59 |
 
 *Números de 26/12/2026. A lista atual está no [índice](docs/log-indice.md).*
 
-Cada documento é uma **ficha** em texto simples (Markdown). A ficha de um marco diz se o documento obriga ou só orienta, traz resumo, referência ABNT e link para a fonte oficial, e separa o que o texto oficial diz do que ele significa na prática, no ensino, na pesquisa e na gestão. Os documentos de referência têm ficha curta.
+Cada documento é uma **ficha** em texto simples (Markdown). A ficha de um marco diz se o documento obriga ou só orienta, traz resumo, referência no padrão da Associação Brasileira de Normas Técnicas (ABNT) e link para a fonte oficial, e separa o que o texto oficial diz do que ele significa na prática, no ensino, na pesquisa e na gestão. Os documentos de referência têm ficha curta.
 
 > [!WARNING]
 > **Acervo em construção.** Nenhum marco recebeu ainda o selo **Conferido**, que exige a conferência de dois professores na fonte oficial. Use as fichas para localizar documentos e consulte o original antes de citar.
@@ -34,7 +34,7 @@ Cada documento é uma **ficha** em texto simples (Markdown). A ficha de um marco
 
 ## Quem faz e como a curadoria funciona
 
-É um projeto coletivo e aberto. Nasceu no GT Formação de Professores em IA, do curso TEIA 3, no Colégio Brasileiro de Altos Estudos da UFRJ (CBAE/UFRJ).
+É um projeto coletivo e aberto. Nasceu no Grupo de Trabalho (GT) Formação de Professores em IA, do curso de extensão Tópicos Especiais em Inteligência Artificial 3: Aplicações (TEIA 3), no Colégio Brasileiro de Altos Estudos da Universidade Federal do Rio de Janeiro (CBAE/UFRJ).
 
 A curadoria é humana. A IA ajuda a encontrar documentos e a rascunhar fichas, mas nunca decide o que entra nem dá o selo de conferido. As regras estão em [Curadoria](site/pages/curadoria.md).
 
@@ -42,7 +42,7 @@ Qualquer pessoa pode sugerir um documento ou apontar um erro, sem saber programa
 
 ## Documento-base do projeto
 
-O [Documento-base](https://doi.org/10.5281/zenodo.25697666) explica por que o acervo existe, em que ideias ele se apoia (ciência aberta, agência epistêmica e metacognição) e como a curadoria funciona. É de autoria do Prof. Me. Krysamon Cavalcante e foi revisado pelo GT. A versão 3.3 (dezembro de 2026) está no Zenodo, em PDF e com acesso aberto: [10.5281/zenodo.25697666](https://doi.org/10.5281/zenodo.25697666).
+O [Documento-base](https://doi.org/10.5281/zenodo.25697666) explica por que o acervo existe, em que ideias ele se apoia (ciência aberta, agência epistêmica e metacognição) e como a curadoria funciona. É de autoria do Prof. Me. Krysamon Cavalcante e foi revisado pelo GT. A versão 3.3 (dezembro de 2026) está no Zenodo, um repositório público de pesquisa, em PDF e com acesso aberto. Endereço permanente (DOI): [10.5281/zenodo.25697666](https://doi.org/10.5281/zenodo.25697666).
 
 ## Documentação
 
@@ -83,4 +83,4 @@ site/     o site público (para ver sem internet, abra site/index.html)
 
 ## Licença
 
-O conteúdo escrito pelo GT (fichas, textos do site, glossário) está sob a licença [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br): pode ser copiado e adaptado citando o acervo, sem uso comercial. Os documentos oficiais em si não são do GT. O código do site é de Krysamon Cavalcante, sob a licença MIT, com partes do mapa vindas do [Second Brain OS](https://github.com/undefined-ui/second-brain-os) (ver [LICENSE.md](LICENSE.md)). O formato das fichas se inspira no repositório [ctresb/leis](https://github.com/ctresb/leis).
+O conteúdo escrito pelo GT (fichas, textos do site, glossário) está sob a licença [Creative Commons Atribuição-NãoComercial 4.0 (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br): pode ser copiado e adaptado citando o acervo, sem uso comercial. Os documentos oficiais em si não são do GT. O código do site é de Krysamon Cavalcante, sob a licença MIT (de código aberto), com partes do mapa vindas do [Second Brain OS](https://github.com/undefined-ui/second-brain-os) (ver [LICENSE.md](LICENSE.md)). O formato das fichas se inspira no repositório [ctresb/leis](https://github.com/ctresb/leis).
