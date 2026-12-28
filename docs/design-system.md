@@ -66,6 +66,7 @@ Regra: nunca duas cores no mesmo link.
 ## Componentes
 
 - **Menu do topo:** um só, em sanduíche ("☰ Menu", ícone antes da palavra), com todas as páginas em grupos. Letra de 14 px; grupos separados por linha (decisão 208). O HTML do menu é escrito à mão em `index.html`, `acervo.html`, `estrutura.html` e `404.html`: página nova entra nas quatro.
+- **Ferramentas em caixas** (decisões 252 e 253): autoavaliação e gerador põem cada pergunta numa caixa (`--card`, contorno `--edge`, cantos `--r-card`); as opções de escolha única são caixas menores (`--paper`, 12 px de canto), e a marcada ganha contorno e fundo na cor de destaque.
 - **Rodapé** (decisão 250): três linhas em 14 px: nome do projeto em peso 600, origem no GT, links sublinhados e data. Igual em todas as páginas, menos na home, que não tem rodapé.
 - **Botão do topo:** nome curto "Marcos IA EDU".
 - **Botão "Documentos"** (ícone de organograma): abre os documentos em três níveis, esfera, emissor e documento, em 14 px. No começo só as cinco esferas aparecem, com a quantidade de cada uma. O campo do alto filtra por emissor ou título; "ver no Acervo" abre a lista já filtrada por esfera. As setas são discretas; a cor da esfera fica só na bolinha (decisões 208 e 209).
