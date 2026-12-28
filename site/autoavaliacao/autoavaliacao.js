@@ -171,6 +171,19 @@ function radar(dims) {
   </svg>`;
 }
 
+// miniatura da folha A4, com o gráfico e as barras da própria pessoa
+function folha(r) {
+  const pt = (k, d) => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5; return (38 + d * Math.cos(a)).toFixed(1) + ',' + (67 + d * Math.sin(a)).toFixed(1); };
+  const pol = f => DIMENSOES.map((_, k) => pt(k, f(k))).join(' ');
+  const risco = (x, y, w, c) => `<rect${c ? ` class="${c}"` : ''} x="${x}" y="${y}" width="${w}" height="2.4"/>`;
+  return `<svg class="folha" viewBox="0 0 140 198" aria-hidden="true"><rect class="papel" x=".5" y=".5" width="139" height="197" rx="3"/>
+    ${risco(12, 13, 72, 'f')}${risco(12, 19, 44)}${risco(104, 13, 24)}<path d="M12 28h116M12 40h116"/><text x="12" y="37.5">${r.indice}</text>${risco(34, 33, 60)}
+    <polygon class="g" points="${pol(() => 21)}"/><polygon class="g" points="${pol(() => 10.5)}"/><polygon class="v" points="${pol(k => 21 * r.dims[k] / 100)}"/>
+    ${r.dims.map((v, k) => `<rect class="t" x="72" y="${50 + k * 9}" width="56" height="3.6"/><rect class="f" x="72" y="${50 + k * 9}" width="${(56 * v / 100).toFixed(1)}" height="3.6"/>`).join('')}
+    ${DIMENSOES.map((_, i) => `<path d="M12 ${101 + i * 13}h116"/>${risco(12, 106 + i * 13, 20, 'f')}${[0, 1, 2].map(n => risco(42 + n * 30, 106 + i * 13, 22)).join('')}`).join('')}
+    ${[0, 1, 2].map(n => risco(12 + n * 40, 174, 32) + risco(12 + n * 40, 180, 24)).join('')}</svg>`;
+}
+
 function leituras(dims) {
   const min = Math.min(...dims), baixas = dims.map((v, k) => v === min ? k : -1).filter(k => k >= 0), iguais = baixas.length === 5, k = baixas[0], L = LEITURAS[k];
   const ids = [...new Set([L[E.ctx], ...L.todos])];
@@ -193,6 +206,8 @@ function telaResultado() {
   const r = calcula(E.resp), L = leituras(r.dims), nv = faixa(r.indice);
   mostra(`<div class="aa-res">
     <div class="aa-topo"><h2>Seu resultado</h2><p class="ajuda">${hoje()} · ${CONTEXTOS[E.ctx]}</p></div>
+    <section class="aa-rel" aria-labelledby="rel-t">${folha(r)}<div><h3 id="rel-t">Seu relatório em PDF</h3><p>Uma página com seus pontos por dimensão, o gráfico e as 15 competências. Bom para guardar, levar a uma formação ou comparar daqui a alguns meses.</p>
+      <button class="btn primary" id="imprimir">Gerar relatório em PDF</button><p class="ajuda">Na janela que abrir, escolha “Salvar como PDF”. Também dá para imprimir.</p></div></section>
     <div class="aa-num aa-cartao"><p><span class="rot">Índice geral</span><b>${r.indice}</b> de 100</p><p><span class="rot">Faixa</span><b>${NIVEIS[nv][0]}</b></p><p class="ajuda">${NIVEIS[nv][1]} <a href="#fonte">UNESCO, 2025, p. ${NIVEIS[nv][2]}</a></p></div>
     <div class="aa-duas">
       <section class="aa-cartao"><h3>As cinco dimensões</h3><div class="aa-radar">${radar(r.dims)}</div></section>
@@ -205,15 +220,15 @@ function telaResultado() {
     <section class="aa-cartao"><h3>O que ler primeiro no acervo</h3><p class="ajuda">${L.intro}</p><ul class="aa-ler">${L.ids.map(id =>
       `<li><a href="../index.html#/read/${id}" target="_blank" rel="noopener">${FICHAS[id][0]}</a><span>${FICHAS[id][1]}</span></li>`).join('')}</ul></section>
     <p class="aa-aviso">Cada resposta vale de 0 (Nunca) a 100 (Sempre), e os pontos são médias simples. ${AVISO}</p>
-    <div class="aa-nav aa-fim"><button class="btn primary" id="copiar">Copiar resultado</button><button class="btn" id="baixar">Baixar arquivo</button><button class="btn" id="imprimir">Imprimir</button><button class="btn" id="refazer">Refazer</button><span id="sinal" role="status"></span></div>
+    <div class="aa-nav aa-fim"><button class="btn" id="copiar">Copiar resultado</button><button class="btn" id="refazer">Refazer</button><span id="sinal" role="status"></span></div>
   </div>`, 'resultado');
   const t = texto(r, L), sinal = m => { $('#sinal').textContent = m; };
   $('#copiar').onclick = async () => {
     try { await navigator.clipboard.writeText(t); sinal('Copiado.'); }
-    catch (e) { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); const ok = document.execCommand('copy'); a.remove(); sinal(ok ? 'Copiado.' : 'Não foi possível copiar. Use "Baixar arquivo".'); }
+    catch (e) { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); const ok = document.execCommand('copy'); a.remove(); sinal(ok ? 'Copiado.' : 'Não foi possível copiar. Gere o relatório em PDF.'); }
   };
-  $('#baixar').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + t], { type: 'text/plain;charset=utf-8' })); a.download = 'autoavaliacao-competencias-ia.txt'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); sinal('Arquivo baixado.'); };
-  $('#imprimir').onclick = () => print();
+  // o título da página vira o nome sugerido para o arquivo
+  $('#imprimir').onclick = () => { const nome = document.title; document.title = 'Relatório de competências em IA para professores - ' + hoje().replace(/\//g, '-'); addEventListener('afterprint', () => { document.title = nome; }, { once: true }); print(); };
   $('#refazer').onclick = () => { E.resp.fill(null); E.i = 0; telaInicio(); };
 }
 

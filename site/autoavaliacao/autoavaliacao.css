@@ -50,6 +50,17 @@ body:not([data-tela="inicio"]) main>h1{font-size:24px;letter-spacing:-.02em;marg
 /* resultado */
 .aa-res{display:grid;gap:16px}
 .aa-topo{display:grid;gap:2px}
+/* relatório em PDF: a caixa mais forte do resultado (decisão 257) */
+.aa-rel{display:grid;grid-template-columns:140px minmax(0,1fr);gap:28px;align-items:center;padding:26px 28px;border:2px solid var(--accent);border-radius:var(--r-card);background:color-mix(in srgb,var(--accent) 9%,var(--card));box-shadow:0 14px 40px -18px color-mix(in srgb,var(--accent) 55%,transparent)}
+.aa-rel>div{display:grid;gap:12px;justify-items:start}
+#palco .aa-rel h3{font-size:24px;letter-spacing:-.02em}
+.aa-rel p:not(.ajuda){max-width:60ch;color:var(--soft)}
+.folha{display:block;width:100%;height:auto;transform:rotate(-2deg);filter:drop-shadow(0 8px 14px rgba(0,0,0,.28))}
+.folha .papel{fill:#fff;stroke:#c9c2b4}
+.folha rect{fill:#c4c4c4}.folha .f{fill:#222}.folha .t{fill:#e4e4e4}
+.folha path{stroke:#bbb;stroke-width:.6}
+.folha polygon{fill:none;stroke:#bbb;stroke-width:.6}.folha .v{fill:rgba(0,0,0,.12);stroke:#111;stroke-width:1.4}
+.folha text{font:700 9px var(--serif);fill:#111}
 .aa-num{grid-template-columns:auto auto minmax(0,1fr);gap:8px 44px;align-items:end}
 .aa-num p{font-size:14px;color:var(--soft)}
 .aa-num b{font:700 36px/1.1 var(--serif);letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}
@@ -95,6 +106,7 @@ body:not([data-tela="inicio"]) main>h1{font-size:24px;letter-spacing:-.02em;marg
 @media (max-width:640px){
   .aa-cartao{padding:20px 16px}
   #palco h2{font-size:20px}
+  .aa-rel{grid-template-columns:minmax(0,1fr);padding:22px 16px;gap:18px}.folha{width:112px}.aa-rel .btn{width:100%}
   .aa-ctx,.aa-esc{grid-template-columns:minmax(0,1fr)}
   .aa-esc .op{flex-direction:row;justify-content:flex-start;text-align:left;padding:10px 14px}
   .aa-radar .longo{display:none}.aa-radar .breve{display:inline}
@@ -110,7 +122,7 @@ body:not([data-tela="inicio"]) main>h1{font-size:24px;letter-spacing:-.02em;marg
 /* impressão: folha simples em preto e branco, igual nos modos claro e escuro */
 @media print{
   @page{size:A4;margin:11mm 14mm}
-  header,footer,.aa-nav,.pular,main>.eyebrow,.notas:not(.fonte){display:none!important}
+  header,footer,.aa-rel,.aa-nav,.pular,main>.eyebrow,.notas:not(.fonte){display:none!important}
   :root,:root[data-theme]{--paper:#fff!important;--card:#fff!important;--ink:#000!important;--soft:#222!important;--faint:#444!important;--accent:#000!important;--accent-ink:#000!important;--accent-strong:#000!important;--sand-2:#ddd!important;--rule:#999!important;--rule-solid:#999!important;--edge:1px solid #999!important;color-scheme:light!important}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:none!important}
   html,body{background:#fff!important}
