@@ -2135,7 +2135,34 @@ flowchart LR
 
 ### Mapa do documento
 
-<!-- Mapa mental: fazer depois da conferência na fonte (modelo de ficha). -->
+```mermaid
+mindmap
+  root((IA na pós-graduação: Portaria CAPES 494/2026))
+    Permitido como apoio, sob supervisão humana
+      Art. 29, I: Revisão ortográfica e gramatical, aprimoramento da redação e formatação
+      Art. 29, II: Tradução, integralmente revisada pelo autor principal
+      Art. 29, III: Planejamento inicial, como cronogramas, mapas conceituais e esboços
+      Art. 29, IV: Busca preliminar de referências, com verificação de cada citação
+      Art. 29, V: Sugestão de hipóteses e perguntas, sem delegar o esforço da concepção
+    Vedado
+      Art. 9º, § 2º: Usar IA para formular respostas na defesa, salvo acessibilidade e tecnologia assistiva
+      Art. 30, I: Redação automatizada de seções substantivas, sem participação intelectual substancial
+      Art. 30, II: Dados sintéticos ou simulações sem declaração e fundamentação metodológica
+      Art. 30, III: Autoria ou coautoria atribuída à IA
+      Art. 30, IV: Citações falsas, imprecisas ou geradas por erro da ferramenta
+      Art. 30, V: Delegar à IA o núcleo do esforço intelectual
+    Deveres e cuidados
+      Art. 7º: Programas asseguram um conjunto mínimo de atividades de literacia em IA
+      Art. 14: Uso declarado no próprio trabalho, com os sistemas e a finalidade
+      Art. 17, § 1º: Processo administrativo não pode se basear só em detector de IA
+      Art. 31: Conteúdo produzido com auxílio de IA é verificado e validado pelo usuário
+    Prazos e sanções
+      Art. 41: Regras da defesa não se aplicam a defesas nos primeiros 180 dias
+      Art. 42: 180 dias para instituições e programas se adequarem ao Capítulo II
+      Art. 38: Podem incluir cancelamento de bolsas, devolução de recursos e suspensão
+```
+
+O mapa resume, com palavras próximas às da Portaria, os pontos que mais afetam estudantes, orientadores e programas. As listas dos arts. 29 e 30 são exemplos, não listas fechadas, e ficam no Capítulo V, que trata de propostas, projetos, bolsas e prestação de contas. Ficaram de fora, entre outras, as regras para avaliadores, coordenadores e a própria CAPES.
 
 ### Resumo
 
@@ -2186,12 +2213,9 @@ flowchart LR
 
 ### Marcos relacionados
 
-```mermaid
-flowchart LR
-  A[Portaria CAPES 494/2026] --- B[Res. CNE/CP 1/2026]
-  A --- C[Portaria CNPq 2.664/2026]
-  A --- D[LGPD]
-```
+- [Resolução CNE/CP nº 1/2026](../../../cne/resolucoes/2026/2026-resolucao-cne-cp-1-diretrizes-ia.md)
+- [Portaria CNPq nº 2.664/2026](../../../cnpq/portarias/2026/2026-portaria-cnpq-2664-integridade-cientifica.md)
+- [Lei nº 13.709/2018 (LGPD)](../../../leis/2018/2018-lei-13709-lgpd.md)
 
 ### Observações
 

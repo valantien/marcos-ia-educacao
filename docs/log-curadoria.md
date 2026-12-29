@@ -6,6 +6,7 @@ Decisões técnicas e de organização (site, scripts, pastas, regras) ficam no 
 
 | Data | Documento | O que aconteceu | Fonte |
 |---|---|---|---|
+| 29/12/2026 | Portaria CAPES nº 494/2026 (IA na pós-graduação) | A ficha ganhou o mapa do documento: o que é permitido como apoio, o que é vedado, deveres e prazos, com o artigo de cada item. Os marcos relacionados viraram lista de links. O selo continua Rascunho. | Diário Oficial da União, 14/12/2026 |
 | 28/12/2026 | Marcos referenciais de competências em IA para professores e para estudantes (UNESCO, 2024) | As duas fichas foram completadas pela tradução oficial em português (2025): título, ementa, resumo com páginas, trechos literais, mapa e referência. A data passou de 09/2024 para 2024, porque o documento não informa o mês. O selo continua Rascunho. | PDFs da UNESCO: ISBN 978-65-86603-49-1 e 978-65-86603-48-4 |
 | 28/12/2026 | Referencial de IA na Educação (MEC, 2026) | O mapa da ficha passou a dizer que, na Educação Infantil, a IA não é recomendada, salvo para inclusão (p. 18). | [gov.br/MEC](https://www.gov.br/mec/pt-br/referencial-de-ia-na-educacao/referencial-ia-na-educacao) |
 | 26/12/2026 | Resolução CNE/CEB nº 2/2025 (dispositivos digitais na escola e educação digital e midiática) | Entrou no acervo como **marco correlato** no modelo v2, com selo Rascunho. Texto lido no Diário Oficial da União; ligada às Matrizes do MEC. | [DOU de 24/03/2025](https://www.in.gov.br/web/dou/-/resolucao-cne/ceb-n-2-de-21-de-marco-de-2025-619301726) |
