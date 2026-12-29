@@ -8,6 +8,7 @@ Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui dec
 
 | # | Decisão | Tipo | Onde está detalhada |
 |---|---|---|---|
+| 275 | **Revisão das opções do gerador de declaração:** as listas foram comparadas com as quatro normas e com os formulários oficiais da ENSP/Fiocruz (Portaria nº 69/2026, Anexo 2) e da UFC (Portaria nº 39/2025, Anexo I). Entram oito finalidades: figuras, gráficos, trechos do texto, transcrição, esboços ou mapas conceituais, análise de dados, dados sintéticos ou simulações, e áudio ou vídeo. Entra a confirmação sobre dados pessoais (Portaria CNPq nº 3.004/2026, art. 5º, § 1º). Dois lembretes aparecem quando a finalidade é limitada pela CAPES (Portaria nº 494/2026, art. 30, I e II). | MUDOU | `site/gerador/gerador.js` |
 | 274 | **Parecer CNE/CP nº 15/2026 no gerador de declaração:** entra no quadro das normas, dentro do cartão da Resolução CNE/CP nº 1/2026, como o texto que a fundamenta. A base do gerador passa a ser descrita como quatro normas e um parecer. A declaração gerada continua citando só as normas. | MUDOU | `site/gerador/index.html`, `site/gerador/gerador.css` |
 
 ## 28/12/2026

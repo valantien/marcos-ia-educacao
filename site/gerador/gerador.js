@@ -24,15 +24,23 @@ const FASES = [
 const FINS = [
   ["gramatical", "revisão ortográfica e gramatical", "spelling and grammar checking"],
   ["aprimorar", "aprimoramento da redação", "improvement of the writing"],
+  ["texto", "geração de trechos do texto", "generation of passages of the text"],
   ["traducao", "tradução", "translation"],
   ["formatacao", "formatação do texto", "text formatting"],
+  ["transcricao", "transcrição de áudio ou vídeo", "transcription of audio or video"],
   ["sumarizar", "sumarização", "summarisation"],
   ["tabelas", "estruturação de tabelas", "structuring of tables"],
   ["consistencia", "análise de consistência", "consistency checking"],
   ["planejar", "organização do planejamento", "organisation of the work plan"],
+  ["esbocos", "elaboração de esboços ou mapas conceituais", "preparation of outlines or concept maps"],
   ["ideias", "sugestão de hipóteses ou perguntas", "suggestion of hypotheses or questions"],
   ["busca", "busca preliminar de referências", "preliminary search for references"],
+  ["analisar", "apoio à análise de dados", "support for data analysis"],
+  ["sinteticos", "geração de dados sintéticos ou simulações", "generation of synthetic data or simulations"],
   ["gerarcodigo", "geração ou correção de código", "generation or correction of code"],
+  ["figuras", "criação ou edição de figuras", "creation or editing of figures"],
+  ["graficos", "criação de gráficos a partir de dados", "creation of charts from data"],
+  ["midia", "criação de áudio ou vídeo", "creation of audio or video"],
 ];
 const FERRAMENTAS = [
   ["Uso geral", ["ChatGPT (OpenAI)", "Claude (Anthropic)", "Copilot (Microsoft)", "DeepSeek", "Gemini (Google)", "Grok (xAI)", "Llama (Meta)", "Mistral", "NotebookLM (Google)", "Qwen (Alibaba)"]],
@@ -67,11 +75,21 @@ const CONFIRMA = [
     regras: { capes: "CAPES 494, art. 3º, III", cnpq: "CNPq 3.004, art. 7º", livre: "" },
     pt: "Nenhum conteúdo sujeito a sigilo, confidencialidade ou restrição de acesso foi inserido nas ferramentas acima.",
     en: "No confidential or access-restricted content was entered into the tools listed above." },
+  { id: "pessoais", rotulo: "Antes de usar, avaliei se era preciso anonimizar dados pessoais",
+    regras: { capes: "CAPES 494, art. 2º, par. único (LGPD)", cnpq: "CNPq 3.004, art. 5º, § 1º", livre: "" },
+    pt: "Antes do uso das ferramentas, foi avaliada a necessidade de anonimizar dados pessoais ou de adotar outras salvaguardas.",
+    en: "Before the tools were used, the need to anonymise personal data or adopt other safeguards was assessed." },
   { id: "termos", rotulo: "Li, nos termos de uso, se meus dados podem treinar modelos",
     regras: { cnpq: "CNPq 3.004, art. 6º, § 2º (planos gratuitos)", livre: "" },
     pt: "Os termos de uso das ferramentas foram consultados quanto à eventual utilização dos dados inseridos para treinamento de modelos.",
     en: "The terms of use of the tools were consulted regarding any use of the submitted data for model training." },
 ];
+
+/* Finalidades que a CAPES limita: ao marcar, aparece um lembrete ao lado da declaração (não entra no texto). */
+const ATENCAO = {
+  texto: "A CAPES veda a redação automatizada de seções substantivas, como hipóteses e fundamentação teórica, sem participação intelectual substancial do autor (Portaria 494, art. 30, I).",
+  sinteticos: "A CAPES veda apresentar dados sintéticos ou simulações sem declaração e sem fundamentação metodológica explícita. Explique o método no próprio trabalho (Portaria 494, art. 30, II).",
+};
 
 /* O que cada regra pede. "ficha" leva à ficha do acervo; "oficial", ao texto na fonte. */
 const F = id => "../index.html#/read/" + id;
@@ -304,8 +322,10 @@ function gerar() {
   s.classList.toggle("vazia", !P.length);
   $("#copiar").disabled = $("#baixar").disabled = !P.length;
   mostraVer();
-  const a = $("#avisos"); a.hidden = !falta.length;
-  if (falta.length) a.replaceChildren(el("b", {}, "Ainda falta:"), el("ul", {}, ...falta.map(t => el("li", {}, t))));
+  const cuidado = P.length && marcado("usou") === "sim" && tem("capes") ? Object.keys(ATENCAO).filter(id => $(`[data-grupo="fim"][value="${id}"]:checked`)).map(id => ATENCAO[id]) : [];
+  const a = $("#avisos"), lista = (t, xs) => xs.length ? [el("b", {}, t), el("ul", {}, ...xs.map(x => el("li", {}, x)))] : [];
+  a.hidden = !falta.length && !cuidado.length;
+  a.replaceChildren(...lista("Ainda falta:", falta), ...lista("Atenção:", cuidado));
 }
 let tm = 0;
 function sinal(t) { $("#sinal").textContent = t; clearTimeout(tm); tm = setTimeout(() => { $("#sinal").textContent = ""; }, 2500); }
