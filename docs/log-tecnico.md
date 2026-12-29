@@ -4,6 +4,12 @@ Histórico das decisões técnicas e de organização do acervo (site, scripts, 
 
 Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui decisão anterior).
 
+## 29/12/2026
+
+| # | Decisão | Tipo | Onde está detalhada |
+|---|---|---|---|
+| 274 | **Parecer CNE/CP nº 15/2026 no gerador de declaração:** entra no quadro das normas, dentro do cartão da Resolução CNE/CP nº 1/2026, como o texto que a fundamenta. A base do gerador passa a ser descrita como quatro normas e um parecer. A declaração gerada continua citando só as normas. | MUDOU | `site/gerador/index.html`, `site/gerador/gerador.css` |
+
 ## 28/12/2026
 
 | # | Decisão | Tipo | Onde está detalhada |
