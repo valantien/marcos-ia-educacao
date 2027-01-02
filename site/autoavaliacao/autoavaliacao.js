@@ -158,18 +158,19 @@ function telaPergunta() {
   f.onsubmit = e => { e.preventDefault(); if (E.resp[E.i] === null) return erro('Escolha uma resposta para continuar.'); if (E.i < 14) { E.i++; telaPergunta(); } else telaResultado(); };
 }
 
-function radar(dims) {
-  const cx = 210, cy = 158, R = 104, pt = (k, r) => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+// cel: desenho do celular, com gráfico menor e letra maior; o CSS mostra um dos dois
+function radar(dims, cel) {
+  const [cx, cy, R] = cel ? [170, 114, 60] : [210, 158, 104], pt = (k, r) => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
   const pol = f => DIMENSOES.map((_, k) => pt(k, f(k)).map(n => n.toFixed(1)).join(',')).join(' ');
-  const anc = ['middle', 'start', 'start', 'end', 'end'], dx = [0, 10, 6, -6, -10], yL = [-42, -2, 20, 20, -18], yC = [-26, -6, 18, 18, -6];
-  // rótulo: nome completo em linhas curtas (computador) ou nome curto (celular), com os pontos embaixo; o CSS mostra um dos dois
-  const rotulo = (cls, k, a, b, l) => `<text class="${cls}" x="${a.toFixed(1)}" y="${b.toFixed(1)}" text-anchor="${anc[k]}">${[...l, null].map((t, n) => `<tspan${t === null ? ' class="n"' : ''} x="${a.toFixed(1)}" dy="${n ? 16 : 0}">${t === null ? dims[k] : t}</tspan>`).join('')}</text>`
-  return `<svg viewBox="-40 0 480 306" role="img" aria-label="Gráfico das cinco dimensões: ${DIMENSOES.map((d, k) => `${k + 1}. ${d.nome}, ${dims[k]}`).join('; ')}.">
+  const anc = ['middle', 'start', 'start', 'end', 'end'], dx = [0, 10, 6, -6, -10], yL = cel ? [-42, -18, 24, 24, -34] : [-42, -2, 20, 20, -18];
+  // rótulo: nome completo da dimensão em linhas curtas, com os pontos embaixo
+  const rotulo = (k, a, b, l) => `<text x="${a.toFixed(1)}" y="${b.toFixed(1)}" text-anchor="${anc[k]}">${[...l, null].map((t, n) => `<tspan${t === null ? ' class="n"' : ''} x="${a.toFixed(1)}" dy="${n ? 16 : 0}">${t === null ? dims[k] : t}</tspan>`).join('')}</text>`
+  return `<svg class="${cel ? 'cel' : 'comp'}" viewBox="${cel ? '0 0 322 222' : '-40 0 480 306'}" role="img" aria-label="Gráfico das cinco dimensões: ${DIMENSOES.map((d, k) => `${k + 1}. ${d.nome}, ${dims[k]}`).join('; ')}.">
     ${[1, 2 / 3, 1 / 3].map(f => `<polygon class="g" points="${pol(() => R * f)}"/>`).join('')}
     ${DIMENSOES.map((_, k) => { const [x, y] = pt(k, R); return `<line class="g" x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`; }).join('')}
     <polygon class="v" points="${pol(k => R * dims[k] / 100)}"/>
     ${DIMENSOES.map((d, k) => { const [x, y] = pt(k, R * dims[k] / 100), [a, b] = pt(k, R);
-      return `<circle class="p" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4"/>${rotulo('longo', k, a + dx[k], b + yL[k], [`${k + 1}. ${d.linhas[0]}`, ...d.linhas.slice(1)])}${rotulo('breve', k, a + dx[k], b + yC[k], [`${k + 1}. ${d.curto}`])}`; }).join('')}
+      return `<circle class="p" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4"/>${rotulo(k, a + dx[k], b + yL[k], [`${k + 1}. ${d.linhas[0]}`, ...d.linhas.slice(1)])}`; }).join('')}
   </svg>`;
 }
 
@@ -212,7 +213,7 @@ function telaResultado() {
       <button class="btn primary" id="imprimir">Gerar relatório em PDF</button><p class="ajuda">Na janela que abrir, escolha “Salvar como PDF”. Também dá para imprimir.</p></div></section>
     <div class="aa-num aa-cartao"><p><span class="rot">Índice geral</span><b>${r.indice}</b> de 100</p><p><span class="rot">Faixa</span><b>${NIVEIS[nv][0]}</b></p><p class="ajuda">${NIVEIS[nv][1]} <a href="#fonte">UNESCO, 2025, p. ${NIVEIS[nv][2]}</a></p></div>
     <div class="aa-duas">
-      <section class="aa-cartao"><h3>As cinco dimensões</h3><div class="aa-radar">${radar(r.dims)}</div></section>
+      <section class="aa-cartao"><h3>As cinco dimensões</h3><div class="aa-radar">${radar(r.dims)}${radar(r.dims, true)}</div></section>
       <section class="aa-cartao"><h3>Pontos por dimensão</h3><ul class="aa-barras">${DIMENSOES.map((d, i) =>
         `<li><span class="nm">${i + 1}. ${d.nome}</span><span class="pt"><b>${r.dims[i]}</b> ${NIVEIS[faixa(r.dims[i])][0]}</span><span class="trilho"><i style="width:${r.dims[i]}%"></i></span></li>`).join('')}</ul><p class="ajuda">Os traços marcam 34 e 67, onde começam Aprofundar e Criar. A numeração das dimensões segue a <a href="#fonte">UNESCO (2025, p. 23)</a>.</p></section>
     </div>

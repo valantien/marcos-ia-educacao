@@ -73,7 +73,7 @@ main>.lede{max-width:880px} /* a largura da caixa */
 .aa-radar .p{fill:var(--accent)}
 .aa-radar text{font:500 14px var(--sans);fill:var(--ink)}
 .aa-radar .n{font:14px var(--mono);fill:var(--soft)}
-.aa-radar .breve{display:none}
+.aa-radar .cel{display:none}.aa-radar .cel text{font-size:12px}.aa-radar .cel .n{font-size:12px}
 .aa-barras{list-style:none;display:grid;gap:14px}
 .aa-barras li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;font-size:14px;line-height:1.35}
 .aa-barras .nm{color:var(--ink);font-weight:500}
@@ -111,7 +111,7 @@ main>.lede{max-width:880px} /* a largura da caixa */
   .aa-rel{grid-template-columns:minmax(0,1fr);padding:22px 16px;gap:18px}.folha{width:112px}.aa-rel .btn{width:100%}
   .aa-ctx,.aa-esc{grid-template-columns:minmax(0,1fr)}
   .aa-esc .op{flex-direction:row;justify-content:flex-start;text-align:left;padding:10px 14px}
-  .aa-radar .longo{display:none}.aa-radar .breve{display:inline}
+  .aa-radar .comp{display:none}.aa-radar .cel{display:block}
   .com-capa{grid-template-columns:110px minmax(0,1fr);column-gap:16px}.com-capa .capa{width:110px}
   .aa-passos{gap:6px}.aa-passos .nm{display:none}
   .aa-num{grid-template-columns:auto auto;justify-content:start;gap:8px 24px}.aa-num p:not(.ajuda){white-space:nowrap}.aa-num b{font-size:30px}.aa-num .ajuda{grid-column:1/-1}
