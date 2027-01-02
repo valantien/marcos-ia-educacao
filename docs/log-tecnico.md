@@ -4,6 +4,12 @@ Histórico das decisões técnicas e de organização do acervo (site, scripts, 
 
 Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui decisão anterior).
 
+## 02/01/2027
+
+| # | Decisão | Tipo | Onde está detalhada |
+|---|---|---|---|
+| 276 | **Chamada e capa próprias na autoavaliação para professores:** a tela de início abre com "Faça sua autoavaliação de competências em IA", com base no referencial da UNESCO, em uma caixa com gráfico ilustrativo de cinco pontas. Nas perguntas e no relatório em PDF, o título continua o de antes. O link compartilhado passa a mostrar uma imagem própria, no lugar da capa geral do site. | MUDOU | `site/autoavaliacao/index.html`, `site/autoavaliacao/autoavaliacao.css`, `site/autoavaliacao/capa-compartilhar.jpg` |
+
 ## 29/12/2026
 
 | # | Decisão | Tipo | Onde está detalhada |

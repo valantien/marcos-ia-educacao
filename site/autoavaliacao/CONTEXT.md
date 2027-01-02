@@ -8,6 +8,7 @@ Subprojeto do site: a pessoa responde a 15 afirmações sobre a própria prátic
 | `autoavaliacao.js` | dimensões, competências, afirmações, trechos com página, contas e telas |
 | `autoavaliacao.css` | visual, com as cores de `../assets/paginas.css`, e a folha de impressão |
 | `capa-unesco.jpg` | capa do documento (fora da licença aberta, ver `LICENSE.md`) |
+| `capa-compartilhar.jpg` | imagem que aparece ao compartilhar o link (decisão 276); se a chamada mudar, refazer |
 | `LICENSE.md` | licenças, fonte e o que é adaptação |
 
 - **Versão para estudantes:** fica em `../autoavaliacao-estudantes/` e usa o `autoavaliacao.css` desta pasta. Mudança no visual vale para as duas: conferir ambas, também na impressão.
