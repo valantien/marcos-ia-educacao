@@ -172,6 +172,7 @@ body:not([data-tela="inicio"]) .aa-chamada h1{font-size:24px;letter-spacing:-.02
 body:not([data-tela="inicio"]) .aa-arte{display:none}
 body[data-tela="inicio"] .aa-chamada{max-width:880px;display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;align-items:center;padding:34px 36px;border:var(--edge);border-radius:var(--r-card);background:var(--card)}
 body[data-tela="inicio"] .aa-chamada h1{font-size:clamp(32px,4.2vw,46px);line-height:1.08}
+.aa-quem{color:var(--accent);white-space:nowrap}
 .aa-base{font:600 15px/1.4 var(--mono);color:var(--ink);margin-bottom:12px}
 .aa-chamada .lede{margin:0}
 .aa-arte{display:block;width:100%;height:auto}

@@ -8,6 +8,7 @@ Legenda: **DECIDIDO** · **ADIADO** (decidir depois) · **MUDOU** (substitui dec
 
 | # | Decisão | Tipo | Onde está detalhada |
 |---|---|---|---|
+| 277 | **Público em destaque nas duas autoavaliações:** a versão para estudantes ganha a mesma chamada e uma capa própria ao compartilhar o link, com gráfico de quatro pontas. Nas duas, "para estudantes" e "para professores" passam a fazer parte do título da tela de início, na cor de destaque. | MUDOU | `site/autoavaliacao-estudantes/`, `site/autoavaliacao/` |
 | 276 | **Chamada e capa próprias na autoavaliação para professores:** a tela de início abre com "Faça sua autoavaliação de competências em IA", com base no referencial da UNESCO, em uma caixa com gráfico ilustrativo de cinco pontas. Nas perguntas e no relatório em PDF, o título continua o de antes. O link compartilhado passa a mostrar uma imagem própria, no lugar da capa geral do site. | MUDOU | `site/autoavaliacao/index.html`, `site/autoavaliacao/autoavaliacao.css`, `site/autoavaliacao/capa-compartilhar.jpg` |
 
 ## 29/12/2026

@@ -79,7 +79,7 @@ Regra: nunca duas cores no mesmo link.
 - **Página Acervo** (decisão 210): topo curto; busca, ordem e palavra-chave na primeira linha; esfera, natureza e selo um embaixo do outro. "Limpar filtros" só aparece com busca ou filtro em uso.
 - **Painel da home** (decisão 197): duas visões trocadas por clique: "por esfera", que abre primeiro (decisão 228; cada barra leva à lista do Acervo filtrada), e "por ano" (marcos na cor de destaque, referências na cor das palavras-chave). As duas têm a mesma altura. Não aparece no celular nem em telas com até 780 px de altura.
 - **Emojis:** só na frase "Curadoria feita por professores." da página inicial (decisão 205). No resto do site, sempre ícones Lucide.
-- **Capa para links compartilhados** (decisão 204): `site/assets/capa-compartilhar.jpg`, 1200 × 630 px, só na versão escura. Se o nome, o logo ou o mote mudar, refazer a imagem. A autoavaliação para professores tem capa própria (decisão 276): `site/autoavaliacao/capa-compartilhar.jpg`, no mesmo tamanho.
+- **Capa para links compartilhados** (decisão 204): `site/assets/capa-compartilhar.jpg`, 1200 × 630 px, só na versão escura. Se o nome, o logo ou o mote mudar, refazer a imagem. As duas autoavaliações têm capa própria (decisões 276 e 277), no mesmo tamanho: `site/autoavaliacao/capa-compartilhar.jpg` e `site/autoavaliacao-estudantes/capa-compartilhar.jpg`.
 - **Legenda do mapa:** números entre parênteses; no celular vira o botão "Legenda"; fundo semitransparente.
 - **Ajustes finos** de CSS ficam no fim do `app.css`, cada um com um comentário.
 

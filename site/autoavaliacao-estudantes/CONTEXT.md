@@ -7,6 +7,7 @@ Subprojeto do site: o estudante do ensino médio ou superior responde a 12 afirm
 | `index.html` | a página, a abertura e a fonte |
 | `autoavaliacao.js` | dimensões, competências, afirmações, trechos com página, contas e telas |
 | `capa-unesco.jpg` | capa do documento (fora da licença aberta, ver `LICENSE.md`) |
+| `capa-compartilhar.jpg` | imagem que aparece ao compartilhar o link (decisão 277); se a chamada mudar, refazer |
 | `LICENSE.md` | licenças, fonte e o que é adaptação |
 
 - **Visual:** é o de `../autoavaliacao/autoavaliacao.css`, também na impressão. Mudança lá vale para as duas versões.

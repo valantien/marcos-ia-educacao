@@ -12,7 +12,7 @@ Subprojeto do site: a pessoa responde a 15 afirmações sobre a própria prátic
 | `LICENSE.md` | licenças, fonte e o que é adaptação |
 
 - **Versão para estudantes:** fica em `../autoavaliacao-estudantes/` e usa o `autoavaliacao.css` desta pasta. Mudança no visual vale para as duas: conferir ambas, também na impressão.
-- **Mudou o CSS, mude o número:** a página chama `autoavaliacao.css?v=276`. A cada mudança no visual, trocar o número (o da decisão) para o navegador de quem já visitou não misturar página nova com visual antigo.
+- **Mudou o CSS, mude o número:** as duas autoavaliações chamam `autoavaliacao.css?v=277`. A cada mudança no visual, trocar o número nas duas páginas (o da decisão) para o navegador de quem já visitou não misturar página nova com visual antigo.
 - **Fonte única:** UNESCO, *Marco referencial de competências em IA para professores* (2025), tradução oficial de *AI competency framework for teachers* (2024). A tela e o relatório citam as duas edições: a de 2025 dá os trechos e as páginas; a de 2024 mostra quando o texto foi publicado pela primeira vez (decisão 268). Trecho entre aspas é literal e leva a página. Ao mudar um trecho, conferir no PDF.
 - **Afirmações coladas ao trecho** (decisão 265): cada uma diz, em linguagem de professor, o que o trecho pede. Não acrescentar prática que o trecho não traz. `[...]` marca corte no trecho.
 - **O que é nosso e a página diz que é:** as afirmações, a escala de respostas, os pontos e as faixas (34 e 67).
