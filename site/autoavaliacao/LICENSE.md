@@ -14,6 +14,6 @@ Publicação original, em inglês: UNESCO. **AI competency framework for teacher
 ## O que é da UNESCO e o que é adaptação
 
 - **Da UNESCO:** as cinco dimensões (no documento, "aspectos"), os três níveis, as 15 competências e os trechos entre aspas, com a página.
-- **Desta adaptação:** as 15 afirmações, a escala de respostas, a pontuação, as faixas e as leituras sugeridas.
+- **Desta adaptação:** as 15 perguntas, a escala de respostas, a pontuação, as faixas e as leituras sugeridas.
 
 Esta é uma adaptação de uma obra original da UNESCO. As opiniões expressas nela são de responsabilidade exclusiva de quem a adaptou e não são endossadas pela UNESCO. Não é teste oficial nem instrumento validado.

@@ -14,6 +14,6 @@ Publicação original, em inglês: UNESCO. **AI competency framework for student
 ## O que é da UNESCO e o que é adaptação
 
 - **Da UNESCO:** as quatro dimensões (no documento, "aspectos"), os três níveis, as 12 competências e os trechos entre aspas, com a página.
-- **Desta adaptação:** as 12 afirmações, a escala de respostas, a pontuação, as faixas e as leituras sugeridas.
+- **Desta adaptação:** as 12 perguntas, a escala de respostas, a pontuação, as faixas e as leituras sugeridas.
 
 Esta é uma adaptação de uma obra original da UNESCO. As opiniões expressas nela são de responsabilidade exclusiva de quem a adaptou e não são endossadas pela UNESCO. Não é teste oficial nem instrumento validado.

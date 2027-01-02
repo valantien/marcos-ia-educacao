@@ -1,5 +1,5 @@
 /* Autoavaliação de competências em IA. Tudo acontece no navegador: nada é enviado nem guardado.
-   Conteúdo (afirmações, trechos e páginas) no começo; telas e contas depois. */
+   Conteúdo (perguntas, trechos e páginas) no começo; telas e contas depois. */
 (() => {
 'use strict';
 
@@ -11,46 +11,47 @@ const NIVEIS = [
   ['Criar', 'Uso inovador da IA, como especialista e agente de mudança.', 42],
 ];
 const RESPOSTAS = ['Nunca', 'Raramente', 'Às vezes', 'Quase sempre', 'Sempre'];
-// cada competência: [nome no documento, página, afirmação, trecho literal]
+// cada competência: [nome no documento, página, pergunta, trecho literal, explicação de um termo (só quando precisa)]
 const DIMENSOES = [
   { nome: 'Mentalidade centrada no ser humano', curto: 'Ser humano', linhas: ['Mentalidade centrada', 'no ser humano'], c: [
-    ['Autonomia humana', 30, 'Antes de usar uma ferramenta de IA, avalio se ela pode reduzir a minha autonomia ou a dos estudantes.',
+    ['Autonomia humana', 30, 'Antes de usar uma ferramenta de IA, você avalia se ela pode reduzir a sua autonomia ou a dos estudantes?',
       'Os professores têm a compreensão crítica de que a IA é liderada por humanos e que as decisões corporativas e individuais dos criadores de IA têm um impacto profundo na autonomia e nos direitos humanos, e estão cientes da importância da autonomia humana ao avaliar e usar ferramentas de IA.'],
-    ['Responsabilidade humana', 36, 'Quando a IA sugere uma nota, um parecer ou uma decisão, reviso tudo e dou a palavra final.',
+    ['Responsabilidade humana', 36, 'Quando a IA sugere uma nota, um parecer ou uma decisão, você revisa tudo e dá a palavra final?',
       'Os professores podem demonstrar uma compreensão aprofundada da responsabilidade e da determinação humanas na implementação e no uso adequados da IA, bem como uma capacidade crítica de avaliar as capacidades da IA em facilitar os ciclos de decisão entre humano-IA e afirmações exageradas sobre o uso de IA para substituir os humanos na tomada de decisões de alto risco na educação.'],
-    ['Responsabilidade social', 43, 'Participo de debates ou ações por um uso da IA que promova inclusão e justiça social.',
+    ['Responsabilidade social', 43, 'Você participa de debates ou ações por um uso da IA que promova inclusão e justiça social?',
       'Os professores são capazes de participar ativamente e contribuir para a construção de sociedades inclusivas de IA, guiadas por uma compreensão crítica das implicações da IA para as normas sociais, promovendo o design e o uso de IA para o aprimoramento do bem-estar humano, da inclusão e da justiça social.'],
   ] },
   { nome: 'Ética da IA', curto: 'Ética', linhas: ['Ética da IA'], c: [
-    ['Princípios éticos', 31, 'Verifico se uma ferramenta de IA pode excluir ou discriminar alguém, como pessoas com deficiência.',
+    ['Princípios éticos', 31, 'Você verifica se uma ferramenta de IA pode excluir ou discriminar alguém, como pessoas com deficiência?',
       'Os professores têm uma compreensão básica das questões éticas em torno da IA e dos princípios necessários para interações éticas humano-IA, incluindo proteção dos direitos humanos, autonomia humana, promoção da diversidade linguística e cultural, inclusão e sustentabilidade ambiental.'],
-    ['Uso seguro e responsável', 37, 'Retiro os dados pessoais de um material antes de enviá-lo a uma ferramenta de IA.',
-      'Espera-se que os professores sejam capazes de internalizar regras éticas essenciais para o uso seguro e responsável da IA, incluindo o respeito à privacidade de dados, direitos de propriedade intelectual e outras estruturas jurídicas; e também, com frequência, incorporar essas perspectivas éticas em avaliações e usos de ferramentas de IA, de dados e de conteúdo gerado por IA na educação.'],
-    ['Criação conjunta de regras éticas', 44, 'Ajudo a escrever ou a rever as regras de uso de IA na minha turma, escola, grupo ou instituição.',
+    ['Uso seguro e responsável', '37 e 38', 'Antes de enviar um material a uma ferramenta de IA, você retira os dados pessoais, seus e dos estudantes?',
+      'Espera-se que os professores sejam capazes de internalizar regras éticas essenciais para o uso seguro e responsável da IA, incluindo o respeito à privacidade de dados, direitos de propriedade intelectual e outras estruturas jurídicas; e também, com frequência, incorporar essas perspectivas éticas em avaliações e usos de ferramentas de IA, de dados e de conteúdo gerado por IA na educação. [...] evitando a divulgação de dados pessoais detalhados para gerar resultados de IA [...] Implementar medidas para que os professores salvaguardem a privacidade de seus próprios dados e dos de seus estudantes [...]',
+      'Dado pessoal é toda informação ligada a alguém que pode ser identificado (<a href="../index.html#/read/2018-lei-13709-lgpd" target="_blank" rel="noopener">LGPD</a>, art. 5º, I). Por exemplo: nome, CPF, matrícula, e-mail, foto, voz, nota ou laudo de um estudante. Tirar só o nome pode não bastar, se o resto do texto ainda mostrar quem é a pessoa.'],
+    ['Criação conjunta de regras éticas', 44, 'Você ajuda a escrever ou a rever as regras de uso de IA na sua turma, escola, grupo ou instituição?',
       'Os professores são capazes de defender a “ética de IA” por meio de argumentos críticos, liderando discussões e ações que abordam preocupações éticas, socioculturais e ambientais no design e no uso de IA, contribuindo para a criação conjunta de regras éticas para as práticas de IA na educação.'],
   ] },
   { nome: 'Fundamentos e aplicações de IA', curto: 'Fundamentos', linhas: ['Fundamentos e', 'aplicações de IA'], c: [
-    ['Técnicas e aplicações básicas de IA', 32, 'Explico a estudantes ou colegas o que é um modelo de IA e qual é o papel dos dados no treinamento dele.',
+    ['Técnicas e aplicações básicas de IA', 32, 'Você explica a estudantes ou colegas o que é um modelo de IA e qual é o papel dos dados no treinamento dele?',
       'Espera-se que os professores adquiram conhecimento conceitual básico sobre IA, incluindo: a definição de IA, conhecimento básico sobre como os modelos de IA são treinados e sobre dados e algoritmos; principais categorias de tecnologias de IA e exemplos de cada uma.'],
-    ['Habilidades de aplicação', '38 e 39', 'Escolho a ferramenta de IA para cada tarefa conhecendo suas vantagens e limitações.',
+    ['Habilidades de aplicação', '38 e 39', 'Você escolhe a ferramenta de IA para cada tarefa conhecendo as vantagens e limitações dela?',
       'Espera-se que os professores sejam capazes de operar com eficiência as ferramentas de IA adotadas em ambientes educacionais; aprofundar seu conhecimento de várias categorias de tecnologias de IA e suas habilidades práticas em relação a dados e algoritmos que sejam apropriados para ensinar responsabilidades e competências básicas, ao mesmo tempo que infundem princípios éticos relevantes na prática. [...] Com base em uma compreensão aprofundada das vantagens e limitações de diferentes categorias de tecnologias de IA, operar habilmente ferramentas de IA amplamente utilizadas.'],
-    ['Criar com IA', 45, 'Monto ou adapto ferramentas de IA para uma necessidade do meu trabalho, como um assistente com instruções próprias.',
+    ['Criar com IA', 45, 'Você monta ou adapta ferramentas de IA para uma necessidade do seu trabalho, como um assistente com instruções próprias?',
       'Os professores são capazes de personalizar ou modificar ferramentas de IA de maneira proficiente, aplicando conhecimento conceitual aprimorado e habilidades operacionais para criar ambientes de aprendizagem inclusivos assistidos por IA e enfrentar desafios mais amplos em contextos educacionais.'],
   ] },
   { nome: 'Pedagogia de IA', curto: 'Pedagogia', linhas: ['Pedagogia de IA'], c: [
-    ['Ensino assistido por IA', 33, 'Ao planejar uma aula ou formação, decido se a IA ajuda ou atrapalha o que quero ensinar.',
+    ['Ensino assistido por IA', 33, 'Ao planejar uma aula ou formação, você decide se a IA ajuda ou atrapalha o que quer ensinar?',
       'Espera-se que os professores sejam capazes de identificar e aproveitar os benefícios pedagógicos das ferramentas de IA para facilitar o planejamento de aulas de disciplinas específicas, o ensino e a avaliação, ao mesmo tempo que mitigam os riscos.'],
-    ['Integração IA-pedagogia', 39, 'Integro a IA em atividades centradas no estudante, que estimulam o pensamento crítico.',
+    ['Integração IA-pedagogia', 39, 'Você integra a IA em atividades centradas no estudante, que estimulam o pensamento crítico?',
       'Os professores são capazes de integrar habilmente a IA no planejamento e na realização de práticas de aprendizagem centradas no estudante para promover o envolvimento, apoiar a aprendizagem diferenciada e melhorar as interações professor-estudante, com o objetivo de promover a empatia, bem como o pensamento crítico e as habilidades de resolução de problemas entre os estudantes.'],
-    ['Inovação pedagógica aprimorada por IA', 46, 'Mudo o meu modo de ensinar com base no que observo nas atividades com IA.',
+    ['Inovação pedagógica aprimorada por IA', 46, 'Você muda o seu modo de ensinar com base no que observa nas atividades com IA?',
       'Os professores são capazes de: avaliar com pensamento crítico o impacto da IA no ensino, na aprendizagem e na avaliação; planejar e facilitar cenários de aprendizagem imersos em IA para apoiar a aprendizagem interdisciplinar ou específica dos estudantes, o pensamento crítico e a resolução de problemas; e alavancar dados e feedback para explorar continuamente a inovação pedagógica centrada no estudante.'],
   ] },
   { nome: 'IA para o desenvolvimento profissional', curto: 'Desenvolvimento', linhas: ['IA para o', 'desenvolvimento', 'profissional'], c: [
-    ['Possibilitar a aprendizagem profissional ao longo da vida', 34, 'Comparo o que já sei sobre IA com o que o meu trabalho exige e escolho o que estudar.',
+    ['Possibilitar a aprendizagem profissional ao longo da vida', 34, 'Você compara o que já sabe sobre IA com o que o seu trabalho exige e escolhe o que estudar?',
       'Espera-se que os professores sejam capazes de explorar o uso de ferramentas de IA para melhorar seu desenvolvimento profissional e suas práticas reflexivas, avaliar suas necessidades de aprendizagem e personalizar seus caminhos de aprendizagem em um cenário educacional em rápida evolução.'],
-    ['IA para melhorar a aprendizagem organizacional', 41, 'Uso ferramentas de IA para trocar recursos e aprender com outros educadores.',
+    ['IA para melhorar a aprendizagem organizacional', 41, 'Você usa ferramentas de IA para trocar recursos e aprender com outros educadores?',
       'Os professores são capazes de utilizar com confiança as ferramentas de IA para uma participação personalizada em comunidades de aprendizagem profissional colaborativa, aproveitando-as para partilhar recursos, participar na aprendizagem entre pares e contribuir para a adaptação dinâmica.'],
-    ['IA para apoiar o desenvolvimento profissional', 48, 'Adapto ferramentas de IA para a minha formação ou a de colegas e avalio se funcionam.',
+    ['IA para apoiar o desenvolvimento profissional', 48, 'Você adapta ferramentas de IA para a sua formação ou a de colegas e avalia se funcionam?',
       'Os professores podem personalizar e modificar as ferramentas de IA para melhorar seu desenvolvimento profissional e testar e validar continuamente estratégias sobre o uso eficaz da IA para atender às suas próprias necessidades de desenvolvimento profissional e às de suas comunidades.'],
   ] },
 ];
@@ -92,10 +93,10 @@ const LEITURAS = [
   { todos: ['2024-resolucao-cne-cp-4-formacao-inicial-magisterio', '2026-mec-referencial-ia-educacao'], basica: '2025-resolucao-cne-ceb-2-educacao-digital-midiatica', superior: '2025-uff-guia-uso-ia-generativa', pesquisa: '2026-ioc-fiocruz-guia-uso-responsavel-ia', gestao: '2026-sec-ba-diretrizes-ia-rede-estadual-bahia' },
 ];
 const REFERENCIA = 'UNESCO. Marco referencial de competências em IA para professores. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025.\n\nPublicação original, em inglês:\nUNESCO. AI competency framework for teachers. Paris: UNESCO, 2024. DOI: 10.54675/ZJTE2084.';
-const AVISO = 'As afirmações, a pontuação e as faixas são desta página, não da UNESCO. Não é teste oficial nem instrumento validado.';
+const AVISO = 'As perguntas, a pontuação e as faixas são desta página, não da UNESCO. Não é teste oficial nem instrumento validado.';
 
 // ---------------------------------------------------------------- contas
-const ITENS = DIMENSOES.flatMap((d, di) => d.c.map((c, ni) => ({ di, ni, cod: `${di + 1}.${ni + 1}`, nome: c[0], pag: c[1], frase: c[2], trecho: c[3] })));
+const ITENS = DIMENSOES.flatMap((d, di) => d.c.map((c, ni) => ({ di, ni, cod: `${di + 1}.${ni + 1}`, nome: c[0], pag: c[1], frase: c[2], trecho: c[3], nota: c[4] })));
 const media = a => Math.round(a.reduce((s, v) => s + v, 0) / a.length);
 const faixa = p => p < 34 ? 0 : p < 67 ? 1 : 2; // três partes iguais de 0 a 100
 function calcula(resp) { // resp: 15 valores de 0 a 4
@@ -124,7 +125,7 @@ const erro = t => { const e = $('#erro'); e.textContent = ''; requestAnimationFr
 
 function telaContexto() {
   mostra(`<form class="aa-cartao" id="f"><h2>Onde você mais atua?</h2>
-    <p class="ajuda">As afirmações são as mesmas para todos. A resposta serve só para escolher as leituras do fim.</p>
+    <p class="ajuda">As perguntas são as mesmas para todos. A resposta serve só para escolher as leituras do fim.</p>
     <fieldset class="aa-ctx"><legend class="oculto">Onde você mais atua</legend>${Object.entries(CONTEXTOS).map(([k, t]) =>
       `<label class="op"><input type="radio" name="ctx" value="${k}"${E.ctx === k ? ' checked' : ''}><span>${t}</span></label>`).join('')}</fieldset>
     <p id="erro" role="alert"></p>
@@ -142,13 +143,14 @@ function telaPergunta() {
   mostra(`<form class="aa-cartao" id="f">
     <ol class="aa-passos" aria-hidden="true">${passos}</ol>
     <div class="aa-dim"><p><span class="rot">Dimensão ${q.di + 1} de 5</span><b>${d.nome}</b></p><span class="cont">${E.i + 1} de 15</span></div>
-    <h2><span class="num">${E.i + 1}.</span> ${q.frase}</h2>
+    <h2><span class="num">${E.i + 1}.</span> ${q.frase}</h2>${q.nota ? `
+    <p class="ajuda">${q.nota}</p>` : ''}
     <p class="aa-fonte">Competência ${q.cod}, ${q.nome} · nível ${NIVEIS[q.ni][0]} · <a href="#fonte">UNESCO, 2025, p. ${q.pag}</a></p>
     <fieldset class="aa-esc"><legend>Quando surge a ocasião, com que frequência você faz isso?</legend>${RESPOSTAS.map((t, v) =>
       `<label class="op"><input type="radio" name="r" value="${v}"${E.resp[E.i] === v ? ' checked' : ''}><span>${t}</span></label>`).join('')}</fieldset>
     <p id="erro" role="alert"></p>
     <div class="aa-nav"><button type="button" class="btn" id="volta">${VOLTA} Anterior</button><button class="btn primary">${E.i === 14 ? 'Ver resultado' : 'Próxima'} ${IDA}</button></div>
-    <figure class="aa-trecho com-capa"><img class="capa" src="capa-unesco.jpg" width="360" height="509" alt="Capa do Marco referencial de competências em IA para professores, da UNESCO"><figcaption>O que diz a UNESCO</figcaption><blockquote>“${q.trecho.replace(/“/g, '‘').replace(/”/g, '’')}”</blockquote><p>UNESCO, 2025, p. ${q.pag} (original em inglês: 2024). A afirmação acima foi escrita por nós a partir deste trecho.</p></figure>
+    <figure class="aa-trecho com-capa"><img class="capa" src="capa-unesco.jpg" width="360" height="509" alt="Capa do Marco referencial de competências em IA para professores, da UNESCO"><figcaption>O que diz a UNESCO</figcaption><blockquote>“${q.trecho.replace(/“/g, '‘').replace(/”/g, '’')}”</blockquote><p>UNESCO, 2025, p. ${q.pag} (original em inglês: 2024). A pergunta acima foi escrita por nós a partir deste trecho.${q.nota ? ' A definição de dado pessoal resume a LGPD, e os exemplos são nossos.' : ''}</p></figure>
   </form>`, 'pergunta');
   const f = $('#f');
   f.onchange = () => { E.resp[E.i] = +f.r.value; $('#erro').textContent = ''; };

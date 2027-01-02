@@ -1,5 +1,5 @@
 /* Autoavaliação de competências em IA para estudantes. Tudo acontece no navegador: nada é enviado nem guardado.
-   Conteúdo (afirmações, trechos e páginas) no começo; telas e contas depois. */
+   Conteúdo (perguntas, trechos e páginas) no começo; telas e contas depois. */
 (() => {
 'use strict';
 
@@ -12,38 +12,39 @@ const NIVEIS = [
   ['Criar', 'Nível mais especializado, que a UNESCO não exige de todos.', 21],
 ];
 const RESPOSTAS = ['Nunca', 'Raramente', 'Às vezes', 'Quase sempre', 'Sempre'];
-// cada competência: [nome no documento, página, afirmação, trecho literal]
+// cada competência: [nome no documento, página, pergunta, trecho literal, explicação de um termo (só quando precisa)]
 const DIMENSOES = [
   { nome: 'Mentalidade centrada no ser humano', curto: 'Ser humano', linhas: ['Mentalidade centrada', 'no ser humano'], c: [
-    ['Autonomia humana', 29, 'Quando uso uma IA, penso em quem a criou e no que ela faz com os meus dados.',
+    ['Autonomia humana', 29, 'Quando usa uma IA, você pensa em quem a criou e no que ela faz com os seus dados?',
       'Espera-se que os estudantes sejam capazes de reconhecer que a IA é comandada por seres humanos e que as decisões tomadas pelos criadores de IA têm influência na forma como os sistemas de IA impactam os direitos humanos, a interação entre seres humanos e IA e suas próprias vidas e sociedades.'],
-    ['Responsabilidade humana', 35, 'Em decisões importantes, uso a IA só como apoio: quem decide e responde sou eu.',
+    ['Responsabilidade humana', 35, 'Em decisões importantes, você usa a IA só como apoio e é quem decide e responde?',
       'Eles também devem promover a conscientização de que a responsabilidade humana é uma responsabilidade legal e social ao usar a IA para auxiliar decisões que afetam a humanidade e defender o princípio de que os seres humanos não devem ceder a determinação à IA ao tomar decisões de alto risco.'],
-    ['Cidadania na era da IA', 42, 'Analiso de forma crítica os efeitos da IA na sociedade e defendo usos que incluam todas as pessoas.',
+    ['Cidadania na era da IA', 42, 'Você analisa de forma crítica os efeitos da IA na sociedade e defende usos que incluam todas as pessoas?',
       'Espera-se que os estudantes sejam capazes de construir visões críticas sobre o impacto da IA nas sociedades humanas e ampliar seus valores centrados no ser humano para promover a elaboração e o uso da IA para o desenvolvimento inclusivo e sustentável.'],
   ] },
   { nome: 'Ética da IA', curto: 'Ética', linhas: ['Ética da IA'], c: [
-    ['Ética incorporada', 30, 'Antes de usar IA, penso se aquele uso pode prejudicar ou discriminar alguém.',
+    ['Ética incorporada', 30, 'Antes de usar IA, você pensa se aquele uso pode prejudicar ou discriminar alguém?',
       'Eles devem entender e internalizar os seguintes princípios éticos fundamentais e traduzi-los em suas práticas reflexivas e usos de ferramentas de IA em suas vidas e aprendizagens: • Não causar dano: Avaliar se a IA está em conformidade com as regulações e o seu risco de infringir os direitos humanos. • Proporcionalidade: Avaliar os benefícios da IA em relação a riscos e custos; avaliar a adequação ao contexto. • Não discriminação: Detectar vieses e promover a inclusão e a sustentabilidade (compreender os impactos ambientais e sociais da IA). • Supervisão e determinação humana: Enfatizar a autonomia e a responsabilidade humanas no uso da IA. • Transparência: Defender os direitos dos usuários de entender as operações e decisões da IA.'],
-    ['Uso seguro e responsável', 37, 'Retiro dados pessoais, meus e de outras pessoas, antes de enviar algo a uma ferramenta de IA.',
-      'Espera-se que eles estejam conscientes dos riscos de ferir a privacidade dos dados e tomem medidas para garantir que seus dados sejam coletados, usados, compartilhados, arquivados e excluídos apenas com seu consentimento consciente.'],
-    ['Ética desde a concepção', 43, 'Ao escolher ou criar uma ferramenta de IA, penso primeiro em quem pode ser prejudicado por ela.',
+    ['Uso seguro e responsável', 37, 'Você retira dados pessoais, seus e de outras pessoas, antes de enviar algo a uma ferramenta de IA?',
+      'Espera-se que eles estejam conscientes dos riscos de ferir a privacidade dos dados e tomem medidas para garantir que seus dados sejam coletados, usados, compartilhados, arquivados e excluídos apenas com seu consentimento consciente.',
+      'Dado pessoal é toda informação ligada a alguém que pode ser identificado (<a href="../index.html#/read/2018-lei-13709-lgpd" target="_blank" rel="noopener">LGPD</a>, art. 5º, I). Por exemplo: nome, CPF, endereço, telefone, e-mail, foto, voz ou notas, seus ou de um colega. Tirar só o nome pode não bastar, se o resto do texto ainda mostrar quem é a pessoa.'],
+    ['Ética desde a concepção', 43, 'Ao escolher ou criar uma ferramenta de IA, você pensa primeiro em quem pode ser prejudicado por ela?',
       'Espera-se que os estudantes sejam capazes de adotar uma abordagem ética desde a concepção para o projeto, a avaliação e o uso de ferramentas de IA, bem como para a revisão e a adaptação das regulações de IA.'],
   ] },
   { nome: 'Técnicas e aplicações de IA', curto: 'Técnicas', linhas: ['Técnicas e', 'aplicações de IA'], c: [
-    ['Fundamentos de IA', 32, 'Explico com as minhas palavras como uma IA aprende com dados e por que ela pode errar.',
+    ['Fundamentos de IA', 32, 'Você explica com as suas palavras como uma IA aprende com dados e por que ela pode errar?',
       'Espera-se que os estudantes desenvolvam conhecimentos básicos, compreensão e habilidades em IA, particularmente no que diz respeito a dados e algoritmos, e compreendam a importância do conhecimento fundamental interdisciplinar necessário para aprofundar, de forma gradual, seu entendimento sobre dados e algoritmos.'],
-    ['Habilidades voltadas à aplicação', 38, 'Avalio de forma crítica as ferramentas de IA gratuitas que uso: o que fazem bem e onde falham.',
+    ['Habilidades voltadas à aplicação', 38, 'Você avalia de forma crítica as ferramentas de IA gratuitas que usa: o que fazem bem e onde falham?',
       'Espera-se que os estudantes sejam capazes de avaliar criticamente e aproveitar ferramentas de IA gratuitas e/ou de código aberto, bibliotecas de programação e conjuntos de dados.'],
-    ['Criação de ferramentas de IA', 45, 'Monto ou adapto uma ferramenta de IA para uma tarefa, como um assistente com instruções próprias ou um programa simples.',
+    ['Criação de ferramentas de IA', 45, 'Você monta ou adapta uma ferramenta de IA para uma tarefa, como um assistente com instruções próprias ou um programa simples?',
       'Espera-se que os estudantes sejam capazes de aprofundar e aplicar conhecimentos e habilidades em dados e algoritmos para personalizar os conjuntos de ferramentas de IA existentes para criar ferramentas de IA baseadas em tarefas.'],
   ] },
   { nome: 'Projeto de sistemas de IA', curto: 'Projeto', linhas: ['Projeto de', 'sistemas de IA'], c: [
-    ['Escopo do problema', 33, 'Antes de usar IA em um problema, defino o que quero resolver e se ela é mesmo necessária.',
+    ['Escopo do problema', 33, 'Antes de usar IA em um problema, você define o que quer resolver e se ela é mesmo necessária?',
       'Espera-se que eles sejam capazes de examinar se a IA deve ser usada em certas situações com base em perspectivas legais, éticas e lógicas; os estudantes devem ser capazes de definir limites, objetivos e restrições de um problema antes de tentar treinar um modelo de IA para resolvê-lo'],
-    ['Projeto de arquitetura', 40, 'Em um projeto com IA, planejo as partes antes de montar: os dados, o modelo e o que a pessoa vai ver na tela.',
+    ['Projeto de arquitetura', 40, 'Em um projeto com IA, você planeja as partes antes de montar: os dados, o modelo e o que a pessoa vai ver na tela?',
       'Espera-se que os estudantes desenvolvam as habilidades interdisciplinares necessárias para explorar conjuntos de dados, ferramentas de programação e recursos computacionais para construir um protótipo de sistema de IA.'],
-    ['Ciclos de iteração e feedback', 46, 'Testo o que criei com IA e uso os resultados e as críticas para melhorar os dados ou o funcionamento.',
+    ['Ciclos de iteração e feedback', 46, 'Você testa o que criou com IA e usa os resultados e as críticas para melhorar os dados ou o funcionamento?',
       'Eles devem ser capazes de adquirir habilidades técnicas adequadas à idade para melhorar a qualidade dos conjuntos de dados, reconfigurar algoritmos e aprimorar arquiteturas em resposta aos resultados de testes e aos feedbacks.'],
   ] },
 ];
@@ -73,10 +74,10 @@ const LEITURAS = [
   { todos: ['2024-unesco-ai-competency-framework-students', '2025-oecd-ec-ai-literacy-framework'], medio: '2022-resolucao-cne-ceb-1-computacao-bncc', superior: '2026-resolucao-cne-cp-1-diretrizes-ia' },
 ];
 const REFERENCIA = 'UNESCO. Marco referencial de competências em IA para estudantes. Paris: UNESCO; Brasília: Representação da UNESCO no Brasil, 2025.\n\nPublicação original, em inglês:\nUNESCO. AI competency framework for students. Paris: UNESCO, 2024. DOI: 10.54675/JKJB9835.';
-const AVISO = 'As afirmações, a pontuação e as faixas são desta página, não da UNESCO. Não é teste oficial nem instrumento validado.';
+const AVISO = 'As perguntas, a pontuação e as faixas são desta página, não da UNESCO. Não é teste oficial nem instrumento validado.';
 
 // ---------------------------------------------------------------- contas
-const ITENS = DIMENSOES.flatMap((d, di) => d.c.map((c, ni) => ({ di, ni, cod: `${di + 1}.${ni + 1}`, nome: c[0], pag: c[1], frase: c[2], trecho: c[3] })));
+const ITENS = DIMENSOES.flatMap((d, di) => d.c.map((c, ni) => ({ di, ni, cod: `${di + 1}.${ni + 1}`, nome: c[0], pag: c[1], frase: c[2], trecho: c[3], nota: c[4] })));
 const media = a => Math.round(a.reduce((s, v) => s + v, 0) / a.length);
 const faixa = p => p < 34 ? 0 : p < 67 ? 1 : 2; // três partes iguais de 0 a 100
 function calcula(resp) { // resp: 12 valores de 0 a 4
@@ -105,7 +106,7 @@ const erro = t => { const e = $('#erro'); e.textContent = ''; requestAnimationFr
 
 function telaContexto() {
   mostra(`<form class="aa-cartao" id="f"><h2>Em que etapa você estuda?</h2>
-    <p class="ajuda">As afirmações são as mesmas para todos. A resposta serve só para escolher as leituras do fim.</p>
+    <p class="ajuda">As perguntas são as mesmas para todos. A resposta serve só para escolher as leituras do fim.</p>
     <fieldset class="aa-ctx"><legend class="oculto">Em que etapa você estuda</legend>${Object.entries(CONTEXTOS).map(([k, t]) =>
       `<label class="op"><input type="radio" name="ctx" value="${k}"${E.ctx === k ? ' checked' : ''}><span>${t}</span></label>`).join('')}</fieldset>
     <p id="erro" role="alert"></p>
@@ -123,13 +124,14 @@ function telaPergunta() {
   mostra(`<form class="aa-cartao" id="f">
     <ol class="aa-passos" aria-hidden="true">${passos}</ol>
     <div class="aa-dim"><p><span class="rot">Dimensão ${q.di + 1} de 4</span><b>${d.nome}</b></p><span class="cont">${E.i + 1} de 12</span></div>
-    <h2><span class="num">${E.i + 1}.</span> ${q.frase}</h2>
+    <h2><span class="num">${E.i + 1}.</span> ${q.frase}</h2>${q.nota ? `
+    <p class="ajuda">${q.nota}</p>` : ''}
     <p class="aa-fonte">Competência ${q.cod}, ${q.nome} · nível ${NIVEIS[q.ni][0]} · <a href="#fonte">UNESCO, 2025, p. ${q.pag}</a>${q.ni === 2 ? '. Nível mais especializado: não é exigido de todos os estudantes (p. 21).' : ''}</p>
     <fieldset class="aa-esc"><legend>Quando surge a ocasião, com que frequência você faz isso?</legend>${RESPOSTAS.map((t, v) =>
       `<label class="op"><input type="radio" name="r" value="${v}"${E.resp[E.i] === v ? ' checked' : ''}><span>${t}</span></label>`).join('')}</fieldset>
     <p id="erro" role="alert"></p>
     <div class="aa-nav"><button type="button" class="btn" id="volta">${VOLTA} Anterior</button><button class="btn primary">${E.i === 11 ? 'Ver resultado' : 'Próxima'} ${IDA}</button></div>
-    <figure class="aa-trecho com-capa"><img class="capa" src="capa-unesco.jpg" width="360" height="509" alt="Capa do Marco referencial de competências em IA para estudantes, da UNESCO"><figcaption>O que diz a UNESCO</figcaption><blockquote>“${q.trecho.replace(/“/g, '‘').replace(/”/g, '’').replace(/ • /g, '<br>• ')}”</blockquote><p>UNESCO, 2025, p. ${q.pag} (original em inglês: 2024). A afirmação acima foi escrita por nós a partir deste trecho.</p></figure>
+    <figure class="aa-trecho com-capa"><img class="capa" src="capa-unesco.jpg" width="360" height="509" alt="Capa do Marco referencial de competências em IA para estudantes, da UNESCO"><figcaption>O que diz a UNESCO</figcaption><blockquote>“${q.trecho.replace(/“/g, '‘').replace(/”/g, '’').replace(/ • /g, '<br>• ')}”</blockquote><p>UNESCO, 2025, p. ${q.pag} (original em inglês: 2024). A pergunta acima foi escrita por nós a partir deste trecho.${q.nota ? ' A definição de dado pessoal resume a LGPD, e os exemplos são nossos.' : ''}</p></figure>
   </form>`, 'pergunta');
   const f = $('#f');
   f.onchange = () => { E.resp[E.i] = +f.r.value; $('#erro').textContent = ''; };

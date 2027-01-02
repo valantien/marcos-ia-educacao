@@ -1189,8 +1189,8 @@ const viaSvg = k => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="curr
 const PATHS = [
   ['busca', 'Explorar os marcos', 'A lista completa, com busca e filtros por esfera, natureza e selo.', 'acervo.html'],
   ['declara', 'Gerador de declaração de uso de IA', 'Monte a declaração de uso de IA do seu trabalho.', 'gerador/index.html'],
-  ['autoavalia', 'Autoavaliação para professores', 'Veja como está a sua prática com IA, em 15 afirmações.', 'autoavaliacao/index.html'],
-  ['estuda', 'Autoavaliação para estudantes', 'Veja como você usa a IA, em 12 afirmações.', 'autoavaliacao-estudantes/index.html'],
+  ['autoavalia', 'Autoavaliação para professores', 'Veja como está a sua prática com IA, em 15 perguntas.', 'autoavaliacao/index.html'],
+  ['estuda', 'Autoavaliação para estudantes', 'Veja como você usa a IA, em 12 perguntas.', 'autoavaliacao-estudantes/index.html'],
 ];
 $('#paths').innerHTML = PATHS.map(([ic, label, p, href], n) =>
   `<a class="via${n === 0 ? ' via-main' : ''}" href="${href}"><span class="via-ic">${viaSvg(ic)}</span>` +
