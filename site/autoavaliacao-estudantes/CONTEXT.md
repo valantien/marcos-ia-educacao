@@ -12,7 +12,7 @@ Subprojeto do site: o estudante do ensino médio ou superior responde a 12 pergu
 
 - **Visual:** é o de `../autoavaliacao/autoavaliacao.css`, também na impressão. Mudança lá vale para as duas versões.
 - **Fonte única:** UNESCO, *Marco referencial de competências em IA para estudantes* (2025), tradução oficial de *AI competency framework for students* (2024). A tela e o relatório citam as duas edições: a de 2025 dá os trechos e as páginas; a de 2024 mostra quando o texto foi publicado pela primeira vez (decisão 268). Trecho entre aspas é literal e leva a página. Ao mudar um trecho, conferir no PDF.
-- **Perguntas coladas ao trecho:** cada uma diz, em linguagem de estudante, o que o trecho pede. Não acrescentar prática que o trecho não traz.
+- **Perguntas coladas ao trecho** (decisão 280): cada uma segue de perto o texto da competência, com os termos da UNESCO, sem simplificar a ponto de ficar genérica. Não acrescentar prática que o trecho não traz.
 - **Dado pessoal (decisão 278):** a pergunta 5 explica o termo com a LGPD (art. 5º, I) e exemplos nossos; a tela diz isso.
 - **O que é nosso e a página diz que é:** as perguntas, a escala de respostas, os pontos e as faixas (34 e 67).
 - **Numeração e nomes:** dimensões de 1 a 4 e nomes das competências, como na Tabela 1 (p. 19); perguntas de 1 a 12.
